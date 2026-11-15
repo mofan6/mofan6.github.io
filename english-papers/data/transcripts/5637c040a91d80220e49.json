@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/5637c040a91d80220e49.mp3",
+  "audioSHA256": "f6fb4211771147c99fcbaaea2ac647f5f919d9ae7eddddf2591ffa29c2f11481",
+  "duration": 183.37,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:03.322260+00:00",
+  "wordCount": 320,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.73,
+      "text": "Passage 2. The Glasgow subway first opened in 1896 as a cable-hauled system. It is generally recognized as the world's third underground railway after London and Budapest. In its long history, it has never been expanded, remaining as a single loop line with a mere 15 stations. At its peak, it served the shipyard workers on the south side of the city. In the 1960s,"
+    },
+    {
+      "start": 29.73,
+      "end": 53.87,
+      "text": "there was a decline in the shipbuilding industry and the popularity of private transport grew. As a result, the subway saw a rapid decline in ridership. It ran with little further change until 1977, when its new operators closed it for major modernization investment. Carriages were replaced, ventilation was improved,"
+    },
+    {
+      "start": 53.87,
+      "end": 82.45,
+      "text": "and the main depot was also renovated and fitted with connecting tracks to replace the outdated crane transfer mechanism. The subway in its present form reopened for operation in April 1980. Since its relaunch, the subway has seen a revival in its fortunes. It serves as a viable alternative to other forms of transport and has gone a long way to alleviate traffic jams in the city center."
+    },
+    {
+      "start": 82.58,
+      "end": 112.46,
+      "text": "In 1996, the system reached an important milestone, 100 years. To commemorate this special event, the color scheme of the train carriages was updated. Recently, high-tech systems such as smart card ticketing machines and smart gates are used across all subway stations. The smart card provides more convenient travel, and passengers simply top up their cards and tap them to get in and out the subway."
+    },
+    {
+      "start": 112.62,
+      "end": 165.97,
+      "text": "Since its launch the technology has been adopted by more than 100,000 subway customers Questions 12 to 15 are based on the passage you have just heard Question 12. What does the passage say about the Glasgow subway in the 1960s? Question 13. Why was the Glasgow subway closed in 1977? Question 14. Why does the Glasgow subway remain important today? Question 15"
+    },
+    {
+      "start": 165.97,
+      "end": 175.47,
+      "text": "What does the passage say about all subway stations in Glasgow nowadays? From the four choices, Mark A, B, C, and D."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "125",
+      "sectionId": "cet6_2022_12_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "126",
+      "sectionId": "cet6_2022_12_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

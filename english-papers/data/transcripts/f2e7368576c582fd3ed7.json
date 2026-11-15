@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/f2e7368576c582fd3ed7.mp3",
+  "audioSHA256": "22209d49e7fe09f8cc6ef89a741d40ef0868e32ced348b740a5c3b59634e7216",
+  "duration": 208.227,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:58.821074+00:00",
+  "wordCount": 459,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.74,
+      "text": "Recording three. Why should you consider taking a course in demography in college? You will be growing up in the generation where the baby boomers are going into retirement and dying. You will face problems in the aging of the population that have never been faced before. You will hear more and more about migration between countries and between rural areas and cities. You need to understand as a citizen and as a taxpayer"
+    },
+    {
+      "start": 28.74,
+      "end": 55.41,
+      "text": "and as a voter, what's really behind the arguments. I want to tell you about the past, present and future of the human population. So let's start with a few problems. Right now, a billion people are chronically hungry. That means they wake up hungry, they're hungry all day, and they go to sleep hungry. A billion people are living in slums. Not the same billion people, but there is some overlap."
+    },
+    {
+      "start": 55.6,
+      "end": 84.88,
+      "text": "Living in slums means they don't have infrastructure to take the garbage away. They don't have secure water supplies to drink. Nearly a billion people are illiterate. Try to imagine your life being illiterate. You can't read the labels on the bottles in the supermarket if you can get to a supermarket. Two-thirds of those people who are illiterate are women and about 200 to 215 million women don't have access to birth control they want."
+    },
+    {
+      "start": 84.88,
+      "end": 114.78,
+      "text": "so that they can control their own fertility. This is not only a problem in developing countries. About half of all pregnancies globally are unintended. So those are examples of population problems. Demography gives you the tools to understand and to address these problems. It's not only the study of human population, but the populations of non-human species including viruses like influenza, the bacteria in your gut,"
+    },
+    {
+      "start": 114.78,
+      "end": 144.02,
+      "text": "plants that you eat, animals that you enjoy, or that provide you with meat. Demography also includes the study of non-living objects like light bulbs and taxi cabs in buildings because these are also populations. It studies these populations in the past, present, and future using quantitative data and mathematical models as tools of analysis. I see demography as a central subject related to economics."
+    },
+    {
+      "start": 144.14,
+      "end": 181.02,
+      "text": "It is the means to intervene more wisely and more effectively in the real world to improve the well-being not only of yourself important as that may be, but of people around you and of other species with whom we share the planet. Questions 23 to 25 are based on the recording you have just heard. Question 23. What does the speaker say is one of the major problems in the world today? Question 24."
+    },
+    {
+      "start": 181.02,
+      "end": 207.89,
+      "text": "What does the speaker say about pregnancies? Question 25. How does the speaker view the study of populations? This is the end of listening comprehension."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "97",
+      "sectionId": "cet6_2017_06_1_listening_7",
+      "questions": [
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

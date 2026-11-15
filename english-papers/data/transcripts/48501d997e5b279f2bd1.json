@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/48501d997e5b279f2bd1.mp3",
+  "audioSHA256": "1b6c5bed627df7aa5386e5c7a6cbd3632844c9f4beac0354cdddfa686c262cc2",
+  "duration": 180.019,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:07.403082+00:00",
+  "wordCount": 357,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 34.83,
+      "text": "Welcome to Business Matters. Today we have invited career development consultant Lucy Williams to talk about how to get ahead at work. Hi Lucy. Many of us never seem to get promoted. Why is that and what can we do about it? One mistake people make is to limit communication only to their bosses. It's important to expand your network and include your coworkers. But some of our coworkers are less senior to us."
+    },
+    {
+      "start": 35.57,
+      "end": 67.73,
+      "text": "Is it really necessary to connect with them? It's important not to underestimate your colleagues. Sometimes a job title might not clearly demonstrate the influence they may have. Now many of us think that working hard creates a good impression, but this isn't always true, is it? That's right. We should avoid trying to take on too much work and constantly staying late just to show that you are committed. I see."
+    },
+    {
+      "start": 68.59,
+      "end": 100.74,
+      "text": "So setting expectations too high at the beginning can make us look bad if we don't maintain them. Yeah, it's better to make sure you are putting in quality time instead of just a large quantity of time. And these efforts can easily be demonstrated by the results we achieve. What about helping others at work? Should you try and go beyond your normal responsibilities and offer to help people with their projects? Extend your assistance to those who need it."
+    },
+    {
+      "start": 100.74,
+      "end": 134.51,
+      "text": "but only as long as your own work will not go unattended. If someone can benefit from your assistance or advice, help them out to gain their respect and trust. But it goes without saying that you shouldn't act like a know-it-all, otherwise you'll appear arrogant. Absolutely. Be humble and you'll get a lot of time later on to show your genius. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What are the speakers mainly talking about?"
+    },
+    {
+      "start": 142.35,
+      "end": 172.05,
+      "text": "Question 2. What does the woman say is one mistake people make? Question 3. What does the woman advise people to do in their work? Question 4. Why does the man say one should not act like a know-it-all?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "145",
+      "sectionId": "cet6_2026_06_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

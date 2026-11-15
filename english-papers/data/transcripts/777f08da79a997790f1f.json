@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/777f08da79a997790f1f.mp3",
+  "audioSHA256": "ca65197ef92eb419ec14f603d5cd816be33b76a83751e45a14fa0ae503ee667a",
+  "duration": 165.178,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:10.686028+00:00",
+  "wordCount": 333,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.26,
+      "text": "Passage 2. Think your refrigerator is just one big box of evenly cold air? Not so. The temperature inside the average fridge actually varies from front to back, bottom to top, and everywhere in between. Because of this, food product placement within the appliance is far more important than you probably realize. The whole purpose of the modern refrigerator is to slow the growth of bacteria which thrive in temperatures from 4."
+    },
+    {
+      "start": 30.42,
+      "end": 59.31,
+      "text": "4 to 60 degrees Celsius. As a result, refrigerators are typically set at or below that low end to protect foods against bacteria. Although it might seem like time spent organizing the fridge will spoil your day, doing so will actually make it more user-friendly, easier to clean, and food safety conscious. Those little bins on the inside of refrigerator doors are convenient, but they don't maintain a consistent temperature."
+    },
+    {
+      "start": 59.5,
+      "end": 88.21,
+      "text": "So definitely refrain from putting perishable foods in there. The top area is not as cold as the bottom of the fridge, so save it for the foods that don't need extra chilly temperatures. Store foods that are ready to eat or already cooked on the top shelf. The middle shelf is the most temperature controlled part of the fridge, so place eggs here. Drinks and prepared foods can also live on the middle shelf if you run out of room up top."
+    },
+    {
+      "start": 88.46,
+      "end": 125.2,
+      "text": "The back of the bottom shelf is the coldest spot in the fridge, so store perishable dairy products here to keep them edible longer. Never store foods with high water content here because the water within them can and will freeze, effectively ruining them. Questions 12 to 15 are based on the passage you have just heard. Question 12. Why is food product placement within the fridge very important? Question 13."
+    },
+    {
+      "start": 125.2,
+      "end": 157.1,
+      "text": "What does the passage say is the whole purpose of the modern refrigerator? Question 14. Where in the fridge should we store foods already cooked? Question 15. Why should we never store foods with high water content at the back of the bottom shelf?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "140",
+      "sectionId": "cet6_2025_06_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

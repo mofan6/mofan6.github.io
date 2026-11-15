@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/f9ac85953c11a60e9f45.mp3",
+  "audioSHA256": "44562e37efc1811169866538b3f09497cbbf0c8bd7aa9edf96af05e7725a6524",
+  "duration": 205.971,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:22.137952+00:00",
+  "wordCount": 453,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.68,
+      "text": "recording one. Have you ever had someone try to explain something to you a dozen times with no luck? But then when you see a picture, the idea finally clicks. If that sounds familiar, maybe you might consider yourself a visual learner. Or if reading or listening does the trick, maybe you feel like you're a verbal learner. We call these labels learning styles. But is there really a way to categorize different types of students? Well,"
+    },
+    {
+      "start": 29.68,
+      "end": 58.29,
+      "text": "It actually seems that multiple presentation formats, especially if one of them is visual, help most people learn. When psychologists and educators test for learning styles, they're trying to figure out whether these are inherent traits that affect how well students learn instead of just a preference. Usually, they start by giving a survey to figure out what style a student favors, like visual or verbal learning. Then,"
+    },
+    {
+      "start": 58.29,
+      "end": 82.42,
+      "text": "They try to teach the students something with a specific presentation style, like using visual aids, and do a follow-up test to see how much they learned. That way, the researchers can see if the self-identified verbal learners really learned better when the information was just spoken aloud, for example. But, according to a 2008 review,"
+    },
+    {
+      "start": 82.42,
+      "end": 112.43,
+      "text": "Only one study that followed this design found that students actually learned best with their preferred style. But the study had some big flaws. The researchers excluded two-thirds of the original participants because they didn't seem to have any clear learning style from the survey at the beginning. And they didn't even report the actual test scores in the final paper. So, it doesn't really seem like learning styles are an inherent trait that we all have."
+    },
+    {
+      "start": 112.66,
+      "end": 139.82,
+      "text": "But that doesn't mean that all students will do amazingly if they just spend all their time reading from a textbook. Instead, most people seem to learn better if they're taught in several ways, especially if one is visual. In one study, researchers tested whether students remembered lists of words better if they heard them, saw them, or both. And everyone seemed to do better if they got to see the words in print."
+    },
+    {
+      "start": 140.05,
+      "end": 169.49,
+      "text": "Even the self-identified auditory learners. Their preference didn't seem to matter. Similar studies tested whether students learned basic physics and chemistry concepts better by reading plain text or viewing pictures, too. And everyone did better with the help of pictures. Questions 16 to 18 are based on the recording you have just heard. Question 16. Why do psychologists and educators study learning styles?"
+    },
+    {
+      "start": 177.33,
+      "end": 198.0,
+      "text": "Question 17. What does the speaker say about one study mentioned in the 2008 review? Question 18. What message does the speaker want to convey about learning at the end of the talk?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "110",
+      "sectionId": "cet6_2019_12_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "111",
+      "sectionId": "cet6_2019_12_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "audio": "./data/audio/59c3aa5ba9006cf47f2d.mp3",
+  "audioSHA256": "16e5d745861d8756d6380efa923cffb51bffc61e6018aca9fced1a30e2aad7bc",
+  "duration": 156.594,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:53.526616+00:00",
+  "wordCount": 307,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.82,
+      "text": "Passage 1. Stress is often depicted as negative, but research shows that moderate amounts of it can be beneficial for your brain and your body. First, the benefits for the brain. Studies have shown that short periods of stress can actually bolster cognitive functioning. Researchers discovered that placing rats in a stressful situation for just a few hours doubled the growth of new brain cells."
+    },
+    {
+      "start": 27.92,
+      "end": 58.45,
+      "text": "The rats also did better on a memory test later on. Scientists think the same thing happens in humans. But how does stress improve memory? It's simple. When your brain cells multiply, your memory can improve. Viewed from a biological perspective, this makes sense because animals that are better at remembering dangerous situations can avoid them in the future. If an animal encounters a predator and escapes, for example,"
+    },
+    {
+      "start": 58.45,
+      "end": 88.61,
+      "text": "It's important to remember where and when that encounter happened. Experts assert that the same principle applies to humans. Now, let's turn to how stress benefits the body. This may come as a surprise to laymen, but experts say that stress can keep you from getting sick. Scientists concede that chronic stress can make you more prone to illness, but research shows that short periods of stress can actually provide some protection against getting sick."
+    },
+    {
+      "start": 88.61,
+      "end": 116.58,
+      "text": "because it increases your immune functioning. One study shows that rats that experience brief stress had a surge of immune cell response, which makes the immune system better prepared to fight illness. For humans, there is even evidence that experiencing stress before getting vaccinated could help make vaccines more effective. Questions 9-11 are based on the passage you have just heard."
+    },
+    {
+      "start": 116.58,
+      "end": 148.69,
+      "text": "What did researchers discover about rats placed briefly in a stressful situation? Question 10. Why do people tend to have clearer memories of dangerous situations they have encountered? Question 11. What do scientists believe chronic stress can do?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "124",
+      "sectionId": "cet6_2022_12_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

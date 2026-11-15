@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "audio": "./data/audio/9167b62d48127d9a95e8.mp3",
+  "audioSHA256": "f55b785188769f6cd072657a0ca651245d17c76a367f864eef15e19ab2352348",
+  "duration": 153.584,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:27.809810+00:00",
+  "wordCount": 302,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.1,
+      "text": "Passage 1 Kate Atkinson was born in York, England in 1951. She worked hard to gain her credentials as an author. She studied English literature at university in Scotland. After graduating in 1974, she researched a doctorate on American literature. Later, she taught at the university she graduated from and began writing short stories in 1981."
+    },
+    {
+      "start": 26.1,
+      "end": 53.34,
+      "text": "She began writing for women's magazines after winning the 1986 Women's Own Short Story Competition. Her first novel, Behind the Scenes at the Museum, won the 1995 UK Book of the Year award. The book is set in Yorkshire and has been adapted for radio, theatre and TV. She has written two plays for a theatre in Edinburgh. The first was called Nice and the second, Abandonment."
+    },
+    {
+      "start": 53.34,
+      "end": 80.02,
+      "text": "performed as part of the Edinburgh Festival in August 2000. Whatever genre Atkinson writes in, her books touch on the themes of love and loss and how to carry on. They are always presented with ingenuity and a wicked sense of humor. Her books tend to be populated by odd, sometimes sinful and generally flawed eccentrics who become credible by virtue of being so fully realized."
+    },
+    {
+      "start": 80.02,
+      "end": 108.82,
+      "text": "Her books have frequently been described as comedies of manners. That is to say, comedies that represent the complex and sophisticated code of behavior current in fashionable circles of society, where appearances count more than true moral character. A comedy of manners tends to reward its clever and deceitful characters rather than punish their bad deeds. The humor of a comedy of manners relies on verbal wit and playful teasing."
+    },
+    {
+      "start": 108.98,
+      "end": 145.65,
+      "text": "Questions 9 to 11 are based on the passage you have just heard. Question 9. When did Kate Atkinson begin to write for women's magazines? Question 10. What do Kate Atkinson's books touch on? Question 11. What do we learn about the clever and deceitful characters in a comedy of manners?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "130",
+      "sectionId": "cet6_2023_12_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

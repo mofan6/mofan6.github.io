@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/a23cdd5a88f2cc8764c9.mp3",
+  "audioSHA256": "0eb74f0bcf9378604f65345720743d49ba50ef8312b90fd1701db3d8736d1ab4",
+  "duration": 191.0,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:16.120035+00:00",
+  "wordCount": 372,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.58,
+      "text": "Conversation 1. Have you decided what you wish to study? Yes, Professor. I wish to study architecture. Ah, that's a wonderful profession. Why did you choose it? I gave a lot of thought to things you said during our last discussion, and I decided architecture made the most sense for me. In particular, I'm attracted to the marriage of design and engineering. That's great."
+    },
+    {
+      "start": 25.58,
+      "end": 54.62,
+      "text": "But I seem to remember you were preoccupied with all the lofty mathematics. You no longer think this aspect will be too hard for you? No, I was doing some online research, and I think I should be able to manage. Math might be the toughest subject I encounter in the curriculum, but I'll simply put in the work required. I'm certain the fruits of my labor will pay off. I'm sure that's true. Due to its material nature, architecture is one field."
+    },
+    {
+      "start": 54.62,
+      "end": 77.6,
+      "text": "where you'll be able to clearly witness the contribution you make to a city. And the legacies you build will last much longer than any of us mortals. Yeah, I guess that's true too. So, what subjects do you think I should start brushing up on in preparation? I have the whole summer. These days, architecture is a very diverse and dynamic degree."
+    },
+    {
+      "start": 77.6,
+      "end": 105.97,
+      "text": "Most universities will encourage you to learn different things from fields as wide-ranging as philosophy and economics. Nevertheless, I would suggest you start with computer science because there will be many intricate visuals you will have to produce as part of your projects. Any software in particular you think I should start with? Photoshop is a good place. If you aren't yet, try to become as proficient as you can with it."
+    },
+    {
+      "start": 105.97,
+      "end": 162.64,
+      "text": "And another thing that I would recommend you learn as much as you can is fine arts. In particular, the history of Western art. Questions 1-4 are based on the conversation you have just heard. Question 1. Why does the woman wish to study architecture? Question 2. How does the woman say she will overcome the difficulty in learning mathematics? Question 3."
+    },
+    {
+      "start": 162.64,
+      "end": 187.31,
+      "text": "What does the man say about architects contribution to a city? Question 4. What subject does the man suggest the woman start with?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "128",
+      "sectionId": "cet6_2023_06_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "129",
+      "sectionId": "cet6_2023_06_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

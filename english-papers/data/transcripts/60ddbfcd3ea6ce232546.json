@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/60ddbfcd3ea6ce232546.mp3",
+  "audioSHA256": "c952fcbd5dab0c71b2b1aa4d48bca6f9a9acbd538e64de8d0008b54a209528db",
+  "duration": 159.329,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:45.528503+00:00",
+  "wordCount": 335,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.0,
+      "text": "Passage 2. I don't want to boast or anything, but I have always considered myself something of an elite sleeper. Given the opportunity, I will sleep for marathon stretches and can doze through the most extreme situations. On one very rough ferry crossing, on the route to the isles of Silly, for example, my traveling companion spent the entire three-hour ride throwing up in the bathroom while I dozed happily on a plastic chair."
+    },
+    {
+      "start": 30.16,
+      "end": 60.18,
+      "text": "Unfortunately, it has come to my attention that I am not an elite sleeper after all. It seems I am just lazy because elite sleepers are defined as the approximately 3% of the population who are biologically programmed to need less sleep than the rest of us. According to a study that came out in March, elite sleepers have rare genetic changes, which means they can sleep fewer hours than mere mortals without any risk of cognitive decline."
+    },
+    {
+      "start": 60.3,
+      "end": 90.58,
+      "text": "It may not be possible to change your own genes, but can you train yourself to need less sleep? Is there a non-biological way to reach elite sleeper status? I have spent the past year trying to answer that question. Not for fun, I should add, but because having a baby has severely disrupted my sleep, for which I still have a great passion. For a while, I assumed I'd be forced to become one of those people who jump out of bed at the crack of dawn."
+    },
+    {
+      "start": 90.7,
+      "end": 133.81,
+      "text": "After a year of tough scientific study, however, I have discovered being forced to get up early in the morning is very different from being an early bird. Questions 12 to 15 are based on the passage you have just heard. Question 12. What does the speaker say she did on her ride to the Isles of Scilly? Question 13. What do we learn from the passage about elite sleepers? Question 14."
+    },
+    {
+      "start": 133.81,
+      "end": 151.41,
+      "text": "What has the speaker been trying to find out over the past year? Question 15. What has the speaker discovered after a year of tough scientific study?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "134",
+      "sectionId": "cet6_2024_06_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "135",
+      "sectionId": "cet6_2024_06_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

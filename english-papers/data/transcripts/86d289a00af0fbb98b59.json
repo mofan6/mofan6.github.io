@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "audio": "./data/audio/86d289a00af0fbb98b59.mp3",
+  "audioSHA256": "37f1cd1aafbd77e5843ccbbc4ff35adfcb584d9d153d9cd85d7d41d1185f5fde",
+  "duration": 174.353,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:04.546560+00:00",
+  "wordCount": 450,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 23.86,
+      "text": "Recording one. This is the reason you are here in a university. You are here to be educated. You are here to understand thinking better and to think better yourself. It's not a chance you're going to have throughout your lifetime. For the next few years, you have a chance to focus on thinking. I think about some of the students who took advantage of their opportunities in a university."
+    },
+    {
+      "start": 23.86,
+      "end": 53.5,
+      "text": "One of the stories I always like to tell is of a freshman seminar that I had a chance to teach at Harvard when I was president of the university. I taught a seminar on globalization and I assigned a reading that I had written about global capital flows. And as I did each week, I asked one of the students to introduce the readings. And this young man in October of his freshman year said something like the following, the reading by President Summers on the flow of capital across countries."
+    },
+    {
+      "start": 53.5,
+      "end": 82.29,
+      "text": "It was kind of interesting, but the data did not come close to supporting the conclusions. And I thought to myself, what a fantastic thing this was. How could somebody who had been there for five weeks tell the person who had the title president that he didn't really know what he was talking about? And it was a special moment. Now, I don't want to be misunderstood. I explained to my student that I actually thought he was rather more confused than I was. And I argued back."
+    },
+    {
+      "start": 82.45,
+      "end": 110.22,
+      "text": "But what was really important about that was the university's standout as places that really are about the authority of ideas. You see it in faculty members who are pleased when their students make a discovery that undermines a cherished theory that they had put forward. I think of another student I had who came to me one evening, walked into my office and said that I had written a pretty good paper, but that it had five important mistakes and that he wanted a job."
+    },
+    {
+      "start": 110.35,
+      "end": 139.79,
+      "text": "You could debate whether they actually were mistakes, but you couldn't debate that young man's hunger to learn. You could not debate that that young man was someone who wanted to make a difference in economics. And he is today a professor of economics, and his works are more cited as an economist than any other economist in the world. Questions 16 to 18 are based on the recording you have just heard. Question 16. What does the speaker say about a university?"
+    },
+    {
+      "start": 147.63,
+      "end": 166.38,
+      "text": "Question 17. What do we learn from the speaker's stories about universities? Question 18. What does the speaker see in the young man who challenged his paper?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "98",
+      "sectionId": "cet6_2017_06_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "99",
+      "sectionId": "cet6_2017_06_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

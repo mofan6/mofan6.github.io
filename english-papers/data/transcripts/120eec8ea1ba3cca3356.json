@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/120eec8ea1ba3cca3356.mp3",
+  "audioSHA256": "5618309fd7627b8b7b234cd8b6558560298c24e9c2fbefc8a281df6f004b5742",
+  "duration": 233.044,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:34.396338+00:00",
+  "wordCount": 406,
+  "sourcePreviewMatch": 0.867,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 33.52,
+      "text": "Conversation 1. So, Mike, you managed the innovation project at Kuzentech. I did indeed. Well then, first, congratulations. It seems to have been very successful. Thanks, yes. I really helped things turn around at Kuzentech. Was the revival in their fortunes entirely due to strategic innovation? Yes, yes, I think it was."
+    },
+    {
+      "start": 34.32,
+      "end": 67.09,
+      "text": "Kuzentech was a company who were very much following the pack, doing what everyone else was doing, and getting rapidly left behind. I could see there was a lot of talent there, and some great potential, particularly in their product development. I just had to harness that somehow. Was innovation at the core of the project? Absolutely. If it doesn't sound like too much of a cliche, our world is constantly changing, and it's changing quickly."
+    },
+    {
+      "start": 67.89,
+      "end": 99.66,
+      "text": "We need to be innovating constantly to keep up with this. Stand still and you're lost. No stopping to sniff the roses? Well, I'll do that in my personal life, sure. But as a business strategy, I'm afraid there's no stopping. What exactly is strategic innovation, Ben? Strategic innovation is the process of managing innovation, of making sure it takes place at all levels of the company."
+    },
+    {
+      "start": 99.66,
+      "end": 133.36,
+      "text": "and that it's related to the company's overall strategy. I see. So, instead of innovation for innovation's sake, and new products being created simply because the technology is there, the company culture must switch from these point in time innovations to a continuous pipeline of innovations from everywhere and everyone. How did you align strategies throughout the company? I soon became aware that campaigning is useless. People take no notice."
+    },
+    {
+      "start": 134.26,
+      "end": 169.3,
+      "text": "Simply, it came about through good practice trickling down. This built consent. People could see it was the best way to work. Does innovation on this scale really give a competitive advantage? I'm certain of it. Absolutely. Especially if it's difficult for a competitor to copy. The risk is, of course, that innovation may frequently lead to imitation. But not if it's strategic?"
+    },
+    {
+      "start": 170.13,
+      "end": 225.1,
+      "text": "Precisely. Thanks for talking to us. Sure. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What seems to have been very successful according to the woman speaker? Question 2. What did the company lack before the man's scheme was implemented? Question 3. What does the man say he should do in his business? Question 4. What does the man say is the risk of innovation?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "93",
+      "sectionId": "cet6_2016_06_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "94",
+      "sectionId": "cet6_2016_06_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

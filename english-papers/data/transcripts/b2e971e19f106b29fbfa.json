@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/b2e971e19f106b29fbfa.mp3",
+  "audioSHA256": "baedd932859818e37d9f77c4e885c5cb56d7af26f37ef60a5d92248c13110ed6",
+  "duration": 202.619,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:31.850043+00:00",
+  "wordCount": 420,
+  "sourcePreviewMatch": 0.8,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.34,
+      "text": "recording to as you s Banks recovered with the help of the American government and the American taxpayer President Obama held meetings with top bank executives telling them it's time to return the favor The way I see it our banks now have a greater obligation to the goal of a wider recovery He said but the president may be giving the financial sector too much credit. It was in a free fall"
+    },
+    {
+      "start": 29.34,
+      "end": 56.88,
+      "text": "and it was a very scary period,\" economist Martin Neil Bailey said. After the failure of Lehman Brothers, many of the world's largest banks feared the worst as the collapse of the housing bubble exposed investments in risky loans. Although he says the worst is over, Bailey says the banking crisis is not. More than 130 U.S. Banks failed in 2009."
+    },
+    {
+      "start": 57.04,
+      "end": 83.38,
+      "text": "He predicts high failure rates for smaller regional banks in 2010 as commercial real estate loans come due. So there may actually be a worsening of credit availability to small and medium sized businesses in the next year or so. Analysts say the biggest problem is high unemployment, which weakens demand and makes banks reluctant to land. But you, S."
+    },
+    {
+      "start": 83.5,
+      "end": 112.24,
+      "text": "Bank Corp chief Richard Davis sees the situation differently. We're probably more optimistic than the experts might be. With that in mind, we're putting in everything we can. Lending is the coal to our engine, so we want to make more loans. We have to find a way to qualify more people and not put ourselves at risk. While some economists predict continued recovery in the future, Bailey says the only certainty"
+    },
+    {
+      "start": 112.24,
+      "end": 142.16,
+      "text": "is that banks are unlikely to make the same mistakes twice. You know, forecasting's become a very hazardous business, so I don't want to commit myself too much. I don't think we know exactly what's going to happen, but it's certainly possible that we could get very slow growth over the next year or two. If the economy starts to shrink again, Bailey says it would make a strong case for a second stimulus, something the Obama administration hopes will not be necessary."
+    },
+    {
+      "start": 142.29,
+      "end": 194.67,
+      "text": "Questions 19 to 22 are based on the lecture you have just heard. Question 19. What does President Obama hope the banks will do? Question 20. What is Martin Neil Bailey's prediction about the financial situation in the future? Question 21. What does US Bank Corp. Chief Richard Davis say about its future operation? Question 22. What does Martin Neil Bailey think of a second stimulus to the economy?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "92",
+      "sectionId": "cet6_2016_06_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21,
+        22
+      ]
+    }
+  ]
+}

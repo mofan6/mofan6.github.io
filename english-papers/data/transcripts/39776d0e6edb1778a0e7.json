@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/39776d0e6edb1778a0e7.mp3",
+  "audioSHA256": "e9a7a47b11a096d3b51d93df1103afcd7f9541b173bf6999fd9490b73d5cea6c",
+  "duration": 216.538,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:50.476010+00:00",
+  "wordCount": 432,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.11,
+      "text": "Recording three. Today, I'd like to talk about what happens when celebrity role models get behind healthy habits, but at the same time promote junk food. Currently, there's mounting criticism of Michelle Obama's Let's Move campaign, which fights childhood obesity by encouraging youngsters to become more physically active and has signed on singer Beyonce and basketball player Shaquille O'Neal, both of whom also endorse sodas."
+    },
+    {
+      "start": 28.11,
+      "end": 56.0,
+      "text": "which are a major contributor to the obesity epidemic. Now, there's a lot more evidence of how powerful a celebrity, especially a professional athlete, can be an influencing children's behavior. In a report published by the Rudd Center for Food Policy and Obesity at Yale University, researchers studied 100 professional athletes and their endorsement contracts. The team focused on athletes."
+    },
+    {
+      "start": 56.0,
+      "end": 86.1,
+      "text": "since they are theoretically the best role models for active, healthy lifestyles for children. After sorting the deals by category, they determined that among the 512 brands associated with the athletes, most involved sporting goods, followed closely by food and beverage brands. Sports drinks, which are often high in sugar and calories, made up most of the food and drink deals, with soft drinks and fast food filling out the remainder."
+    },
+    {
+      "start": 86.22,
+      "end": 115.81,
+      "text": "Of the 46 beverages endorsed by professional athletes, 93% relied exclusively on sugar for all of their calories. It's no surprise that high profile athletes can influence children's eating behaviors, but the scientists were able to quantify how prevalent these endorsements are in the children's environment. Advertisements featuring professional athletes and their endorsed products tend to get impressive exposure on TV,"
+    },
+    {
+      "start": 115.81,
+      "end": 146.26,
+      "text": "radio, in print and online. And in 2010, the researchers reported that children ages 12 to 17 saw more athlete endorsed food and beverage brand commercials than adults. One reason any campaign wants a popular celebrity spokesperson is because kids are attracted to them no matter what they are doing. We can't expect kids to turn off that admiration when the same person is selling sugar. At best,"
+    },
+    {
+      "start": 146.26,
+      "end": 176.37,
+      "text": "Kids might be confused. At worst, they'll think the messages about soda are the same as the messages about water. But those two beverages aren't the same. If children are turning to athletes as role models, it's in their best interest if their idols are consistent. Consistent messaging of positive behaviors will show healthier lifestyles for kids to follow. Questions 23 to 25 are based on the lecture you have just heard."
+    },
+    {
+      "start": 176.53,
+      "end": 208.62,
+      "text": "Question 23. What is the aim of Michelle Obama's campaign? Question 24. What does research find about advertisements featuring professional athletes? Question 25. What does the speaker think kids' idols should do?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "95",
+      "sectionId": "cet6_2016_12_2_listening_7",
+      "questions": [
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "96",
+      "sectionId": "cet6_2016_12_3_listening_7",
+      "questions": [
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/11ed68d61ec6dc76fc57.mp3",
+  "audioSHA256": "3a663d617b8bbca81cb402c016284bd0074d013ec0204fef9f0bda1196ecd430",
+  "duration": 189.954,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:35.567055+00:00",
+  "wordCount": 374,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 32.75,
+      "text": "Conversation 2. Welcome to this week's episode of Book Talk. With me today is Heidi Brown, a historian who has written five critically acclaimed books about military history. Thanks for having me, John. I'm so excited to talk about my latest book, which was published last month. So, this book is a novel, your first attempt at that genre, and thus a bit of a departure for you. I'd say it's a major departure."
+    },
+    {
+      "start": 32.75,
+      "end": 66.1,
+      "text": "as it's not just a work of fiction. It's set 200 years in the future. Right, so how did that happen? You spent three decades writing about the past and focusing on the 18th and 19th centuries, and now you're speculating about the future. Well, after years of researching soldiers and chronicling their lives during battle, I just started wondering about other facets of their lives, especially their personal lives. I can see that."
+    },
+    {
+      "start": 66.9,
+      "end": 97.33,
+      "text": "Your novel is about soldiers, but it focuses on their relationships, especially the bonds between sons and mothers and men and their wives. Yes, that focus came about when I still intended to write another book of history. I started by researching soldiers' actual personal lives, studying their letters home. So, how did that history book become a novel? Well, I realized that the historical record was incomplete."
+    },
+    {
+      "start": 97.33,
+      "end": 129.46,
+      "text": "So I'd either have to leave a lot of gaps or make a lot more assumptions than a historian should. But why write a novel set in the future when your credentials are perfect for a historical novel? As a historian, any historical novel you write would have a lot of credibility. I felt too constrained working with the past, like what I wrote needed to be fact as opposed to fiction. But writing about the future gave me more freedom to imagine, to invent."
+    },
+    {
+      "start": 130.19,
+      "end": 182.0,
+      "text": "Well, having read your book, I'm glad you made that choice to move into fiction. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What does the man say about the woman? Question 6. What does the woman say about her newly published book? Question 7. What did the woman do before writing her new book? Question 8. What does the woman say about her writing history books?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "119",
+      "sectionId": "cet6_2021_12_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "120",
+      "sectionId": "cet6_2021_12_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

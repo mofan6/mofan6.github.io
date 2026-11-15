@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/02ac1cf94796ee8806a5.mp3",
+  "audioSHA256": "4696fb034392bc4f4a07ecfe1f2b0ec18a30aaf1d79bc7d5bc24953e982ef681",
+  "duration": 200.139,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:25.767199+00:00",
+  "wordCount": 398,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 33.39,
+      "text": "The conversation and the questions will be spoken only once. So, how long have you been a market research consultant? Well, I started straight after finishing university. Did you study market research? Yeah, and it really helped me to get into the industry. But I have to say that it's more important to get experience in different types of market research to find out exactly what you're interested in. So, what are you interested in?"
+    },
+    {
+      "start": 34.13,
+      "end": 64.75,
+      "text": "Well, at the moment, I specialize in quantitative advertising research, which means that I do two types of projects. Trackers, which are ongoing projects that look at trends or customer satisfaction over a long period of time. The only problem with trackers is that it takes up a lot of your time, but you do build up a good relationship with the client. I also do a couple of ad hoc jobs, which are much shorter projects."
+    },
+    {
+      "start": 65.58,
+      "end": 98.96,
+      "text": "What exactly do you mean by ad hoc jobs? It's basically when companies need quick answers to their questions about their consumers' habits. They just ask for one questionnaire to be sent out, for example. So, the time you spend on an ad hoc project tends to be fairly short. Which do you prefer, trackers or ad hoc? I like doing both, and in fact, I need to do both at the same time to keep me from going crazy."
+    },
+    {
+      "start": 99.79,
+      "end": 135.25,
+      "text": "I need the variety. Can you just explain what process you go through with a new client? Well, together we decide on the methodology and the objectives of the research. I then design a questionnaire. Once the interviewers have been briefed, I send the client a schedule and then they get back to me with deadlines. Once the final charts and tables are ready, I have to check them and organize a presentation. One last question."
+    },
+    {
+      "start": 135.98,
+      "end": 189.5,
+      "text": "What do you like and dislike about your job? As I said variety is important and as for what I don't like it has to be the checking of charts and tables Questions one to four are based on the conversation. You have just heard Question one. What position does the woman hold in the company? Question two, what does the woman specialize in at the moment? Question three, what does the woman say about trackers? question for"
+    },
+    {
+      "start": 189.5,
+      "end": 192.18,
+      "text": "What is the woman dislike about her job?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "92",
+      "sectionId": "cet6_2016_06_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

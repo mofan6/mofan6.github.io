@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/5fc253f1ad87027f83a2.mp3",
+  "audioSHA256": "b7110da92dd0831c0cc9855365c3501ffb0a2ebf4411df483690b68fca37a81f",
+  "duration": 202.042,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:57.549360+00:00",
+  "wordCount": 443,
+  "sourcePreviewMatch": 0.974,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.9,
+      "text": "recording too. In 1984, the World Chess Championships was called off abruptly due to the withered frame of a player who was competing for the title. He wasn't alone in experiencing the extreme physical effects of the game. Elite players can reportedly burn up to an absurd 6,000 calories in one day. Does that mean that thinking harder is a simple route to losing weight? Well, when the body is at rest,"
+    },
+    {
+      "start": 29.9,
+      "end": 56.72,
+      "text": "We know that the brain uses up a startling 20 to 25% of the overall energy. This level of utilization actually makes the brain the most energy expensive organ in the body and yet it makes up only 2% of the body's weight overall. So the more we put this organ to work, the more calories will burn. Technically, the answer is yes for cognitively difficult tasks."
+    },
+    {
+      "start": 56.85,
+      "end": 85.25,
+      "text": "What counts as a difficult mental task varies between individuals, but generally it could be described as something that the brain cannot solve easily using previously learned routines or tasks that change the conditions continuously. However, deep thinking will not burn off the calories gained from eating a sugary snack because in relation to the brain's huge overall energy usage, which is devoted to a multitude of tasks,"
+    },
+    {
+      "start": 85.25,
+      "end": 114.16,
+      "text": "the energy required just to think harder is actually comparatively tiny. We're unconscious of most of what uses up the brain's energy. A lot of that activity is unrelated to conscious activities like learning how to sing or play the guitar. The brain is able to allocate blood and thus energy to particular regions that are being active at that point, but the overall energy availability in the brain is thought to be constant."
+    },
+    {
+      "start": 114.32,
+      "end": 143.6,
+      "text": "So while there might be significant increases in energy use at localized regions of the brain when we perform difficult cognitive tasks, when it comes to the whole brain's energy budget overall, these activities don't significantly alter it. So why did the chess champion grow too skinny to compete in his chess competition? The general consensus is that it mostly comes down to stress and reduced food consumption, not mental exhaustion."
+    },
+    {
+      "start": 143.79,
+      "end": 189.58,
+      "text": "Keeping your body pumped up for action for long periods of time is very energy demanding. If you can't eat as often or as much as you can or would normally, then you might lose weight. Questions 19 to 22 are based on the lecture you have just heard. Question 19. What do we learn about the brain when the body is at rest? Question 20. What does the speaker say about the consumption of the brain's energy? Question 21."
+    },
+    {
+      "start": 189.58,
+      "end": 194.06,
+      "text": "What do we learn about the overall energy availability in the brain?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "113",
+      "sectionId": "cet6_2020_12_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

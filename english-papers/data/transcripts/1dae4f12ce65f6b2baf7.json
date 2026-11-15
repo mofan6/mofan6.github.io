@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/1dae4f12ce65f6b2baf7.mp3",
+  "audioSHA256": "19fb180fcb9c7d967e8693aaaacef1e36c9b133fedb0998ade965c8e244327f3",
+  "duration": 174.658,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:36.826753+00:00",
+  "wordCount": 311,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.22,
+      "text": "Passage 2. Believe it or not, human creativity benefits from constraints. According to psychologists, when you have less to work with, you actually begin to see the world differently. With constraints, you dedicate your mental energy to acting more resourcefully. When challenged, you figure out new ways to be better. The most successful creative people know that constraints give their minds the impetus to leap higher."
+    },
+    {
+      "start": 30.42,
+      "end": 57.14,
+      "text": "People who invent new products are not limited by what they don't have or can't do. They leverage their limitations to push themselves even further. Many products and services are created because the founders saw a limitation in what they use. They created innovation based on what was not working for them at the moment. Innovation is a creative person's response to limitation."
+    },
+    {
+      "start": 57.23,
+      "end": 86.61,
+      "text": "In a 2015 study which examined how thinking about scarcity or abundance influences how creatively people use their resources, Ravi Mehta at the University of Illinois and Meng Zhu at Johns Hopkins University found that people simply have no incentive to use what's available to them in novel ways. When people face scarcity, they give themselves the freedom to use resources in less conventional ways because they have to."
+    },
+    {
+      "start": 86.7,
+      "end": 116.11,
+      "text": "Obstacles can broaden your perception and open up your thinking processes. Consistent constraints help you improve at connecting unrelated ideas and concepts. Marissa Meyer, former vice president for search products and user experience at Google, once wrote in a publication on Bloomberg, constraints shape and focus problems and provide clear challenges to overcome. Creativity thrives best when constrained."
+    },
+    {
+      "start": 116.34,
+      "end": 166.74,
+      "text": "Questions 12 to 15 are based on the passage you have just heard. Question 12, what do psychologists say people do when they are short of resources? Question 13, what does the passage say about innovation? Question 14, what did a 2015 study by Ravi Mehta and Meng Zhu find? Question 15, what did Marissa Meyer once write concerning creativity?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "133",
+      "sectionId": "cet6_2024_06_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

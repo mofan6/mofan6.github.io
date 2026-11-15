@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/f33a35e7434dec43add3.mp3",
+  "audioSHA256": "70dc275f96ce3f6a6205226cc79370b9ce2fb89fe3edec57a13ea62b5251df67",
+  "duration": 195.786,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:35.565255+00:00",
+  "wordCount": 390,
+  "sourcePreviewMatch": 0.986,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 32.53,
+      "text": "conversation to. You wanted to see me? Yes. I'll get straight to the point. Over the past month or so, it has become apparent that your performance has dipped. You've been late to work several times these past few weeks, which is very uncharacteristic of you. But what really concerns me is your curtailed output. Lately, you seem to be constantly one step behind. What's going on? I'm sorry."
+    },
+    {
+      "start": 32.78,
+      "end": 64.56,
+      "text": "I'm going through some unfortunate family issues at the moment. It's a personal matter, so if you don't mind, I much prefer we don't get into it. Nevertheless, I expect it to have all blown over in another month or so. Do you need some time off? Actually, yes. Would it be possible to take the next two Mondays off? I was deliberating whether I should ask for this, but now that we're here. Sure thing."
+    },
+    {
+      "start": 64.75,
+      "end": 97.94,
+      "text": "But if you needed some leave, why didn't you ask for it earlier? I'm not sure why I guess I kind of felt bad asking for it You shouldn't feel bad asking for leave, especially if you need it. I know You're right. I'm sorry Look you've been with us almost five years and I personally really value your proficiency at your job It makes my job far easier in addition"
+    },
+    {
+      "start": 97.94,
+      "end": 131.57,
+      "text": "I can assure you that management as a whole also holds you in high regard. Thank you. What I need is for you to be back at your 100%. Are you sure taking two Mondays off will suffice? It'll be enough. I'm sure of it. Okay, good. So this is what we're going to do. You will take those days off, and I expect that you will gradually come back to your usual self. Then, in two months time..."
+    },
+    {
+      "start": 131.57,
+      "end": 183.52,
+      "text": "We will catch up again to see how you are faring. Sounds good. Thank you for your understanding. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What do we learn about the woman from the man's description? Question 6. What does the woman say she's experiencing at the moment? Question 7. What does the man say makes his job far easier? Question 8."
+    },
+    {
+      "start": 183.52,
+      "end": 187.86,
+      "text": "What agreement have the speakers reached by the end of the conversation?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "131",
+      "sectionId": "cet6_2023_12_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "132",
+      "sectionId": "cet6_2023_12_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

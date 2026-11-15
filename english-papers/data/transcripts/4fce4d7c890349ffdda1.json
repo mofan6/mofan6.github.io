@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/4fce4d7c890349ffdda1.mp3",
+  "audioSHA256": "07a2a7c4d7f383524f4b8f6b40f6ef1f13406d0c8c9c402501766a8f74b49403",
+  "duration": 214.61,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:48.037339+00:00",
+  "wordCount": 471,
+  "sourcePreviewMatch": 0.98,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.74,
+      "text": "recording too. As the American population grows, so does the number of American moms. But more than a century after Mother's Day became an official holiday, even as that number increases, the share of the American population who are mothers is at the lowest point in a quarter century. It's frequently noted that fertility rates are falling sharply in richer countries, but the less observed consequence of this trend"
+    },
+    {
+      "start": 27.74,
+      "end": 56.82,
+      "text": "is that a decline in births can also mean a decline in motherhood in general. According to my analysis of data from the Census Bureau, the decline of American motherhood is real, occurring very quickly, and may continue for some time yet. Not only are moms making up less of the population, but their characteristics are changing too, and in a way that might be linked to their proportional decline. Moms today tend to be then in the past."
+    },
+    {
+      "start": 56.94,
+      "end": 87.14,
+      "text": "Just looking at recent years, the change in age-specific birth rates has been drastic. In just the past few years, the peak childbearing age range for American women has advanced from that of 25 to 29 to that of 30 to 34. Meanwhile, childbearing among women under 20 has fallen by half or more, while childbearing among women 35 and older is rising. One positive consequence of this age shift"
+    },
+    {
+      "start": 87.14,
+      "end": 116.85,
+      "text": "is that a larger proportion of new mothers are economically prepared to raise children. Less positively, however, many women find that, as they age, they can't have as many kids as they would like. Plus, having children later in life can increase the risk of health complications. These finer points aside, one major consequence of the older moms trend is that fewer years of a woman's life are spent as a mother."
+    },
+    {
+      "start": 117.01,
+      "end": 144.72,
+      "text": "This means that, at any given time, a larger share of women and thus of the whole population will report not having children in government surveys. In other words, later motherhood means less motherhood. Even as motherhood rates decline, Mother's Day, of course, will endure. In fact, despite the demographic shift, retail spending on the holiday appears to be rising."
+    },
+    {
+      "start": 144.88,
+      "end": 173.02,
+      "text": "It is hard to say if Mother's Day spending is rising more than one would expect, given that the American population keeps growing. But one factor might be that the proportion of women who are the mothers of adult children is rising, and those adult children may spend more generously when it comes to celebrating the moms they no longer live with. Questions 19 to 22 are based on the lecture you have just heard. Question 19."
+    },
+    {
+      "start": 173.02,
+      "end": 206.67,
+      "text": "What does the speaker conclude from her analysis of the Census Bureau's data? Question 20. What does the speaker say is a positive consequence of the age shift in childbearing? Question 21. What might be one explanation for the rise in retail spending on Mother's Day?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "134",
+      "sectionId": "cet6_2024_06_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "135",
+      "sectionId": "cet6_2024_06_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

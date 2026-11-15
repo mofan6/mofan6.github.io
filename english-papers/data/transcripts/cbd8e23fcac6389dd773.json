@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "audio": "./data/audio/cbd8e23fcac6389dd773.mp3",
+  "audioSHA256": "4e7f3ba94a9821a7b823baea8af0d1cab9c41578f0ce23afab8e63de2f874637",
+  "duration": 147.882,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:10.943575+00:00",
+  "wordCount": 313,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.6,
+      "text": "Passage 1 Related to the use it or lose it law is the keep moving principle. We learn about stagnation from nature. A river that stops moving gets smelly. The same thing happens to people who stop moving, either mentally or physically. Those who play contact sports know that the player who usually gets hurt the most is the one who is standing still. Of course, you'll need some time to catch your breath every so often."
+    },
+    {
+      "start": 29.6,
+      "end": 54.03,
+      "text": "But the essential message is keep moving, extending, and learning. Ships last a lot longer when they go to sea than when they stay in the harbor. The same is true for airplanes. You don't preserve an airplane by keeping it on the ground. You preserve it by keeping it in service. We also get to live a long, healthy life by staying in service."
+    },
+    {
+      "start": 54.13,
+      "end": 83.89,
+      "text": "Longevity statistics reveal that the average person doesn't last very long after retirement. The moral here is don't retire. If a fellow says, I'm 94 years old and I've worked all my life, we need to realize that is how we got to be 94 by staying involved. George Bernard Shaw won a Nobel Prize when he was nearly 70. Benjamin Franklin produced some of his best writings at the age of 84."
+    },
+    {
+      "start": 84.02,
+      "end": 121.73,
+      "text": "And Pablo Picasso put brush to canvas right through his 80s. Isn't the issue how old we think we are? A bonus with the keep moving principle is that while we keep moving, we don't have a chance to worry. Hence, we avoid the dreaded paralysis by analysis. Questions nine to 11 are based on the passage you have just heard. Question nine, what does the speaker say about players of contact sports? Question 10."
+    },
+    {
+      "start": 121.73,
+      "end": 139.92,
+      "text": "What do longevity statistics reveal about the average person? Question 11. What bonus does the keep moving principle bring us? According to the speaker."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "109",
+      "sectionId": "cet6_2019_12_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

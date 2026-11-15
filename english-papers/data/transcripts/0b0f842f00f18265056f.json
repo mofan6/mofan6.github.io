@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "audio": "./data/audio/0b0f842f00f18265056f.mp3",
+  "audioSHA256": "a5e89151a8c522c8dfc19860c6b51e2359b35e9e2fcad5afdb95ad25002a98e0",
+  "duration": 171.0,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:18.492242+00:00",
+  "wordCount": 303,
+  "sourcePreviewMatch": 0.951,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.58,
+      "text": "seeking kids. Sports like rock climbing, surfing, skiing and mountain biking thus have lots of appeal. They don't have many of the rules and pressures of traditional team sports, but they still have all the benefits of outdoor physical activity. When properly supervised, extreme sports can be a part of a healthy, balanced life. Some adventure sports may be associated with high risks of injury."
+    },
+    {
+      "start": 29.58,
+      "end": 59.7,
+      "text": "so it's important for kids to figure out when to take risks and when not to. Risk-free activities deprive kids of the opportunity to test themselves and overcome their fears. But to some, these very risks are what makes these sports a bad choice. They say that extreme sports can often lead to devastating injuries, especially as young thrill-seekers may attempt feats that are too advanced for them."
+    },
+    {
+      "start": 59.86,
+      "end": 88.8,
+      "text": "But let's be real. Most kids do all kinds of dangerous stuff whether you want them to or not. Adventure sports have many of the same risks and dangers, but they have an additional sense of adventure, courage, and autonomy that is important to foster in young children. As always, it's up to parents to decide what's best for their kids, but if you do decide that adventure sports are a bit too much..."
+    },
+    {
+      "start": 88.8,
+      "end": 118.32,
+      "text": "Do try to introduce other forms of outdoor adventures into their lives. Camping under the stars, fishing, stargazing, or even just playing in the woods can help a lot in building the same sense of self-confidence and risk-taking as in adventure sports. Questions 9-11 are based on the passage you have just heard. Question 9. Why do extreme sports appeal to many kids?"
+    },
+    {
+      "start": 131.98,
+      "end": 158.8,
+      "text": "10. What does a speaker say about risk-free activities? 11. What should parents do if they decide adventure sports are a bit too much for their kids?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "128",
+      "sectionId": "cet6_2023_06_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "129",
+      "sectionId": "cet6_2023_06_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

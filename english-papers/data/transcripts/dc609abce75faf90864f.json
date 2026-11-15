@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/dc609abce75faf90864f.mp3",
+  "audioSHA256": "c38a1199713d22d377ca3072ff0b5ce7a32706a01ed7a4b6f229e2936c9bcb80",
+  "duration": 192.355,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:01.250606+00:00",
+  "wordCount": 371,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 34.86,
+      "text": "Conversation 2. So, how's our presentation about the restructuring of the company coming along? Fine. I'm putting the finishing touches to it now, but we'll have to be prepared for questions. Yes, there's already a feeling that this is a top-down change. We really need to get everyone on board. Well, there's been an extensive consultation period. I know, but there's always the feeling that if it isn't broke, don't fix it."
+    },
+    {
+      "start": 35.7,
+      "end": 70.93,
+      "text": "People are worried about their jobs, too. I think we need to stress that while there'll be some job changes, there won't be anyone getting dismissed. In fact, we're looking to take on more staff. Agreed. You can hardly blame people for worrying, though. We need to make it clear that it's not just change for change's sake. In other words, we really must make the case for why we are doing it. So, what's the outline of the presentation?"
+    },
+    {
+      "start": 71.73,
+      "end": 105.52,
+      "text": "I'll start with a brief review of the reasons for the change, that we really need to make a clean break to restart growth. After that, I'll outline the new company structures and who's going where. Then, I'll hand it over to you to discuss the timeline and summarize, and we'll take questions together at the end. Anything else? Oh, yeah. We should let the staff know the channels of communication, you know, who they can contact or direct questions to about these changes."
+    },
+    {
+      "start": 106.26,
+      "end": 139.54,
+      "text": "Yes. And we can collect some frequently asked questions and present some general answers. Hmm. And we'll make the presentation and the questions available via the company's own computer network, right? Yes. We'll make a page on the network where staff can download all the details. Alright. Perhaps we should do a practice run of the presentation first? You bet."
+    },
+    {
+      "start": 140.3,
+      "end": 184.4,
+      "text": "Questions five to eight are based on the conversation you have just heard. Question five, what is the man going to do? Question six, what does the man say about the restructuring? Question seven, what will the man explain first? Question eight, how can the staff learn more about the company's restructuring?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "107",
+      "sectionId": "cet6_2019_06_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "108",
+      "sectionId": "cet6_2019_06_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

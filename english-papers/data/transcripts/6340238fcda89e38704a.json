@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/6340238fcda89e38704a.mp3",
+  "audioSHA256": "80526b877beccd1f184b044ac4ff9df37952f55cb2f8082cd01f4dd63a438325",
+  "duration": 222.613,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:00.204872+00:00",
+  "wordCount": 368,
+  "sourcePreviewMatch": 0.882,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 38.83,
+      "text": "Have you decided yet what your end-of-semester business project will be on? Yes. How about you? Yes. Go on. You go first. I'm going to do it about beef. Beef? Yeah, beef. I'm going to design a business case study for a cow farm that supplies beef for the domestic market. Wow. That sounds very interesting and original."
+    },
+    {
+      "start": 39.66,
+      "end": 75.82,
+      "text": "Wherever did you get that idea? I don't know. It just came to me, I guess. But think about it. Beef consumption has been rising strongly over the past 20 years. As the economy continues to grow, consumer demand is expected to continue to increase for the foreseeable future. And currently, most of the beef is imported, which brings with it added fees. So why not raise cattle here? Of course."
+    },
+    {
+      "start": 76.56,
+      "end": 111.22,
+      "text": "Makes perfect sense. There's plenty of land out west. So if done right, it should be very profitable to raise our own cattle. Exactly. Seriously, that sounds like a great idea. You should genuinely look into it once we get our degrees. Thanks. So, your turn now. What are you doing your case study on? I was thinking about a car wash."
+    },
+    {
+      "start": 111.98,
+      "end": 145.1,
+      "text": "But it now seems like such a boring notion after hearing your brilliant idea. That's cool. I could see that working. After all, there's plenty of cars about, and those aren't going away anytime soon. While many people don't care how their car looks, many other people do. You've got yourself a vast and continual market. Right. So the idea is a large, self-cleaning car wash."
+    },
+    {
+      "start": 145.84,
+      "end": 184.46,
+      "text": "But I mean really big and well-outfitted, like they have in America. I was thinking of having it catered to high-end consumers in large cities. It could charge a profitable markup by offering just a bit more technical equipment and professional service than competitors. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What are the speakers mainly talking about in the conversation? Question 6."
+    },
+    {
+      "start": 192.21,
+      "end": 222.29,
+      "text": "What does the man say makes perfect sense? Question 7. What business does the woman say has a vast and continual market? Question 8. Who would the man's imagined business cater to?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "137",
+      "sectionId": "cet6_2024_12_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "138",
+      "sectionId": "cet6_2024_12_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

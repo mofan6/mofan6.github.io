@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "audio": "./data/audio/4a7a246e8baaa0c488f7.mp3",
+  "audioSHA256": "4f34b767ea2a4781497801d0c7a6abaf273e60558050e89e75cabed5880a8c9d",
+  "duration": 225.634,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:15.780802+00:00",
+  "wordCount": 445,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.94,
+      "text": "Recording 3. The Mediterranean diet is based upon the eating patterns of traditional cultures in the Mediterranean region. Several noted nutritionists and research projects have concluded that this diet is one of the most healthful in the world in terms of preventing such illnesses as heart disease and cancer and increasing life expectancy. The countries that have inspired the Mediterranean diet all surround the Mediterranean Sea."
+    },
+    {
+      "start": 29.07,
+      "end": 57.44,
+      "text": "These cultures have eating habits that developed over thousands of years. In Europe, parts of Italy, Greece, Portugal, Spain, and southern France adhere to principles of the Mediterranean diet, as do Morocco and Tunisia in North Africa. Parts of the Balkan region and Turkey follow the diet, as well as Middle Eastern countries like Lebanon and Syria. The Mediterranean region is warm and sunny."
+    },
+    {
+      "start": 57.44,
+      "end": 82.85,
+      "text": "and produces large supplies of fresh fruits and vegetables almost year-round that people eat many times a day. Wine, bread, olive oil, and nuts are other staples of the region and the Mediterranean Sea has historically yielded abundant quantities of fish. International interest in the therapeutic qualities of the Mediterranean diet began back in the late 1950s."
+    },
+    {
+      "start": 82.85,
+      "end": 113.15,
+      "text": "when medical researchers started to link the occurrence of heart disease with diet, DR, and cell keys performed an epidemiological analysis of diets around the world. Entitled the seven country study, it is considered one of the greatest studies of its kind ever performed. In it, keys gathered data on heart disease and its potential causes from nearly 13,000 men in Greece, Italy, Croatia, Serbia,"
+    },
+    {
+      "start": 113.15,
+      "end": 143.47,
+      "text": "Japan, Finland, the Netherlands, and the United States. The study was conducted over a period of decades. It concluded that the Mediterranean people in the study enjoyed some significant health advantages. The Mediterranean groups had lower mortality rates in all age brackets and from all causes, particularly from heart disease. The study also showed that the Mediterranean diet is as high or higher in fat than other diets."
+    },
+    {
+      "start": 143.47,
+      "end": 170.7,
+      "text": "obtaining up to 40% of all its calories from fat. It has, however, different patterns of fat intake. Mediterranean cooking uses smaller amounts of saturated fat and higher amounts of unsaturated fat, mostly in the form of olive oil. Saturated fats are fats that are found principally in meat and dairy products, although some nuts and vegetable oils also contain them."
+    },
+    {
+      "start": 170.9,
+      "end": 213.41,
+      "text": "Saturated fats are used by the body to make cholesterol and high levels of cholesterol have since been directly related to heart disease. Questions 23 to 25 are based on the lecture you have just heard. Question 23. What has research concluded about the Mediterranean diet? Question 24. What do we learn about the seven countries study? Question 25."
+    },
+    {
+      "start": 213.41,
+      "end": 217.71,
+      "text": "What do we learn about the Mediterranean people from the seven countries study?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "100",
+      "sectionId": "cet6_2017_12_1_listening_7",
+      "questions": [
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "102",
+      "sectionId": "cet6_2017_12_3_listening_7",
+      "questions": [
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

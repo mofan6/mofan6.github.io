@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/4f79fd33819c8de8103a.mp3",
+  "audioSHA256": "0b492cdeb7b103cf324368b37869374bde997f6daaab17f08de5767fdfe26381",
+  "duration": 174.266,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:02.427224+00:00",
+  "wordCount": 327,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 24.93,
+      "text": "Passage 2. Humans are aspirational, goal-seeking beings. Each of us, according to research, has an inborn drive to acquire. The dark side of this drive to acquire is being mindlessly driven to possess more and more things and to socially compare our stuff with all the stuff other people have in their lives. So the question is..."
+    },
+    {
+      "start": 24.93,
+      "end": 53.71,
+      "text": "How do we ensure we tap into our drive to acquire in positive ways that will benefit our wellbeing? One way is to become more intentionally aspirational. To be intentionally aspirational includes consciously aspiring to be the person you need to be to succeed in your professional and personal life. It also includes consciously aspiring to acquire things in your life that will positively impact your sense of wellbeing."
+    },
+    {
+      "start": 53.87,
+      "end": 83.79,
+      "text": "If you're not consciously, mindfully, and intentionally conscious of your inborn drive to acquire, you might be mindlessly pursuing all the wrong things. While your intentional aspirational goals will include the pursuit of acquiring things that will increase your sense of well-being, they ought to also include goals to help other people in your various life roles. Your intentional aspirational goals will also include striving to be your personal best"
+    },
+    {
+      "start": 83.79,
+      "end": 112.11,
+      "text": "a person of good character, integrity, and trustworthiness. Think about this from a practical rather than theoretical viewpoint. If you're not pursuing intentional aspirational goals, you have nothing to strive for. If you have nothing to strive for, you're putting yourself in the dangerous position of simply drifting through life and you'll not be able to experience, live, and enjoy all that life has to offer."
+    },
+    {
+      "start": 112.27,
+      "end": 173.94,
+      "text": "Questions 12 to 15 are based on the passage you have just heard. Question 12. What is the dark side of our inborn drive to acquire? Question 13. What might happen if we do not harness our inborn drive to acquire? Question 14. What does the passage say about our intentional aspirational goals? Question 15. What will you end up doing without pursuing intentional aspirational goals?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "137",
+      "sectionId": "cet6_2024_12_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "138",
+      "sectionId": "cet6_2024_12_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

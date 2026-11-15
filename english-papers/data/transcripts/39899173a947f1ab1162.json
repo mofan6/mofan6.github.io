@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "audio": "./data/audio/39899173a947f1ab1162.mp3",
+  "audioSHA256": "58d6e286084367edcdd164c425384c09626c548ee80f848c8a09792db5de6ff0",
+  "duration": 224.963,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:22.086621+00:00",
+  "wordCount": 466,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.45,
+      "text": "Recording one. Working for a new venture comes with a lot of risks. There's instability, unclear responsibilities, and the need to be a master of all trades. But the primary benefit is usually the passion and excitement associated with playing a role in a promising new company. The person to thank for that passion and excitement is almost always the entrepreneur."
+    },
+    {
+      "start": 26.58,
+      "end": 53.39,
+      "text": "There's something about the founders energy and enthusiasm that infects the rest of the team. The willingness to take risks may inspire others to be more courageous. The optimism and positivity may motivate people to focus less on trivial and unimportant matters. The celebration of milestones may prompt staff to be more grateful about their own accomplishments and privileges."
+    },
+    {
+      "start": 53.49,
+      "end": 81.78,
+      "text": "What becomes said in the firm's culture is a contagious collection of affirmative and positive emotions, which are usually shared among the team. Science has already done a good job of proving the results that follow. These include better processes, greater team cohesion, reduced conflict, and sharper alertness. But what is yet to be demonstrated is whether the founder's passion leads to increased team performance."
+    },
+    {
+      "start": 81.94,
+      "end": 110.03,
+      "text": "This was recently tested in research which analyzed the teams of 73 new companies across a range of industries such as IT, medicine, and energy. The CEOs were consulted once again years after the initial analysis and most shared their firm's performance reports so that their success could be more objectively measured. Entrepreneurial teams generally progress through three phases."
+    },
+    {
+      "start": 110.13,
+      "end": 135.12,
+      "text": "The first is inventing a product or service. The second is founding the venture to sell that product or service. And the third is developing the firm so it continues to grow. The researchers discovered that when the team is passionate about the third phase, developing the firm, there's a clear link to performance. But the first phase, a passion for invention,"
+    },
+    {
+      "start": 135.12,
+      "end": 161.14,
+      "text": "is not a reliable indicator that the firm will still be open for business a few years later. Likewise, the second, the passion for founding the venture doesn't necessarily translate into greater success. The solution to great team performance stems from a willingness to recruit others who could direct their passion towards the third phase of entrepreneurialism, developing the business."
+    },
+    {
+      "start": 161.26,
+      "end": 197.66,
+      "text": "Employing more staff can in itself be a risk for an entrepreneur as is paying them big dollars to attract them. On many occasions, the entrepreneurs reported not paying themselves a wage at all initially in order to cover salaries and expenses. Question 16 to 18 are based on the lecture you have just heard. Question 16, what does the speaker say about working for a new venture? Question 17."
+    },
+    {
+      "start": 197.66,
+      "end": 217.01,
+      "text": "What has science demonstrated regarding the positive culture of a new venture? Question 18 What does the speaker say about entrepreneurs at the initial stage of a new venture?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "116",
+      "sectionId": "cet6_2021_06_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "117",
+      "sectionId": "cet6_2021_06_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

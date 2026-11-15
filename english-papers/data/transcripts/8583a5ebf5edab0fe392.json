@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/8583a5ebf5edab0fe392.mp3",
+  "audioSHA256": "de8d88f78a5b8f27c11ddb25c66c885c4eac47ba5a2c884166703fb310a6d9d0",
+  "duration": 177.433,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:01.292631+00:00",
+  "wordCount": 372,
+  "sourcePreviewMatch": 0.979,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 31.63,
+      "text": "conversation to according to a study of race and equity in education black athletes are dropping out of college across the country at alarming rates with us to talk about the findings in this study is washington post columnist kevin blackstone good morning good morning how are you fine thank you what is new that you found in this study well this is sean harper's study"
+    },
+    {
+      "start": 31.63,
+      "end": 60.32,
+      "text": "and he points out that on major college campuses across the country, black males make up less than 3% of undergraduate enrollments. Yet, when you look at their numbers or percentages on the revenue generating sports teams of football and basketball, they make up well into 50 to 60% of those teams. So the idea is that they are really there to be part of the revenue generating working class of athletes on campus, and not necessarily there to be part of the educating class."
+    },
+    {
+      "start": 60.32,
+      "end": 90.35,
+      "text": "as most students in other groups are compared with other groups i think the numbers in this group at those 65 schools are something like just barely more than half of the black male athletes graduate at all exactly and what's really bad about this is these athletes are supposedly promised at least one thing is reward for all their blood and sweat and that is a college degree which can be a transformative tool in our society when you talk about upward mobility"
+    },
+    {
+      "start": 90.64,
+      "end": 119.92,
+      "text": "And that's really the troubling part about this. Well, this has been talked about so much really in recent years. Why hasn't it changed? Well, I think one of the reasons it hasn't changed is because there's really no economic pressure to change this. All of the incentive is really on winning and not losing on the field or on the court. Coaches do not necessarily have the incentive to graduate players."
+    },
+    {
+      "start": 120.69,
+      "end": 169.46,
+      "text": "Questions five to eight are based on the conversation you have just heard. Question five, what are the speakers talking about? Question six, what is the new finding about black male athletes in this study? Question seven, what is the graduation rate of black male athletes? Question eight, what accounts for black athletes failure to obtain a college degree according to the man?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "98",
+      "sectionId": "cet6_2017_06_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "99",
+      "sectionId": "cet6_2017_06_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

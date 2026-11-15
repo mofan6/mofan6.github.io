@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "audio": "./data/audio/1b1bdf6b348f9746ad51.mp3",
+  "audioSHA256": "f647221399f630c96617e8af93e5d5a66fe71d71659ea17bda10e38a67291b68",
+  "duration": 165.819,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:52.240399+00:00",
+  "wordCount": 320,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.63,
+      "text": "In America, at least, passion is a word that often comes up on job descriptions and in interviews. On the whole, passionate people are thought of in a positive light and considered likely to achieve their goals. But when it comes to predicting achievement, has the importance of passion been overstated? According to a new study from Stanford University, passion may be less important in certain cultures."
+    },
+    {
+      "start": 27.76,
+      "end": 57.01,
+      "text": "and the fact that passion is often seen as a key to achievement may reflect a distinctly Western model of motivation. The chief factor explored in the study was how individualistic a society was. In individualistic cultures, the researchers assert, people are more motivated by pursuing paths related to their passions. But those in collectivistic cultures are more likely to see themselves as part of a network."
+    },
+    {
+      "start": 57.14,
+      "end": 84.59,
+      "text": "They often place fulfilling obligations to others above focusing on their own interests. The researchers looked at data from nearly 60 countries. They found that, in science subjects, passion was positively correlated with academic achievements. Higher levels of enjoyment and interest also bolstered test scores. But the strength of this correlation wasn't the same across cultures."
+    },
+    {
+      "start": 84.69,
+      "end": 108.43,
+      "text": "Those in individualistic societies such as the US, Australia, and the UK showed a stronger link between passion and achievement. The effect of passion on performance was more subtle for those in more collectivistic societies such as Colombia or Thailand. These findings were mirrored in achievement in both mathematics and reading."
+    },
+    {
+      "start": 108.56,
+      "end": 150.02,
+      "text": "It's clear from the findings that passion isn't the only thing that motivates people to achieve their goals. Questions 9 to 11 are based on the passage you have just heard. Question 9. What are passionate people considered likely to do in America? Question 10. What does a new study from Stanford show about the importance of passion in predicting achievement? Question 11."
+    },
+    {
+      "start": 150.02,
+      "end": 157.87,
+      "text": "What did the researchers find about the effect of passion on academic achievement for those in more collectivistic societies?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "146",
+      "sectionId": "cet6_2026_06_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "147",
+      "sectionId": "cet6_2026_06_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

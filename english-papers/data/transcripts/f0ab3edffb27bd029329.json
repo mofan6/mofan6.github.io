@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "audio": "./data/audio/f0ab3edffb27bd029329.mp3",
+  "audioSHA256": "6522c64ecb9b322025a89d2b79206c439a613271f468a406b241cb1d045e5c08",
+  "duration": 155.626,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:02.198724+00:00",
+  "wordCount": 298,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.4,
+      "text": "passage one Forgiveness is the release of resentment or anger Forgiveness doesn't mean reconciliation We don't have to return to the same relationship nor do we have to accept the same harmful behaviors from an offender Forgiveness is vitally important for the mental health of certain victims It propels people forward rather than keeping them emotionally engaged in an injustice or trauma"
+    },
+    {
+      "start": 28.53,
+      "end": 56.34,
+      "text": "Carrying the hurt or anger of an offense leads the body to release stress chemicals. Eliminating the perpetual flow of those chemicals may also explain why forgiveness provides physical health benefits. There are scenarios in which forgiveness is not the best course. Sometimes a victim becomes more empowered when they give themselves permission not to forgive. Forgiveness can be challenging."
+    },
+    {
+      "start": 56.5,
+      "end": 85.33,
+      "text": "This is especially true when the offending party offers an insincere apology or maybe they haven't offered anything at all. However, it's often the healthiest path forward. It's important to cultivate forgiveness by developing compassion for the offender. Reflect on whether the act was due to malicious intent or whether it was caused by challenging circumstances in the offender's life. What about forgiving ourselves?"
+    },
+    {
+      "start": 85.49,
+      "end": 114.1,
+      "text": "We sometimes need to take responsibility for mistakes, but intense guilt and shame aren't a desirable outcome in the long run. Forgiving yourself may seem like an ambiguous process. You can begin by acknowledging that you are at fault. Take responsibility for the hurt you caused. Then, reflect on why the event occurred. Draw the lessons you learned and try to avoid committing a similar offense in the future."
+    },
+    {
+      "start": 114.26,
+      "end": 147.66,
+      "text": "Questions 9 to 11 are based on the passage you have just heard. Question 9. What does the passage say about forgiveness? Question 10. When is forgiveness especially challenging? Question 11. What should one do in order to forgive the offender?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "125",
+      "sectionId": "cet6_2022_12_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "126",
+      "sectionId": "cet6_2022_12_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

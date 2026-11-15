@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/4260330c4afd24a98f11.mp3",
+  "audioSHA256": "f2d31069426b5f1ae78e4f7a996c37d5f70c8357768ec8ae8a90b68e73e5b6ef",
+  "duration": 217.674,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:30.782374+00:00",
+  "wordCount": 458,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.06,
+      "text": "Recording 2. Reading with a young child is important, but does it matter whether you read from an electronic book or traditional print? As any parent knows, small children are generally keen on screens, so the finding from a new study that very young children enjoy electronic books more than printed picture books may not come as a huge surprise, but the following additional findings might. Both parents and children behave differently"
+    },
+    {
+      "start": 29.06,
+      "end": 55.02,
+      "text": "when reading electronic versus printed picture books, and the children who read the electronic books learn more. Previous studies of young children have suggested that electronic books, which incorporate extra features such as dictionaries and images that depict story events, may have advantages over print. In fact, multiple studies have found that electronic books support story comprehension"
+    },
+    {
+      "start": 55.02,
+      "end": 80.56,
+      "text": "and vocabulary gains beyond what is provided by printed books. But there's also work suggesting that children sometimes invest less mental effort in learning from electronic books, and the parents talk less about content when sharing such books. The study we're looking at today aims to give us a better understanding of how good electronic books are for young children. For this study,"
+    },
+    {
+      "start": 80.56,
+      "end": 109.33,
+      "text": "Researchers videoed children aged 17 to 26 months reading with one of their parents. Each parent and child pair was randomly assigned to read either two educational electronic books or two printed books with the same content. While the parent read the words in the printed books aloud, the electronic books had audio of voice actors reading the text. The researchers found that parents who read the printed books"
+    },
+    {
+      "start": 109.33,
+      "end": 137.42,
+      "text": "pointed more frequently to pages than parents who read the electronic books. But the opposite was true for the children. Children who read the electronic books also commented more on the content and learned more new words than the children who read printed books. This greater learning is ascribed to greater engagement with the electronic books. It's important to note that the electronic books in the study were simple."
+    },
+    {
+      "start": 137.55,
+      "end": 166.86,
+      "text": "While they included background music, animation and sound effects, there were no other extra features. It's also important to note that there's research on older children finding that electronic books don't always bolster learning. Parents and educators need to beware. Extra features in electronic books may increase children's participation with them. However, if these features don't draw attention to the educational content,"
+    },
+    {
+      "start": 166.86,
+      "end": 209.71,
+      "text": "they may not serve as a supportive feature. Questions 19 to 22 are based on the lecture you have just heard. Question 19, what finding from the new study might come as a huge surprise? Question 20, what do we learn about previous studies of young children reading electronic books? Question 21, what extra features should be included in electronic books to bolster children's learning?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "143",
+      "sectionId": "cet6_2025_12_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

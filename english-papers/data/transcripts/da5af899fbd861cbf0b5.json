@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/da5af899fbd861cbf0b5.mp3",
+  "audioSHA256": "5e58cbba2332cf30289259c6805580f5c5da1cca9e2346785cbf2dd898770689",
+  "duration": 207.971,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:03.651929+00:00",
+  "wordCount": 453,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.45,
+      "text": "Recording one. It's revision time for exams and dissertations. The pressure is on, so you'll want all the help you can get to aid your memory and raise your grades. As a nutrition expert, I want to say that eating well can make a real difference to your revision regime. So what brain-boosting food and drink would I recommend? Coffee can have numerous benefits. However, while coffee may make you more alert,"
+    },
+    {
+      "start": 28.45,
+      "end": 57.1,
+      "text": "Individuals can build up a tolerance, meaning this is short-lived. Coffee can also increase blood sugar and eventually cause lack of focus and energy. It's also worth noting that people react differently to coffee. Some people can drink it at midnight and go straight to sleep, whereas others get feelings of anxiety after a small amount. Also remember that coffee from a coffee shop may be stronger than coffee made at home."
+    },
+    {
+      "start": 57.33,
+      "end": 86.32,
+      "text": "So stop drinking coffee by 2 p.m. And have a maximum of two cups of coffee a day, but be aware of your own reaction to it. Whole grain foods will ward off hunger. Examples include porridge and whole wheat bread. Combining whole grain foods with protein will help keep your blood sugar levels balanced, which is essential for mood and concentration. Berries and nuts are a convenient and nutritious snack."
+    },
+    {
+      "start": 86.45,
+      "end": 115.92,
+      "text": "Blueberries, like many dark-colored fruits and vegetables, can slow down brain damage and age-related decline. Frozen berries are also a good choice. They are usually cheap, last longer, and don't lose their nutrients when frozen. But flavored and coated nuts are less healthy, as they contain added oil, salt, and sugar. Doctors often recommend taking vitamin supplements to top up on the nutrients you need."
+    },
+    {
+      "start": 115.92,
+      "end": 146.26,
+      "text": "but I would say food should always come before supplements. And the key to getting as many nutrients as possible is to eat a varied diet with lots of different colors, such as frozen berries and dark green vegetables. It's better to get everything you need from food and drink. For example, oranges contain not only vitamin C, which boosts the immune system, but also fiber and other components that you can't get packaged together in a tablet."
+    },
+    {
+      "start": 146.38,
+      "end": 183.5,
+      "text": "Don't forget to drink a proper amount of water, which can boost attention by almost 25% and can elevate your mood as well. Finally, don't skip meals. Eating regularly will help keep blood sugar balanced and feed the brain with the fuel it needs. Question 16 to 18 are based on the recording you have just heard. Question 16. What does the speaker recommend in this talk? Question 17."
+    },
+    {
+      "start": 191.25,
+      "end": 207.63,
+      "text": "What does the speaker warn against about coffee? Question 18. How can we get sufficient nutrients according to the speaker?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "137",
+      "sectionId": "cet6_2024_12_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "138",
+      "sectionId": "cet6_2024_12_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

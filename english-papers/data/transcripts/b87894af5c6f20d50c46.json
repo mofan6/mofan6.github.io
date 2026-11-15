@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/b87894af5c6f20d50c46.mp3",
+  "audioSHA256": "936b055bbdcf8200a099de6e9d8f7b034e1b37f12645f330bba8b656fce170ce",
+  "duration": 172.794,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:11.661660+00:00",
+  "wordCount": 313,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.14,
+      "text": "Passage 2. At the beginning of the 20th century, on the Gulf Coast in the U. S. State of Texas. There was a hill where gas leakage was so noticeable that schoolboys would sometimes set the hill on fire. Patty O'Higgins, a disreputable local businessman, became convinced that there was oil below the gassy hill. Oil wells weren't drilled back then. They were essentially dug."
+    },
+    {
+      "start": 28.24,
+      "end": 57.23,
+      "text": "The sand under the hill defeated several attempts by Higgins workers to make a proper hole. Higgins had forecast oil at a thousand feet, a totally made up figure. Higgins subsequently hired a mining engineer, Captain Anthony Lucas. After encountering several setbacks, Captain Lucas decided to use a drill and his innovations created the modern oil drilling industry. In January 1901,"
+    },
+    {
+      "start": 57.23,
+      "end": 87.18,
+      "text": "at 1,020 feet, almost precisely the depth predicted by Higgins' wild guess. The well roared and suddenly ejected mud and six tons of drilling pipe out of the ground, terrifying those present. For the next nine days until the well was capped, the well poured out more oil than all the wells in America combined. In those days, Texas was almost entirely rural, with no large cities and practically no industry."
+    },
+    {
+      "start": 87.34,
+      "end": 114.96,
+      "text": "Cotton and beef were the foundation of the economy. Higginswell changed that. The boom made some prospectors millionaires, but the sudden surplus of petroleum was not entirely a blessing for Texas. In the 1930s, prices crashed to the point that, in some parts of the country, oil was cheaper than water. That would become a familiar pattern of the boom or bust Texas economy."
+    },
+    {
+      "start": 115.12,
+      "end": 164.85,
+      "text": "Questions 12 to 15 are based on the passage you have just heard. Question 12, what did Texas businessman Patilio Higgins believe? Question 13, what prevented Higgins workers from digging a proper hole to get the oil? Question 14, what does the passage say about Captain Lucas's drilling method? Question 15, what do we learn about Texas oil industry boom?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "115",
+      "sectionId": "cet6_2021_06_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

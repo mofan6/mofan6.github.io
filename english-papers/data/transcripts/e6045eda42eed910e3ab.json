@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/e6045eda42eed910e3ab.mp3",
+  "audioSHA256": "1a04cc42db044c728a0a33d3fc5ddb95ab7b548ef2cc0f1c7dd467d0cf885f49",
+  "duration": 219.224,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:33.034302+00:00",
+  "wordCount": 462,
+  "sourcePreviewMatch": 0.986,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 21.97,
+      "text": "Recording 3. Earlier this month, the think tank called Onward published a report, a question of degree, which argues that degrees in the creative arts are not good value for money. Ministers, according to Onward, should crack down on courses that offer extremely limited value for money to students 10 years after graduation."
+    },
+    {
+      "start": 21.97,
+      "end": 51.66,
+      "text": "restricting the ability of such courses to recruit new students if the average graduate earns below the student loans payment threshold. Courses like science, technology, engineering and maths, and economics, where the average graduate earns a lot, should be favored. The report provides insight into a government review which looks at how to reform technical education and how to ensure students get good value for money. At first glance,"
+    },
+    {
+      "start": 51.66,
+      "end": 80.72,
+      "text": "it might even seem like onward have a point. According to their data, the majority of creative art students earn less than 25,000 pounds a year 10 years after graduation. The average male creative art students, indeed, apparently earn much less than they would had they simply never gone to university. This isn't really good for anyone, and it's certainly no good for graduates who are forced to endure a lifestyle where they can never save up."
+    },
+    {
+      "start": 80.72,
+      "end": 106.27,
+      "text": "never buy a house, never hope to retire. Onward have identified a real problem, but creative arts graduates from top universities like Oxford, with a high proportion of privately educated students, have fairly good work prospects, while 40% of all graduates, regardless of their degree, are on less than 25,000 pounds a year, five years after graduation."
+    },
+    {
+      "start": 106.27,
+      "end": 132.8,
+      "text": "This suggests that the problem isn't really to do with specific students studying specific degrees, but really with the economy as a whole. Regardless of what they've studied, young people find it hard to get ahead unless they're lucky enough to be born with successful parents. If ministers want to make education pay for young people, they need to look beyond the higher education sector towards the wider world."
+    },
+    {
+      "start": 132.8,
+      "end": 161.23,
+      "text": "The rewards that education gives us are not measurable. They are not always instantly obvious, and certainly not always direct. And education makes you a different person from the one you would have been if you hadn't received it. We need to look at the value of education not in the context of a bank balance, but of a life. If we continue to allow ourselves to be distracted with talk of value for money, we will all be made poorer as a result."
+    },
+    {
+      "start": 161.42,
+      "end": 211.28,
+      "text": "Questions 22 to 25 are based on the recording you have just heard. Question 22. What does Onward's report propose ministers should do? Question 23. What does the speaker think of Onward's arguments? Question 24. What do we learn about British people? Question 25. What does the speaker say actually accounts for the problem identified by Onward?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "130",
+      "sectionId": "cet6_2023_12_1_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

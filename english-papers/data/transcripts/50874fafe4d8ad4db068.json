@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/50874fafe4d8ad4db068.mp3",
+  "audioSHA256": "b1dbe9b1bb2ba97ddb03b4ab64a5cfe8c8073aca5dc9c730aa0c4fcae2713936",
+  "duration": 221.499,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:14.731785+00:00",
+  "wordCount": 483,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.16,
+      "text": "Recording three. Why do we stop making goals for ourselves and stop progressing in life? One reason is the belief that we should accept who we are and not constantly strive to improve ourselves. The mistake we make with this is that while self-acceptance is imperative, it should actually be used as the basis for growth. When we're not growing, learning, and seeking improvements in our lives, we tend to stagnate, accepting what is"
+    },
+    {
+      "start": 30.16,
+      "end": 59.89,
+      "text": "and stop believing we can be better. A key tool for creating goals and progressing is using our imagination. Yet, as is so often the case, by the time we've reached midlife, we've stopped dreaming about what we want to achieve and feel quite negatively about goal setting. Instead of feeling confidence, happiness, and satisfaction from achieving our goals, we feel we are always falling short. That leads to disappointment,"
+    },
+    {
+      "start": 59.89,
+      "end": 90.29,
+      "text": "and we stop dreaming. We stop imagining the life we'd like to have or the person we'd like to be, quickly finding ourselves shattered by the pain of our reality. Up until now, unless we work in the creative industry, we've found the idea of using play a bit childish. In the West, we're mostly operating from our heads, the rational mind. But it's beginning to be better understood because using our imagination is actually one of the most"
+    },
+    {
+      "start": 90.29,
+      "end": 118.03,
+      "text": "powerful things we could ever do. The problem with finding ourselves irritated for not achieving the goal is because the goal always changes and we're always adapting whether we realize it or not. What happens, therefore, is that we end up feeling like we're never going to reach our goals. And herein lies one of the biggest misconceptions and reasons for failure, dissatisfaction and unhappiness."
+    },
+    {
+      "start": 118.16,
+      "end": 148.11,
+      "text": "We measure against the goal rather than where we've come from. Dan Sullivan calls this the gap and the gain. We measure always against the goal, which we never feel we're reaching rather than the gain that is where we've come from. In measuring where we've come from rather than where we're trying to get to, we see results. We see things we've taken for granted or not noticed. It's a simple yet profound change in perception."
+    },
+    {
+      "start": 148.21,
+      "end": 192.75,
+      "text": "And what I love about it is the power it has to instantly shift us up a gear. It's so, so simple yet has an immediate positive impact on our thinking. Questions 23 to 25 are based on the lecture you have just heard. Question 22. What should self-acceptance be used as according to the speaker? Question 23. What do people tend to do when they have reached midlife? Question 24."
+    },
+    {
+      "start": 192.75,
+      "end": 213.55,
+      "text": "Why do we find ourselves irritated for not achieving the goal? Question 25. What does the speaker say has an immediate positive impact on our thinking? That's the end of listening comprehension."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "140",
+      "sectionId": "cet6_2025_06_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/7871b3ed38ee8a46239c.mp3",
+  "audioSHA256": "3b3dbade727d314397b8d860f5442ea6522f1879a9dc89531876de0c2e4503a0",
+  "duration": 209.059,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:13.510238+00:00",
+  "wordCount": 459,
+  "sourcePreviewMatch": 0.975,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.09,
+      "text": "recording too. Over the past 20 years, the internet has gradually become a dominant feature of our lives. It has changed how we communicate with each other, and it has definitely transformed the way we do business with each other. Marketing has also changed in a number of ways. For instance, in the past, consumers had to call a phone number and patiently wait on hold in order to get the information they wanted. Today,"
+    },
+    {
+      "start": 29.09,
+      "end": 58.77,
+      "text": "They want the information immediately. They'll go to the company's social media page and post comments and questions, expecting to receive an immediate response. If they don't get their questions answered soon, they'll move on to another company that will answer them quickly. Marketing departments today need to follow technological development. For example, this year's smartphone is smarter than last year's. Self-driving cars are now on the road."
+    },
+    {
+      "start": 58.9,
+      "end": 89.49,
+      "text": "Marketers have to do research on which technologies are coming into being. Otherwise, they risk being left behind in the virtual dust. Marketing has also changed due to the importance of video. People don't just want to read text, they want to watch things happening. Companies now have to explore how they can use video on a consistent basis to share information about their businesses. Fortunately, it's extremely easy to shoot something these days."
+    },
+    {
+      "start": 89.62,
+      "end": 120.3,
+      "text": "All you need is a smartphone. But what's the result of all this? Shorter attention spans. We aren't the same people that we were 20 years ago. Not only have we grown accustomed to getting the information we want instantaneously, our attention spans are much shorter. If something doesn't capture our attention within a few seconds, we're on to the next piece of content. Marketers need to figure out ways to speak directly to the customer's emotions."
+    },
+    {
+      "start": 120.3,
+      "end": 148.88,
+      "text": "and they need to figure out how to do that as quickly as possible. Once people are emotionally engaged, they'll stick with you. If marketing has changed this much in the past 20 years, imagine what the next 20 years will bring. In a recent survey, only 9% of marketers could say with confidence that their marketing efforts were actually working. Their confidence is being shaken because the rules of the game change every year."
+    },
+    {
+      "start": 149.04,
+      "end": 186.96,
+      "text": "That's why it's important for marketers to pay attention to the latest technological developments and consider collaborating with technological innovators. That way, they'll be moving at the same pace as the tech industry. Questions 19 to 22 are based on the lecture you have just heard. Question 19. What does the speaker say about today's consumers? Question 20. How do marketers capture consumers' attention as quickly as possible?"
+    },
+    {
+      "start": 194.8,
+      "end": 201.1,
+      "text": "Question 21. What does the speaker suggest marketers do to meet future challenges?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "127",
+      "sectionId": "cet6_2023_06_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

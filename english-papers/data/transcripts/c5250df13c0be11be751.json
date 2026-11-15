@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/c5250df13c0be11be751.mp3",
+  "audioSHA256": "70d8b52b8e0af6943708234eb4aa8cb0a8023efdc5aa3c6dc5cbdc238fcbb51f",
+  "duration": 209.786,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:06.058080+00:00",
+  "wordCount": 438,
+  "sourcePreviewMatch": 0.952,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.55,
+      "text": "recording too. Good evening. In 1959, on the day that I was born, a headline in Life magazine proclaimed, target Venus. There may be life there. It told of how scientists rode a balloon to an altitude of 80,000 feet to make telescope observations of Venus atmosphere and how their discovery of water raised hopes that there could be living things there. As a kid,"
+    },
+    {
+      "start": 27.55,
+      "end": 57.33,
+      "text": "I thrilled details of adventure in Isaac Asimov's juvenile science fiction novel Lucky Star and the Oceans of Venus. For many of my peers, though, Venus quickly lost its romance. The very first thing that scientists discovered with a mission to another planet was that Venus was not at all the earthly paradise that fiction had portrayed. It is nearly identical to our own planet in bulk properties such as mass, density,"
+    },
+    {
+      "start": 57.33,
+      "end": 85.38,
+      "text": "and size, but its surface has been cooked and dried by an ocean of carbon dioxide. Trapped in the burning death grip of a runaway greenhouse effect, Venus has long been held up as a cautionary tale for everything that could go wrong on a planet like Earth. As a possible home for alien life, it has been voted the planet least likely to succeed. But I have refused to give up on Venus."
+    },
+    {
+      "start": 85.38,
+      "end": 114.05,
+      "text": "and over the years my stubborn loyalty has been justified. The rocky views glimpsed by Venera 9 and other Russian landers suggested a tortured volcanic history. That was confirmed in the early 1990s by the American Magellan Orbiter, which used radar to peer through the planet's thick clouds and map outer-rich, varied, and dynamic surface. The surface formed mostly in the last billion years."
+    },
+    {
+      "start": 114.05,
+      "end": 137.84,
+      "text": "which makes it fresher and more recently active than any rocky planet other than Earth. Russian and American spacecraft also found hints that its ancient climate might have been wetter, cooler, and possibly even friendly to life. Measurements of density and composition imply that Venus originally formed out of basically the same stuff as Earth."
+    },
+    {
+      "start": 138.1,
+      "end": 165.65,
+      "text": "that presumably included much more water than the tiny trace we find blowing in the thick air today. Thus, our picture of Venus at around the time life was getting started on Earth is one of warm oceans, probably rich with organic molecules splashing around rocky shores and volcanic vents. The Sun was considerably less bright back then, so Venus was arguably a cozier habitat for life than Earth."
+    },
+    {
+      "start": 165.94,
+      "end": 201.84,
+      "text": "Questions 19 to 22 are based on the lecture you have just heard. Question 19. What do we learn from the Life Magazine article? Question 20. What are scientists' findings about Venus? Question 21. What information did Russian and American space probes provide about Venus?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "107",
+      "sectionId": "cet6_2019_06_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "108",
+      "sectionId": "cet6_2019_06_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

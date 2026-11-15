@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "audio": "./data/audio/82a29c971451a8edc89f.mp3",
+  "audioSHA256": "4c73d9370a46a02f7ea04fcdb256b98e2738e85f93905abffd4e8316ea09c422",
+  "duration": 210.819,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:50.082523+00:00",
+  "wordCount": 406,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.16,
+      "text": "Recording three. An American researcher who studied 600 millionaires found how rich you can get comes down to six wealth factors. She found that six behaviors are related to net worth potential. Regardless of age or income, these were thriftiness, confidence, responsibility, planning, focus, and social indifference. Being thrifty comes as no great surprise. Spending above your means."
+    },
+    {
+      "start": 30.16,
+      "end": 59.89,
+      "text": "Spending instead of saving for retirement, spending in anticipation of becoming wealthy, makes you a slave to the paycheck. Even with an astronomical level of income, she wrote, to properly build wealth, experts recommend saving 20% of your income and living off the remaining 80%. Having confidence is another key characteristic as it helps people to be thrifty. It takes confidence to live within your means."
+    },
+    {
+      "start": 60.02,
+      "end": 87.28,
+      "text": "It also takes confidence to invest properly. Instead of making investing decisions with your emotions, financial planners advise that you should leave your investments alone and focus on a long-term investment plan. But people can't invest or manage their own money without accepting responsibility for the outcomes. Many millionaires take on personal responsibility and most also happen to be self-made."
+    },
+    {
+      "start": 87.28,
+      "end": 113.52,
+      "text": "meaning they didn't acquire their wealth through luck. Millionaires don't count on anyone else to make them rich and they don't blame anyone else if they fall short. They focus on things they can control and align their daily habits to the goals they have set for themselves. They tend to be goal-oriented and hard workers, which enables them to plan financially and focus on seeing those plans through."
+    },
+    {
+      "start": 113.58,
+      "end": 143.38,
+      "text": "92% of millionaires surveyed developed a long-term plan for their money and 97% almost always achieve the goals they set for themselves. And it is these behaviors that make it easy for them to be socially indifferent. They resist lifestyle creep, the tendency to spend more whenever one earns more. Essentially, they don't yield the pressure to buy the latest thing or to keep up with others or what they have acquired."
+    },
+    {
+      "start": 143.47,
+      "end": 196.5,
+      "text": "Instead of being focused on what might make them happy today, they're focused on their long-term wealth building plan. Questions 23 to 25 are based on the lecture you have just heard. Question 22. What do experts recommend concerning being thrifty? Question 23. How does confidence help people to be thrifty? Question 24. How do millionaires react when they fail in their investment? Question 25."
+    },
+    {
+      "start": 196.5,
+      "end": 202.86,
+      "text": "Why does the speaker say millionaires are socially indifferent? That's the end of listening comprehension."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "121",
+      "sectionId": "cet6_2022_06_1_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "122",
+      "sectionId": "cet6_2022_06_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "123",
+      "sectionId": "cet6_2022_06_3_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

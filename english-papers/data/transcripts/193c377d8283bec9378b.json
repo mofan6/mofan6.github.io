@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/193c377d8283bec9378b.mp3",
+  "audioSHA256": "2d79ad2473c16933bec596f01e5d81d614e15a1797b2e1e662731d4da7d90958",
+  "duration": 211.468,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:09.573196+00:00",
+  "wordCount": 390,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 24.34,
+      "text": "Conversation 2. What do we learn about the man from the conversation? Today I'm talking to the renowned botanist Jane Forster. Thank you for inviting me to join you on the show, Henry. Recently, Jane, you've become quite a celebrity since the release of your latest documentary. Can you tell us a little about it?"
+    },
+    {
+      "start": 25.1,
+      "end": 56.91,
+      "text": "Well, it follows my expedition to study the vegetation indigenous to the rainforest in equatorial areas of Southeast Asia. You certainly get to travel to some very exotic locations. It was far from glamorous, to be honest. The area we visited was accessible only by canoe, and the living conditions in the hut were primitive, to say the least. There was no electricity, and our water supply was a nearby stream."
+    },
+    {
+      "start": 57.71,
+      "end": 92.78,
+      "text": "How were the weather conditions while you were there? The weather was not conducive to our work at all, since the humidity was almost unbearable. At midday, we stayed in the hut and did nothing. It was too humid to either work or sleep. How long did your team spend in the jungle? Originally, we planned to be there for a month, but in the end, we stayed for only two weeks. Why did you cut the expedition short? Halfway through the trip."
+    },
+    {
+      "start": 92.78,
+      "end": 126.8,
+      "text": "We received news that a hurricane was approaching, and we had to evacuate at very short notice. That sounds like a fascinating anecdote. It was frightening. The fastest evacuation route was through River Rapids. We had to navigate them carrying all of our equipment. So overall, was the journey unsuccessful? Absolutely not. We gathered a massive amount of data about the local plant life."
+    },
+    {
+      "start": 127.6,
+      "end": 161.54,
+      "text": "Why do you put up with such adverse conditions? Botany is an obsession for me. Many of the destinations I visit have stunning scenery, and I get to meet a variety of people from all over the world. So where will your next destination be? I haven't decided yet. Then we can leave it for another occasion. Thanks. Questions 5 to 8 are based on the conversation you have just heard."
+    },
+    {
+      "start": 161.54,
+      "end": 203.5,
+      "text": "What does the man want Jane Forrester to talk about? Question 6. Why does the woman describe her experience as far from glamorous? Question 7. Why did the woman and those who went with her end their trip halfway? Question 8. What does the woman think of Jane Forrester?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "115",
+      "sectionId": "cet6_2021_06_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

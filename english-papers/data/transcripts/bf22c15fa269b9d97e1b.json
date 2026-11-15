@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/bf22c15fa269b9d97e1b.mp3",
+  "audioSHA256": "e8857a2b997383e392f0c3df8e8f3c1f81d2454b9c167b901b99ed75ffaa6bcc",
+  "duration": 213.835,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:47.698041+00:00",
+  "wordCount": 462,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.71,
+      "text": "recording one. Today, I'm going to talk about a very special kind of person. Psychologists call them masters of deception. Those rare individuals with a natural ability to tell with complete confidence when someone is telling a lie. For decades, researchers and law enforcement agencies have tried to build a machine that will do the same thing. Now, a company in Massachusetts says that by using magnetic brain scans"
+    },
+    {
+      "start": 29.71,
+      "end": 59.28,
+      "text": "they can determine with 97% accuracy whether someone is telling the truth. They hope that the technology will be cleared for use in American courts by early next year. But is this really the ultimate tool for you, the lawyers of tomorrow? You will not find many brain scientists celebrating this breakthrough. The company might be very optimistic, but the ability of their machine to detect deception has not provided credible proof."
+    },
+    {
+      "start": 59.47,
+      "end": 88.88,
+      "text": "That's because the technology has not been properly tested in real-world situations. In life, there are different kinds of lies and diverse contexts in which they're told. These differences may elicit different brain responses. Does their hypothesis behind the apply in every case? We don't know the answer because studies done on how reliable this machine is have not yet been duplicated. Much more research is badly needed."
+    },
+    {
+      "start": 89.04,
+      "end": 117.79,
+      "text": "Whether the technology is eventually deemed reliable enough for the courts will ultimately be decided by the judges Let's hope they're wise enough not to be fooled by a machine that claims to determine truthfulness at the flip of a switch They should also be skeptical of the growing tendency to try to reduce all human traits and actions to the level of brain activity Often they do not map that easily moreover"
+    },
+    {
+      "start": 117.79,
+      "end": 145.1,
+      "text": "Understanding the brain is not the same as understanding the mind. Some researchers have suggested that thoughts cannot properly be seen as purely internal. Instead, thoughts make sense only in reference to the individual's external world. So while there may be insights to be gained from matching behavior to brain activity, those insights will not necessarily lead to justice in a court of law."
+    },
+    {
+      "start": 145.26,
+      "end": 174.13,
+      "text": "Problems surround the use of machines to spot deception, at least until it has been rigorously tested. A high-tech test that can tell when a person is not telling the truth sounds too good to be true. And when something sounds too good to be true, it usually is. Questions 16 to 18 are based on the lecture you have just heard. Question 16. What have researchers and law enforcement agencies try to do?"
+    },
+    {
+      "start": 181.9,
+      "end": 205.78,
+      "text": "Question 17. How do many brain scientists respond to the Massachusetts company's so-called technological breakthrough? Question 18. What does the speaker think of using a high-tech test to determine whether a person is telling the truth?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "106",
+      "sectionId": "cet6_2018_12_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/4353dfba9562329c8427.mp3",
+  "audioSHA256": "9db75e2d9d1a5465478f4494afd44155c8dc91d1576cb565e94b7fafd434c147",
+  "duration": 196.442,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:26.116029+00:00",
+  "wordCount": 399,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.78,
+      "text": "Conversation 2. Hi, Tony. Today, we're talking about how managers can get along better with young people at work. We often hear young people today have a poor work ethic. That's not really justified, though, is it? Not really. In reality, young people of this age group are as varied and multifaceted as any other generation."
+    },
+    {
+      "start": 29.55,
+      "end": 61.74,
+      "text": "Yeah, but if you are struggling to work with young people in your workspace, what can you do? Well, it's essential to connect with them to learn about their values. It's also really important to recognize the way young people want to balance their work life with their personal life. So, they generally don't want to defer happiness in return for career advancement? Absolutely! They are not willing to sacrifice their personal lives for their work lives."
+    },
+    {
+      "start": 61.74,
+      "end": 92.27,
+      "text": "and this leads people to equate that with an unwillingness to work hard. Right, but that couldn't be further from the truth, could it? Young people will work extremely hard during their defined work hours, but they expect to have their time off, like weekends and nights, free from work. So, how should managers go about assessing young people's productivity? Generally, young people believe their productivity should not be measured by the number of hours they work."
+    },
+    {
+      "start": 92.27,
+      "end": 124.16,
+      "text": "since someone can work for eight hours and accomplish next to nothing of significance for the company. Instead, young people measure their productivity levels by the quality of the work they perform. But we often hear that young people want to feel more than just being a part of a big machine. Such a perspective can be hard to discredit, can't it? It's important to legitimize their work. Young workers want to work on projects that matter to themselves."
+    },
+    {
+      "start": 124.16,
+      "end": 171.46,
+      "text": "the company or the world at large. They must feel the need to stay working at a company whose values align with their own. Thanks for your advice. Questions five to eight are based on the conversation you have just heard. Question five. According to the woman, what view about today's young people is not really justified? Question six. What does the man say is important for managers to get along better with young workers? Question seven."
+    },
+    {
+      "start": 171.46,
+      "end": 188.5,
+      "text": "How do young people measure their productivity levels according to the man? Question 8. What companies does the man think would appeal to young workers?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "143",
+      "sectionId": "cet6_2025_12_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/b9df861b50d6eb173864.mp3",
+  "audioSHA256": "c3ecf9e41f79e3bcf05b97fc825a00f0bcae66b4212a3f7067cb12c9cd5553ca",
+  "duration": 162.579,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:01.819984+00:00",
+  "wordCount": 308,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.38,
+      "text": "Passage 2. There are at least four major problems with work in America today. Work can be alienating. Workers are often not in control of how they work, when they work, what is done with the goods and services they produce, and what is done with the profits made from their work. Workers are not paid the full value of their labor. Real wages have not kept pace with productivity, driving economic inequality,"
+    },
+    {
+      "start": 28.38,
+      "end": 53.94,
+      "text": "and a decline in labor's share of income. People are time poor. In the U.S., full-time employees work an average of eight. 72 hours per day, despite productivity, increases. Long working hours contribute to the feeling of time poverty, which has an adverse effect on psychological well-being. Automation puts jobs and wages at risk."
+    },
+    {
+      "start": 54.1,
+      "end": 82.35,
+      "text": "Technological innovation could in theory liberate people from the 40-hour work week, but unless changes are made to the structure of work, automation will simply exert downward pressure on wages and further diminish work opportunities. So, what can be done to alleviate these problems? There are competing visions of the best way to arrive at a solution. One vision is what's known as the post-work position."
+    },
+    {
+      "start": 82.48,
+      "end": 112.08,
+      "text": "The post-work theorists believe that work should not hold a central position in our lives or take up so much of our time. They assert that, although doing some work might be necessary, meaning purpose and social value reside in the communities and relationships built and sustained outside of the workplace. Thus, life should be seen as an end in itself. Questions 12 to 15 are based on the passage you have just heard."
+    },
+    {
+      "start": 112.24,
+      "end": 154.58,
+      "text": "Question 12. What do we learn about American workers from the passage? Question 13. What does the passage say long working hours contribute to? Question 14. What does automation do according to the passage? Question 15. What do post-work theorists advocate?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "139",
+      "sectionId": "cet6_2025_06_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "141",
+      "sectionId": "cet6_2025_06_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

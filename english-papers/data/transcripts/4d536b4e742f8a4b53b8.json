@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/4d536b4e742f8a4b53b8.mp3",
+  "audioSHA256": "0f24ebf8611bfc442fec594ae1c7d9b0d2d911a0c7e136a9ef53ba2ebe2a3c4b",
+  "duration": 212.21,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:46.762191+00:00",
+  "wordCount": 461,
+  "sourcePreviewMatch": 0.969,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.04,
+      "text": "Recording one. If you read an article about a controversial issue, do you think you'd realize if it had changed your beliefs? No one knows your own mind like you do. It seems obvious that you would know if your beliefs had shifted. And yet, a new paper in the Quarterly Journal of Experimental Psychology suggests that we actually have very poor awareness of our own belief change."
+    },
+    {
+      "start": 25.04,
+      "end": 53.81,
+      "text": "meaning that we will tend to underestimate how much we've been swayed by a convincing article. The researchers recruited over 200 undergraduates across two studies and focused on their beliefs about whether physical punishment of kids is an effective form of discipline. The students reported their initial beliefs about whether physical punishment is an effective way to discipline a child on a scale from one, completely disbelieve, to nine,"
+    },
+    {
+      "start": 53.81,
+      "end": 84.45,
+      "text": "completely belief. Several weeks later, they were given one of two research-based texts to read. Each was several pages long and either presented the arguments and data in favor of physical punishment or against it. After this, the students answered some questions to test their comprehension and memory of the text. Then, the students again scored their belief in whether physical punishment is effective or not. Finally,"
+    },
+    {
+      "start": 84.45,
+      "end": 114.93,
+      "text": "The researchers asked them to recall what their belief had been at the start of the study. The students' belief about physical punishment changed when they read a text that argued against their own initial position. Crucially, the memory of their initial belief was shifted in the direction of their new belief. In fact, their memory was closer to their current belief than their original belief. The more their belief had changed, the larger this memory bias tended to be."
+    },
+    {
+      "start": 114.93,
+      "end": 140.78,
+      "text": "suggesting the students were relying on their current belief to deduce their initial belief. The memory bias was unrelated to the measures of how well they'd understood or recalled the text, suggesting these factors didn't play a role in memory of initial belief or awareness of belief change. The researchers concede that this research was about changes to mostly moderate beliefs."
+    },
+    {
+      "start": 140.91,
+      "end": 171.14,
+      "text": "It's likely the findings would be different in the context of changes to extreme or deeply held beliefs. However, our beliefs on most topics are in the moderate range, and as we go about our daily lives reading informative material, these intriguing findings suggest we are mostly ignorant of how what we just read has updated and altered our own position. Questions 16 to 18 are based on the lecture you have just heard. Question 16."
+    },
+    {
+      "start": 171.14,
+      "end": 204.27,
+      "text": "What does a new paper in the Quarterly Journal of Experimental Psychology suggest? Question 17. What happened when the students read a text that argued against their own initial position? Question 18. What did the researchers concede concerning their findings?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "134",
+      "sectionId": "cet6_2024_06_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "135",
+      "sectionId": "cet6_2024_06_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

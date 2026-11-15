@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "audio": "./data/audio/599621df38c4107b9c4f.mp3",
+  "audioSHA256": "6d76314bdfe280e04639b13d9eac2bda3eb256743cc6250b8f88a60c92df3410",
+  "duration": 152.024,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:36.569696+00:00",
+  "wordCount": 308,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.14,
+      "text": "Passage 1. There are many factors that impact our health. These include our finances, our emotions, and the way we work. Education is one such factor. Research suggests that higher levels of education can lead to better health and even greater longevity. But what about the education of your partner? New research seeks to answer this question. Researchers use data from a longitudinal study."
+    },
+    {
+      "start": 27.14,
+      "end": 52.69,
+      "text": "The data came from surveys first administered to high school seniors in 1957. The surveys ended in 2011. The team found that a person whose spouse had a higher level of education tended to report better health. This remained the case when adjusting for other factors such as participants' own education, social background, and health status before and after marriage."
+    },
+    {
+      "start": 52.82,
+      "end": 81.1,
+      "text": "The authors suggest that high levels of education provide shared social, intellectual, emotional, and financial resources. These include things like higher levels of emotional intelligence, particular skills or knowledge, or more money. The researchers concede that an individual's own level of education is clearly important for their health, but they assert that individuals also can reap the benefits of their partner's education."
+    },
+    {
+      "start": 81.23,
+      "end": 107.89,
+      "text": "It is noteworthy that the effects varied by gender. For women, health was more closely correlated to their spouse's education than for men. The team suggests this may be related to the time period of the study. Women in this sample had lower levels of education and lower occupational achievements than the men. The researcher's hypothesis is that this made the husband's resources more likely to have a shared impact."
+    },
+    {
+      "start": 108.18,
+      "end": 144.08,
+      "text": "Questions 9 to 11 are based on the passage you have just heard. Question 9. What does research suggest about a higher level of education? Question 10. What do we learn from the finding of the new research? Question 11. What does the passage say about the man in the sample of the new research?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "131",
+      "sectionId": "cet6_2023_12_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "132",
+      "sectionId": "cet6_2023_12_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

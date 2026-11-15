@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "audio": "./data/audio/07763a5abffdf3d180f8.mp3",
+  "audioSHA256": "fb6cb7a37ba106f3c8ee067fd3a11f17115d97e978c7361b0b73825eac5b576f",
+  "duration": 232.234,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:41.498553+00:00",
+  "wordCount": 470,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.41,
+      "text": "Recording three. By the end of 2016, anyone who had been paying even passing attention to the news headlines was highly likely to conclude that everything was terrible and that the world was going to hell. It was easy to feel depressed by the wars in different parts of the world, the spread of deadly viruses or terror attacks. Yet 2016 was the best year in the history of humanity."
+    },
+    {
+      "start": 27.57,
+      "end": 57.79,
+      "text": "Child mortality was roughly half what it was as recently as 1990 and 300,000 more people gained access to electricity each day. Every single measure of material and environmental welfare in America, Europe, Asia, Africa, and the world as a whole has improved rather than deteriorated. We are living in history's most peaceful era with violence of all kinds and steep decline. Those are the facts."
+    },
+    {
+      "start": 57.79,
+      "end": 86.96,
+      "text": "So why aren't we all optimists? In a 2015 survey for YouGov, 65% of British people and 81% of the French said they thought the world was getting worse. However, according to numerous sensible statistics, these people are simply wrong. Nobody in their right mind should wish to have lived in a previous century. Yet people do. Why? Our prevailing mood of despair is irrational."
+    },
+    {
+      "start": 86.96,
+      "end": 116.98,
+      "text": "It says more about us than it does about how things really are. It is best explained as the result of various psychological biases that served a purpose for our evolutionary ancestors, but now, in a media-saturated era, constantly mislead us. Once upon a time, it was of great survival value to be worried about everything that could go wrong. This is what makes bad news especially compelling. In our evolutionary past,"
+    },
+    {
+      "start": 116.98,
+      "end": 146.88,
+      "text": "It was a very good thing that our attention could be easily seized by negative information, since it might well indicate a dangerous risk to our own survival. The caveman who always assumed there was a lion behind the next rock would usually be wrong, but he'd be much more likely to survive and reproduce than one who always assumed the opposite. But that was all before newspapers, television, and the internet. In today's hyper-connected times,"
+    },
+    {
+      "start": 146.88,
+      "end": 172.14,
+      "text": "Our addiction to bad news just leads us to vacuum up depressing or enraging stories from across the globe. Whether these news stories threaten us or not, we conclude that things are much worse than they actually are. Really good news, on the other hand, can be a lot harder to spot in a newspaper because predictable daily events, by definition, aren't news."
+    },
+    {
+      "start": 172.37,
+      "end": 224.27,
+      "text": "Questions 22 to 25 are based on the recording you have just heard. Question 22. What is one of the facts stated by the speaker? Question 23. What do we learn about most British and French people in a 2015 survey for YouGov? Question 24. What is our prevailing mood of despair indicate? Question 25. What was a very good thing in our evolutionary past?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "131",
+      "sectionId": "cet6_2023_12_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "132",
+      "sectionId": "cet6_2023_12_3_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

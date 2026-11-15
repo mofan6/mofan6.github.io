@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/75fff54db22ce47d942a.mp3",
+  "audioSHA256": "925b190132e179f1c6cfa0d3c57a7618930e4249ad36f0dcb0f72f2e8fb5a8bb",
+  "duration": 207.666,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:29.530165+00:00",
+  "wordCount": 456,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.52,
+      "text": "Recording one. Research recently carried out by my team suggests that fish may be self-aware. A certain species of fish recently passed the well-known mirror test. This is a test that demonstrates self-recognition in animals. Only a few animals, such as humans, apes, dolphins, and some birds, can recognize themselves in a mirror."
+    },
+    {
+      "start": 25.65,
+      "end": 48.69,
+      "text": "And only these animals capable of self recognition will attempt to remove marks placed on their skin after noticing them in the reflection. This ability suggests a level of higher intelligence and awareness. This is not shown by children until around 18 months. Until now, no fish has demonstrated the ability."
+    },
+    {
+      "start": 48.78,
+      "end": 78.7,
+      "text": "But our experiments show the fish in question will scrape up against hard surfaces to remove marks placed on its body by our researchers after viewing itself in a mirror. The behaviors we observe leave little doubt that this fish behaviorally fulfills all criteria of the mirror test as originally laid out. The fish in our study never attempted to remove the marks when no mirror was present or when the marks were just placed on the mirror."
+    },
+    {
+      "start": 78.86,
+      "end": 105.78,
+      "text": "Unmarked fish also did not attempt to remove marks from themselves when interacting with a marked fish on the other side of a window. These results show either that fish are self-aware or that the mirror test, which is considered to the gold standard test used to denote higher intelligence, may be flawed. What is less clear is whether these behaviors should be considered as evidence that fish are self-aware"
+    },
+    {
+      "start": 105.78,
+      "end": 134.74,
+      "text": "even though in the past these same behaviors have been interpreted as self-awareness in so many other animals. Depending on your position, you might reject the interpretation that these behaviors in a fish satisfy passing the test at all. But on what objective basis can you do this when the behaviors they show are so functionally similar to those of other species that have passed the test? Results from our research raise more questions than answers."
+    },
+    {
+      "start": 134.83,
+      "end": 162.99,
+      "text": "What if self-awareness develops like an onion, building layer upon layer, rather than appearing all at once? Perhaps, in order to explore self-awareness further, we should stop looking at responses to the mirror as a decisive test. Only with a richer theory of the self and a larger test battery will we be able to determine all of the various levels of self-awareness, including where exactly fish fit in."
+    },
+    {
+      "start": 163.18,
+      "end": 199.73,
+      "text": "Question 16 to 18 are based on the lecture you have just heard. Question 16, what do we learn about the well-known mirror test? Question 17, what does the study by the speaker's team show about the fish they experimented with? Question 18, what does the speaker say about the results of their research?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "143",
+      "sectionId": "cet6_2025_12_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

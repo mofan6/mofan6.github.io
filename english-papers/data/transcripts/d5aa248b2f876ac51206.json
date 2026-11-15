@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/d5aa248b2f876ac51206.mp3",
+  "audioSHA256": "07ab3fc6fef4a95e8e79513ff9422cd5e76e2efdadad38167cf59bf7086377a5",
+  "duration": 168.977,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:53.313983+00:00",
+  "wordCount": 308,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.34,
+      "text": "Why does nature create patterns? The reason patterns often appear in nature is simple. The same basic physical or chemical processes occur in many patterned substances and organisms as they form. Whether in plants and animals or rocks, foams and ice crystals, the intricate patterns that happen in nature come down to what's happening at the level of atoms and molecules."
+    },
+    {
+      "start": 27.44,
+      "end": 55.28,
+      "text": "A pattern in nature is any regularly repeated arrangement of shapes or colors. Some of the most striking examples include the six-sided arrays of rocks at Giant's Causeway in the United Kingdom and the colorful stripes and spots on tropical fish. Patterns like these begin to form at a small scale when materials undergo processes like drying, freezing, wrinkling, diffusing, and reacting."
+    },
+    {
+      "start": 55.41,
+      "end": 83.94,
+      "text": "These changes then give rise to complex patterns at a larger scale that people can see. Imagine delicate frozen crystals on a window during winter. What creates that pattern? When water freezes, its molecules begin clustering together. Water molecules have a particular bent shape that causes them to stack into clusters as they freeze. As the cluster grows, many outside factors"
+    },
+    {
+      "start": 83.94,
+      "end": 110.99,
+      "text": "including humidity and temperature, begin to affect its overall shape. If the water is freezing on a window, for example, random imperfections on the glass surface affect the stacking and create the larger pattern. But scientists do not always know the purpose of a pattern or even if there is one. The molecular processes involved are simple enough that they might generate a pattern by coincidence."
+    },
+    {
+      "start": 111.15,
+      "end": 161.04,
+      "text": "Questions 12 to 15 are based on the passage you have just heard. Question 12, what does the passage say is a pattern in nature? Question 13, what gives rise to complex patterns at a larger scale? Question 14, what is the example of frozen crystals on a window shell? Question 15, what might molecular processes produce according to the passage?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "146",
+      "sectionId": "cet6_2026_06_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "147",
+      "sectionId": "cet6_2026_06_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

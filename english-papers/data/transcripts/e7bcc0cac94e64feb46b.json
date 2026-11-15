@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/e7bcc0cac94e64feb46b.mp3",
+  "audioSHA256": "389796060da8e04041bbc824be38af2820040d233ced2d6aaf3db275688b9d50",
+  "duration": 179.546,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:19.532418+00:00",
+  "wordCount": 308,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.32,
+      "text": "Passage 2. For some Americans, going out to dinner is a treat planned and budgeted for. For others, it's just a daily occurrence. And that second group of people is becoming the majority as the number of Americans who enjoy cooking is declining. In the early 2000s, researcher Eddie Yoon conducted a survey to ascertain Americans' attitudes to cooking."
+    },
+    {
+      "start": 26.45,
+      "end": 55.97,
+      "text": "The survey found that 15% of Americans loved to cook, 50% said they hated to cook, and 35% reported mixed feelings. When Yoon conducted the same survey 15 years later, only 10% of respondents reported a love of cooking, 45% said they hated it, and 45% had mixed feelings. Yoon asserts cooking is akin to sewing. As recently as the early 20th century,"
+    },
+    {
+      "start": 55.97,
+      "end": 85.81,
+      "text": "many Americans sewed their own clothing. Today, the vast majority of Americans buy clothing. Only a tiny minority still sell, and they do it mainly as a hobby. Yoon believes the number of home cooks will diminish in a similar fashion. Currently, the average American household spends over $3,000 per year on dining out. However, what people save in convenience, they lose in cash."
+    },
+    {
+      "start": 86.03,
+      "end": 115.18,
+      "text": "Take buying lunch on work days, for example. People spend, on average, $10 per meal when they buy lunch. Making your own lunch, meanwhile, will cost less. One survey found people only spend, on average, $6. 30 when they bring lunch prepared at home. Americans growing aversion to spending time in the kitchen signifies a host of challenges for the grocery industry."
+    },
+    {
+      "start": 115.31,
+      "end": 165.74,
+      "text": "It's likely to detrimentally impact family finances as well. Questions 12 to 15 are based on the passage you have just heard. Question 12. What do an increasing number of Americans do, according to the passage? Question 13. What does Eddie Yun think cooking is akin to? Question 14. What will Americans be able to do by making their own lunch? Question 15."
+    },
+    {
+      "start": 165.74,
+      "end": 171.63,
+      "text": "What does the passage say signifies a host of challenges for America's grocery industry?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "142",
+      "sectionId": "cet6_2025_12_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "144",
+      "sectionId": "cet6_2025_12_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

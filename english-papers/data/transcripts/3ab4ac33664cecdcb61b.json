@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "audio": "./data/audio/3ab4ac33664cecdcb61b.mp3",
+  "audioSHA256": "5a38c98a6d7f1159536f67604cb279a9c826dca4873dc969823ab6fb93ab9ec9",
+  "duration": 158.929,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:27.162998+00:00",
+  "wordCount": 301,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.83,
+      "text": "Passage 1. Many restaurants are trying to persuade customers to eat more sustainably, moving away from environmentally unfriendly meat towards greener dishes. Although it sounds counterintuitive, restaurants which include specific vegetarian sections on their menus may be unintentionally encouraging customers to eat meat, a new study suggests. Behavioral scientist Linda Bacon, one of the study's authors, said,"
+    },
+    {
+      "start": 28.83,
+      "end": 57.74,
+      "text": "Restaurants can have a positive impact on the environment by encouraging their customers to choose more plant-based food and less meat. However, our findings suggest that while certain restaurant menu designs can encourage some consumers to make pro-environmental food choices, they can have the opposite effect on others. The study involved 750 people, half of whom frequently ate vegetarian food and half of whom rarely ate it."
+    },
+    {
+      "start": 57.97,
+      "end": 84.08,
+      "text": "No vegetarians were included They were given different menus and asked to choose a meal as if they were eating out with friends Placing vegetarian dishes in a separate section did not have a significant effect on the choices made by infrequent vegetarian food eaters But it did have a notable effect on the frequent eaters lowering their chance of picking a vegetarian option by 65%"
+    },
+    {
+      "start": 84.21,
+      "end": 111.5,
+      "text": "The researchers also discovered that presenting a vegetarian dish as the chef's recommendation or including a more appealing description of a non-meat meal leads to a greater proportion of infrequent vegetarian eaters choosing a vegetarian option. But again, these altered menu designs backfired with those who ate vegetarian food more frequently, leading them to be less likely to choose a vegetarian dish."
+    },
+    {
+      "start": 111.73,
+      "end": 150.99,
+      "text": "Questions 9 to 11 are based on the passage you have just heard. Question 9. What does a new study suggest about restaurants, including vegetarian sections on their menus? Question 10. How is the study carried out on 750 participants? Question 11. How do altered menu designs affect frequent eaters of vegetarian food?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "143",
+      "sectionId": "cet6_2025_12_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

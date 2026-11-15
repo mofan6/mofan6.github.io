@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "audio": "./data/audio/d071ded9550d258e43e0.mp3",
+  "audioSHA256": "30c266cf477201a48289c7356eedb9dd25e33f356703cc4f4a6b6daf4cd763c7",
+  "duration": 238.875,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:24.717672+00:00",
+  "wordCount": 480,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.19,
+      "text": "Recording 3. Good afternoon. In today's talk, we'll discuss how managers can get their staff to do what they are asked. Much to their frustration, managers often struggle to get their staff to comply with even simple instructions. Often they blame their employees. They don't read emails. They don't listen. They don't care. That kind of thing. But according to recent research conducted in Australia,"
+    },
+    {
+      "start": 30.19,
+      "end": 59.86,
+      "text": "It looks like it's not the employee's fault, but the manager's. It's easy to understand why people sometimes disobey procedures intentionally. Occasionally, it's because they're pressured to finish in a short time. At other times, they may disagree with the spirit of the procedure, the effort demanded, the time consumed, the lack of potential effectiveness. And every now and then, they just don't want to. Maybe deliberately,"
+    },
+    {
+      "start": 59.86,
+      "end": 86.88,
+      "text": "or out of stubbornness. So apart from that, what else gets in the way of procedural compliance? The research scholars surveyed 152 blue collar workers from two separate sites in the mining industry. They asked the workers a range of procedure related questions, such as whether they found the procedures useful, how confident they felt in their job, how comfortable they were to speak up in the workplace."
+    },
+    {
+      "start": 86.88,
+      "end": 113.17,
+      "text": "and how closely they followed any new procedures set by their managers. They were also asked to rate the extent to which they perceive their supervisors to be helpful. That last statement was the most instructive because, as the researchers found, there was a remarkably strong correlation between how helpful supervisors were perceived to be and how likely their employees were to follow their directives."
+    },
+    {
+      "start": 113.36,
+      "end": 142.35,
+      "text": "Supervisors' helping behavior was found to be motivational in nature. It increased employees' perception of the likelihood of success in the attainment of job goals and therefore fostered a willingness to dedicate their effort and ability to their work. In short, managers should be ongoing role models for the change. As the saying goes, do as I do, not as I say. To affect behavioral change,"
+    },
+    {
+      "start": 142.35,
+      "end": 170.77,
+      "text": "What's most required is interaction and involvement, the human touch, and naturally, processes that add value. Although procedures are designed to guide and support employees' work, employees, it seems, can't always be expected to comply with procedures that are not seen as useful. And, of course, managers shouldn't keep resending emails. They're an effective tool for the sharing of data and reports."
+    },
+    {
+      "start": 170.77,
+      "end": 215.98,
+      "text": "But they're a hopeless tool if what a manager is desiring is a change in behavior. Questions 23 to 25 are based on the lecture you have just heard. Question 22. Why are managers often frustrated with their employees? Question 23. Why do employees sometimes disobey procedures intentionally? Question 24. When are employees more likely to follow instructions, according to the researchers?"
+    },
+    {
+      "start": 223.76,
+      "end": 230.93,
+      "text": "Question 25. What does the speaker say about emails? That's the end of listening comprehension."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "116",
+      "sectionId": "cet6_2021_06_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "117",
+      "sectionId": "cet6_2021_06_3_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

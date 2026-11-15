@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/bf5fa493a49d8e2cf3d1.mp3",
+  "audioSHA256": "7f389fd1ca40567fe6beeca221bd9a4d85a52b108b49ddeef0551a585989b712",
+  "duration": 222.594,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:14.835450+00:00",
+  "wordCount": 473,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.61,
+      "text": "Recording 3. You might be surprised to learn that the benefits of friendships extend beyond people's social life and into their work, which is interesting when considering the extent to which people sacrifice friendships or at least the time they spend with friends because of the extended hours they're devoting to work. Just last week, I was remarking to a colleague that I'm content with only one social engagement per week, but according to recent research,"
+    },
+    {
+      "start": 28.61,
+      "end": 54.45,
+      "text": "That's evidently not enough. In an initial study of more than 700 respondents, scholars from an American university analyzed the impact that friends, as opposed to family, have on self-esteem and well-being. Friends came out substantially on top. That's because to be someone's mate is a voluntary act, unlike family, who people rarely get to choose."
+    },
+    {
+      "start": 54.58,
+      "end": 83.12,
+      "text": "The researchers found that when people choose to cultivate and maintain supportive friendships with an individual, it means that the person is valued and worthy of their limited time. Such sentiments of value and worthiness boost our self-esteem. The second study comprised more than 300 participants. It proved that the better we feel about ourselves, the more likely we'll perform our job confidently and competently."
+    },
+    {
+      "start": 83.22,
+      "end": 108.94,
+      "text": "This follow-up study found that non-work friends even improve people's job satisfaction. They have as much of an impact on how much they love their jobs as do the friends they have at work despite not actually being at our place of work. These types of friends tend to be our preferred outlet for venting about work-related matters. This is an avenue that may not be available at the office."
+    },
+    {
+      "start": 109.1,
+      "end": 134.26,
+      "text": "So even though friendships can be easy to neglect when confronted by pressures at work or even pressures at home, neglecting our friends can turn out to be harmful and counterproductive. That's why, when determining how to create a better work-life balance, we need to consider not only how to balance work and family demands, but also how to cultivate and sustain supportive friendships."
+    },
+    {
+      "start": 134.35,
+      "end": 161.68,
+      "text": "It's for this reason that managers should never discriminate when it comes to requests from employees for flexible work arrangements. It's irrelevant whether their need for a desired schedule is due to, say, parenting responsibilities or a craving to hang out with a best mate. What matters is the opportunity to engage in a nourishing activity outside of work that will definitely have a follow-on effect at work."
+    },
+    {
+      "start": 161.87,
+      "end": 214.67,
+      "text": "Questions 23 to 25 are based on the lecture you have just heard. Question 22, what does the speaker say is interesting? Question 23, what did researchers from an American university analyze in their initial study? Question 24, what did the second study find about non-work friends? Question 25, what does the speaker suggest managers do? That's the end of listening comprehension."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "127",
+      "sectionId": "cet6_2023_06_1_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

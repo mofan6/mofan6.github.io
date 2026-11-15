@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "audio": "./data/audio/eda83cfc3c67f7abdf71.mp3",
+  "audioSHA256": "b6b23a62290bdbc6584414a1c0210a662830b6b1a4fd61cd4ce4a99df1486890",
+  "duration": 233.674,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:23.572059+00:00",
+  "wordCount": 474,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.93,
+      "text": "Recording three. More and more people travel for a variety of reasons. Many are tourists, but many venture forth on personal or professional business. Whatever the reason for traveling, a common complaint of travelers is the impersonal accommodations they find. After spending five consecutive nights in five similar hotels, the business traveler may find it difficult to remember what happened from day to day."
+    },
+    {
+      "start": 28.93,
+      "end": 55.95,
+      "text": "or even what towns were visited. And the tourist may get the mistaken impression that all cities are pretty much the same, at least as far as decoration, food and service are concerned. To combat this sense of impersonal sameness, travelers are taking advantage of in-home hospitality or bed and breakfast arrangements. Bnbs, I mean bed and breakfast arrangements, are private homes."
+    },
+    {
+      "start": 55.95,
+      "end": 83.66,
+      "text": "which offer lodging and breakfast in a very personalized, friendly setting. For decades, BNBS have been the classic ways of visit Europe, especially the British Isles, and in fact, they are not really a new idea in America. The tradition dates back to colonial times, when ends were few and far between, and the weary traveler had to depend on the kindness of strangers for a meal and a bed."
+    },
+    {
+      "start": 83.76,
+      "end": 113.82,
+      "text": "But the revival of BNBES as desirable accommodations is a fairly recent phenomenon. If the idea of operating a BNB arouses your interest, there are several factors to consider before plunging into this business. The first consideration is your property, not only the building itself, but the location. If you live near a famous historical site or in a popular destination, such as New York City or Washington, D.C.,"
+    },
+    {
+      "start": 113.82,
+      "end": 143.15,
+      "text": "Your home can be fairly simple, yet still do well as a B&B. On the other hand, if your home is architecturally unique or has facilities for the traveler, such as a private entrance, private bath, or swimming pool, people may be willing to go some distance to reach you. Another important factor is the lifestyle of you and your family. You must take into account whether all members of the family truly enjoy visitors."
+    },
+    {
+      "start": 143.15,
+      "end": 173.07,
+      "text": "want to repeatedly discuss local sites and activities, and have the time and energy to handle the additional cooking, cleaning, laundry, and bookkeeping involved. The final consideration is a financial one. Potential BNB hosts must be realistic about opportunities for income. While BNBs usually have low initial costs, experts estimate it would take at least five rooms rented regularly for the host to earn a living from BNB."
+    },
+    {
+      "start": 173.23,
+      "end": 225.71,
+      "text": "Questions 23 to 25 are based on the lecture you have just heard. Question 22. What is a common complaint of travelers, according to the speaker? Question 23. What is said about bed and breakfast arrangements? Question 24. What is the first thing you have to consider if you want to start a BNB business? Question 25. What does the speaker say potential BNB hosts must be realistic about?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "142",
+      "sectionId": "cet6_2025_12_1_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "144",
+      "sectionId": "cet6_2025_12_3_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

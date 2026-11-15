@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/9b5ec9bb72d44b6f2fe3.mp3",
+  "audioSHA256": "d42a115a50bf63e1f46391a8e492e140c6fcf5c83593c9978abdd4e4fe5b0263",
+  "duration": 223.069,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:24.870186+00:00",
+  "wordCount": 389,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 37.71,
+      "text": "Conversation 1. I must say, I love our canteen. It's such a great meeting point. Yeah, it really is, both for students and teachers. Shame about the food. What do you mean? I think the food is fine. I would say the food is just okay. But the prices are absurd. Don't you agree? I don't, actually. I personally think they're perfectly appropriate."
+    },
+    {
+      "start": 38.48,
+      "end": 71.02,
+      "text": "If it's overpriced, why does it get so frantically busy at lunch times? You make a good point. I guess a lot of it is good value. Maybe even most of it. However, don't you think $6 for a slice of apple crumble is beyond most students' budgets? Yes, desserts are overpriced. I'll give you that. To be honest, I've forgotten about those as I never eat them."
+    },
+    {
+      "start": 71.82,
+      "end": 106.03,
+      "text": "I never really crave sweet things or any fancy delicacies. What I always go for is their scrambled eggs. They have such a great variety. Yeah, those are good. They also come out really fast. Actually, that's one of the best things about the canteen. The speed. If I fancy something more substantial than a sandwich, but I don't have much time for lunch, the university canteen is always a good option."
+    },
+    {
+      "start": 106.8,
+      "end": 144.0,
+      "text": "The kitchen staff work at such a brisk pace. They really deserve to be complimented for it. Totally. And it's such a great environment, too. Like, the entire building is beautiful. It is very nice. The massive glass windows make all the difference. I think they're so cool. Apparently, they did a massive renovation a few years ago. It cost them a pretty penny. Yeah."
+    },
+    {
+      "start": 144.0,
+      "end": 184.88,
+      "text": "I'm not surprised. It's a very versatile space, suitable both for eating and relaxing. And for working. You're right. Working, too. I've used my laptop there once or twice, and there's always a group project or meeting going on at the far end. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What does the woman say about the food at the canteen? Question 2."
+    },
+    {
+      "start": 184.88,
+      "end": 215.15,
+      "text": "How does the woman feel about the canteen's sweet things or fancy delicacies? Question 3 What does the man say is one of the best things about the canteen? Question 4 What did the canteen undergo a few years ago?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "143",
+      "sectionId": "cet6_2025_12_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

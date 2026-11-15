@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/28553a3c3e2cdd9f1f8b.mp3",
+  "audioSHA256": "3746ffdefed62691d394a3b819895fd4b0057deb0fad8d5a6d68c1e52104217a",
+  "duration": 204.691,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:07.283625+00:00",
+  "wordCount": 435,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.54,
+      "text": "Recording three. I'm a psychology professor at the University of British Columbia. I specialize in cultural psychology, examining similarities and differences between East Asians and North Americans. Our research team has been looking at cultural differences in self-enhancing motivations, how people have positive feelings towards not only themselves, but things connected to themselves. For example, when you own something,"
+    },
+    {
+      "start": 29.54,
+      "end": 58.13,
+      "text": "You view it as more valuable than when you don't own it. It's called the endowment effect. The strength of that effect is stronger in Western cultures than in East Asian cultures. So we've been looking at other ways of seeing whether this motivation to view oneself positively is shaped by cultural experiences. We've also started to look at how culture shapes sleep. We are still in the exploratory stages of this project."
+    },
+    {
+      "start": 58.13,
+      "end": 88.21,
+      "text": "Although what's noteworthy is that East Asians on average sleep about an hour and a half less each night than North Americans do. And it's not a more efficient sleep, not like they're compressing relatively more value out of their hours. Other studies have found that even infants in East Asia sleep about an hour less than European infants. So we're trying to figure out how culture shapes the way you sleep. Our experiment does not take place in a sleep lab."
+    },
+    {
+      "start": 88.37,
+      "end": 117.07,
+      "text": "Instead, we lend people motion detecting watches and they wear them for a week at a time. Whenever they are not having a shower or swimming, they keep it on. These kinds of watches are used in sleep studies as a way of measuring how long people are sleeping, how efficient their sleep is, and whether they are waking up in the night. Ideally, I'd like to take this into a controlled lab environment. We'll see where the research points us."
+    },
+    {
+      "start": 117.17,
+      "end": 146.29,
+      "text": "We usually start off with the more affordable methods. And if everything looks promising, then it'll justify trying to build a sleep lab and study sleep across cultures that way. Why do we study sleep? Sleep is something that has really been an unexplored topic cross-culturally. I'm attracted to it because culture isn't something that only shapes the way our minds operate. It shapes the way our bodies operate, too."
+    },
+    {
+      "start": 146.29,
+      "end": 196.62,
+      "text": "and sleep is at the intersection of those. Questions 23 to 25 are based on the lecture you have just heard. Question 22, what does the speaker mainly study? Question 23, what does the speaker say about North Americans? Question 24, how did the speaker conduct the sleep study? Question 25, what does the speaker say about research on sleep?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "107",
+      "sectionId": "cet6_2019_06_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "108",
+      "sectionId": "cet6_2019_06_3_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

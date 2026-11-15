@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/d4b9f11e6b0fc12b677e.mp3",
+  "audioSHA256": "b989b3d20cc4864dabbf2d2c4f32d313ccce82a87a12128abf31790a24129a53",
+  "duration": 212.914,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:23.345520+00:00",
+  "wordCount": 444,
+  "sourcePreviewMatch": 0.977,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.25,
+      "text": "recording too. Aging is a curious thing and people's desire to beat it and death has become an industry worth hundreds of billions of dollars. Despite the huge investment into research, aging remains somewhat obscure, although there are certain things researchers do understand. They know that women tend to have longer lifespans, living on average six years longer than men."
+    },
+    {
+      "start": 27.38,
+      "end": 56.14,
+      "text": "No one is really certain of the reason for this. Although the speculation centers around the idea that women are more capable of surviving or handling disease than men. For virtually every disease, the effects are greater on men than they are on women. Some suggest that women's immune systems benefit from their tendency to prioritize and nurture social connections. But for me, this explanation is hardly convincing."
+    },
+    {
+      "start": 56.27,
+      "end": 85.28,
+      "text": "Researchers also know, to an extent, what causes aging. For 60 years, it was believed that cells would continue to divide forever. It was only uncovered in relatively recent times that older people's cells divide a smaller number of times than younger people's. Only cancer cells, in fact, are capable of dividing forever. Human cells have a limited reproductive ability. To an extent,"
+    },
+    {
+      "start": 85.28,
+      "end": 110.61,
+      "text": "We can postpone the eventual stop of cells dividing through nutrition, exercise, good sleep, and even relaxation techniques. But we cannot stop the aging process, and researchers are yet to answer the ultimate question of aging. Why does the body ultimately fall to pieces? In the opinion of some of the world's best scientific minds on the subject,"
+    },
+    {
+      "start": 110.61,
+      "end": 139.98,
+      "text": "Part of the reason we don't yet have an answer is because many researchers are looking in the wrong direction. Many public health policymakers believe that the resolution of age-associated disease will tell us something fundamental about the aging process. But, say some top scientists, that's completely erroneous. They point to when the diseases of childhood were eliminated, but this did not provide any insight into childhood development."
+    },
+    {
+      "start": 140.08,
+      "end": 168.56,
+      "text": "In the same way, the idea that the resolution of age-associated disease like heart disease and stroke will inform us about aging is not based on sound science or logic. At best, if the major causes of death in developed countries were eliminated, this would only add a decade to average life expectancy. But while there is money available to be spent on it, the search to understand the secrets of aging will be ongoing."
+    },
+    {
+      "start": 168.75,
+      "end": 204.91,
+      "text": "Questions 19 to 22 are based on the lecture you have just heard. Question 19, what do we learn about the possible reason why women tend to live longer? Question 20, what is the recent discovery about human cells? Question 21, what do many public health policy makers believe?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "116",
+      "sectionId": "cet6_2021_06_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "117",
+      "sectionId": "cet6_2021_06_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

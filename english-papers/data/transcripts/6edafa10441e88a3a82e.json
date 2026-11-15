@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "audio": "./data/audio/6edafa10441e88a3a82e.mp3",
+  "audioSHA256": "e9f9d52aa6ca54e449c1e8a7caa2157694aa7a6b31bfe5c9f78fbdb4297bbdd7",
+  "duration": 220.803,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:05.983534+00:00",
+  "wordCount": 474,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 23.76,
+      "text": "Recording three. Do you think Bostonians put out the welcome along with? Do you find other cities to be more or less polite? Different cities have different feels for visitors. Some are friendly and open. Some are formal and distant. Boston tends to seem hurried and sometimes a little rude. That's what some tourists have said."
+    },
+    {
+      "start": 23.89,
+      "end": 51.46,
+      "text": "One study found that people here are less willing to volunteer to help strangers than those residents of other US cities. Take a close look next time you're in Boston, and here are some of the things you'll probably see. People smoking in the subway stations despite the frequent reminders not to do so. Pedestrians walking when the crosswalk lights say not to do so, ignoring the cars. Car drivers speeding."
+    },
+    {
+      "start": 51.46,
+      "end": 81.97,
+      "text": "making a loud noise with the horn and occasionally cursing at each other. Drivers who can't be bothered to find a place to park but instead simply turn on their blinker and stop in the middle of the street. Sometimes Bostonians seem like they're just too busy to be polite. Why is their city like that? Former U.S. Representative Chester Atkins says it's because the Puritan founding fathers were themselves impatient and bad-tempered and had little time for courtesy."
+    },
+    {
+      "start": 82.06,
+      "end": 110.16,
+      "text": "That culture has carried down to the present day, he believes. Boston College Professor Thomas O'Connor thinks a contributing factor is Boston's history as a city where each new group of immigrants was treated with suspicion and exclusion. That's given Boston a sense of clannishness and reserve, he thinks. The idea of a stranger greeting another stranger is simply not part of the local culture, he says."
+    },
+    {
+      "start": 110.32,
+      "end": 138.51,
+      "text": "People will begin a conversation with someone they know, but not with a stranger. Ralph Whitehead, a professor of journalism at the University of Massachusetts at Amherst thinks it's because Boston's upper class used manners to make class distinctions. By being snobbish about manners, proper Bostonians made other people scornful of courtesy, he says. Some say that's just the way Boston is and that the city will never change."
+    },
+    {
+      "start": 138.77,
+      "end": 166.94,
+      "text": "Still other cities with reputations for worse rudeness are trying hard to change their images. Paris is one example where people are trying to be friendly. New York City is another. There the city is trying to persuade subway riders to be more considerate. If those cities can make the effort, maybe Boston should as well. Questions 23 to 25 are based on the lecture you have just heard. Question 22."
+    },
+    {
+      "start": 166.94,
+      "end": 212.85,
+      "text": "What do visitors find about the cities they've been to? Question 23. What did one city find about Bostonians compared with residents of other US cities? Question 24. What does Thomas O'Connor say about the idea of strangers greeting one another? Question 25. What does the speaker think Boston should do?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "139",
+      "sectionId": "cet6_2025_06_1_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "141",
+      "sectionId": "cet6_2025_06_3_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

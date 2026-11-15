@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/9a22ae908b9bebae0c37.mp3",
+  "audioSHA256": "3047f03ff8da391e301535ec6f37d9d3a39bf066f112bbcee8027a1aec4cb221",
+  "duration": 189.234,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:19.508246+00:00",
+  "wordCount": 378,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 32.08,
+      "text": "I think we first need to decide how to divide up the presentation responsibilities. From what I recall, the presentation consists of five parts, not including the introduction and conclusion. That would mean altogether we need to allocate seven parts between the two of us. So we have the abstract, background research, the project design, the results, and the discussion portions. As the abstract section only applies to the article."
+    },
+    {
+      "start": 32.08,
+      "end": 67.06,
+      "text": "We needn't include it in the presentation. How would you suggest we dole out the rest? How do you feel about handling the background bit? In this way, we can both discuss the part of the project that we devoted most of our time to. Hold on a minute. You want me, the one who did the bulk of the task, to also do the majority of the presentation? The background research which was so meticulous took more than a month. Okay, okay."
+    },
+    {
+      "start": 67.06,
+      "end": 101.3,
+      "text": "I get it. Quit your moaning. I appreciate the rigorous work ethic you applied to the research, but not the sarcasm that comes up every time I mention it. What do you think would be a fair arrangement? I think the best arrangement would be to split the research into two parts, before 1980 and afterward. I will take the before portion and you would be assigned the after 1980, leaving the project and results. I volunteer to describe the project."
+    },
+    {
+      "start": 101.3,
+      "end": 132.53,
+      "text": "But as I struggled a bit with the statistics and the results section, how about you handling that? That's agreeable to me. I propose we both handle the discussion section in parts along with the question and answer afterward, leaving only the introduction and conclusion. I will take responsibility for the conclusion and put you in charge of the introduction. This will make it so that we alternate presenting, so as to avoid sounding monotonous to the audience."
+    },
+    {
+      "start": 133.26,
+      "end": 181.3,
+      "text": "Questions five to eight are based on the conversation you have just heard. Question five, what does the woman say they first need to do? Question six, why does the man refuse to handle the background part? Question seven, what does the woman urge the man to stop doing? Question eight, why does the man suggest he present the conclusion and the woman do the introduction?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "145",
+      "sectionId": "cet6_2026_06_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

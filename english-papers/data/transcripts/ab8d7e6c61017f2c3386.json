@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/ab8d7e6c61017f2c3386.mp3",
+  "audioSHA256": "b691a1bf9d58cf07a350bf369ac92ed8cef54c4ea0dfe834cf342853acaf4aa1",
+  "duration": 168.562,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:37.697814+00:00",
+  "wordCount": 318,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.49,
+      "text": "Passage 2 Research shows that a few moments of conversation with a stranger creates a measurable improvement in mood, but most of us are reluctant to start these conversations because we presume the opposite. In an experiment, commuters who talked to nearby strangers found their commute more enjoyable than those who didn't. They were asked to predict whether they'd enjoy the commute more if they conversed with other people. Intriguingly,"
+    },
+    {
+      "start": 29.49,
+      "end": 55.22,
+      "text": "Most expected the more solitary experience to be more pleasurable. Why is this? Social anxiety appears to be the problem. People's reluctance to start conversations with nearby strangers comes partly from underestimating others' interest in connecting. The sad thing is that people presume that a nearby stranger doesn't want to converse and don't start a conversation."
+    },
+    {
+      "start": 55.34,
+      "end": 83.86,
+      "text": "Only those who forced themselves to chat because it was required by the experiment found out what a pleasant experience it could be. Human beings are social animals. Those who misunderstand the impact of social interactions may not. In some contexts, be social enough for their own well-being. You should be chatting with the strangers you encounter. You may occasionally have a negative encounter that might stick in your memory."
+    },
+    {
+      "start": 83.95,
+      "end": 110.03,
+      "text": "This is because the human brain is biased to dwell on negative events. But starting conversations with strangers is still well worth the risk of rejection. It may surprise you that conversing with strangers will make them happier too. The pleasure of connection seems contagious. People who are talked to have equally positive experiences as those who initiate a conversation."
+    },
+    {
+      "start": 110.19,
+      "end": 160.62,
+      "text": "Questions 12 to 15 are based on the passage you have just heard. Question 12, what does research show about a conversation between strangers? Question 13, what prevents people from starting a conversation with strangers? Question 14, why does a negative encounter with strangers stick in one's memory? Question 15, what does the passage say the pleasure of connection seems to be?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "119",
+      "sectionId": "cet6_2021_12_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "120",
+      "sectionId": "cet6_2021_12_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

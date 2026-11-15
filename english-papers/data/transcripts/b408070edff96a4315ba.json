@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "audio": "./data/audio/b408070edff96a4315ba.mp3",
+  "audioSHA256": "7a3fdcf08e5bb5cfd04220123c5205bccfe1d8cfff59163eeba58fcb6dd7aaf6",
+  "duration": 153.585,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:28.272314+00:00",
+  "wordCount": 306,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.12,
+      "text": "Passage 1. The saying blind as a bat simply isn't correct. The truth is that all 1,100 bat species can see, and often their vision is pretty good, although not as excellent as other night hunting animals. There are two main groups of bats which are believed to have evolved independently of each other, but both from a common ancestor. The first group, known as megabats,"
+    },
+    {
+      "start": 27.12,
+      "end": 54.56,
+      "text": "are mostly medium-sized or large bats who eat fruits, flowers, and sometimes small animals or fish. These species have distinctive visual centers and big eyes. They use senses of vision and smell to capture their prey. For example, flying foxes not only see well during daylight, but can also distinguish colors. They actually rely on their daylight vision"
+    },
+    {
+      "start": 54.56,
+      "end": 81.84,
+      "text": "and cannot fly during the night with no moonlight. The second group, called microbats, are smaller in size and mostly eat insects. These species use echolocation to find their way and identify food. Scientists have proven that despite their poorly developed small eyes, these bats still can see during the day. When we consider the nightly lifestyle of these bats,"
+    },
+    {
+      "start": 81.84,
+      "end": 110.51,
+      "text": "we will see they have to be sensitive to the changing light levels because this is how they sense when to start hunting. Moreover, vision is used by micro bats to travel over long distances beyond the range of echolocation. So the truth is there are no bats which are naturally blind. Some species use their sense of hearing more than their eyes as a matter of adaptation to a particular lifestyle, but their eyes are still functional."
+    },
+    {
+      "start": 110.7,
+      "end": 145.65,
+      "text": "Questions 9 to 11 are based on the passage you have just heard. Question 9. What do we learn about megabats? Question 10. How do microbats find their way and identify food? Question 11. Why do some species of bats use their sense of hearing more than their eyes?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "118",
+      "sectionId": "cet6_2021_12_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

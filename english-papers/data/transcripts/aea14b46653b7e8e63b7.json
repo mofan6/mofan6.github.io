@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "audio": "./data/audio/aea14b46653b7e8e63b7.mp3",
+  "audioSHA256": "2d1940018accd093efc254593a208bca5f6fee913397c5400906bb2c2c7d84e1",
+  "duration": 150.745,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:03.374661+00:00",
+  "wordCount": 291,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.32,
+      "text": "Passage 2. For years, many of us have relied on antibiotic use to treat various infections. And the reality is that antibiotics have been responsible for saving millions of lives since penicillin. One of the earliest antibiotics was first used on a clinical basis 70 years ago. However, today is a new era in which taking antibiotics can cause some very dangerous and potentially life-threatening situations."
+    },
+    {
+      "start": 30.45,
+      "end": 55.95,
+      "text": "In fact, you may have heard about the new superbugs, which are antibiotic-resistant bacteria that have developed as a result of over-prescribed antibiotics. In the past, health experts warned us that the day would come in which it would become very difficult to provide medical care for even common problems, such as lung infection or severe sore throat. And apparently that day has come."
+    },
+    {
+      "start": 55.95,
+      "end": 85.94,
+      "text": "because seemingly routine operations such as knee replacements are now much more hazardous due to the looming threat of these infections. The problem has grown into such epidemic proportions that this severe strain of resistant bacteria is being blamed for nearly 700,000 deaths each year throughout the world. And unfortunately, health experts worry that the number will rise to 10 million or more on a yearly basis by 2050."
+    },
+    {
+      "start": 86.03,
+      "end": 123.39,
+      "text": "With such a large life-threatening epidemic, it is sad to say that only 1.2% of budgetary money for the National Institutes of Health is currently being spent on research to tackle this problem. This is a far cry from the funds necessary for a problem of such magnitude. Questions 13 to 15 are based on the passage you have just heard. Question 13, what do we learn about the superbugs? Question 14."
+    },
+    {
+      "start": 123.39,
+      "end": 142.8,
+      "text": "What is the result of the overuse of antibiotics? Question 15. What is most urgently needed for tackling the large life-threatening epidemic according to the speaker?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "98",
+      "sectionId": "cet6_2017_06_2_listening_4",
+      "questions": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "99",
+      "sectionId": "cet6_2017_06_3_listening_4",
+      "questions": [
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

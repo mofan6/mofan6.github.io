@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/a830243f6613b3f7ca78.mp3",
+  "audioSHA256": "f03bf17286a140fdc73c7185f31a5d60747a45fa5632d4f8ea81a73143db760f",
+  "duration": 198.579,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:17.348513+00:00",
+  "wordCount": 382,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 34.03,
+      "text": "Conversation 1. Excuse me, where's your rock music section? Rock music? I'm sorry, we're a jazz store. We don't have any rock and roll. Oh, you only have jazz music? Nothing else? That's right. We're the only record store in London dedicated exclusively to jazz. Actually, we're more than just a record store. We have a cafe and library upstairs."
+    },
+    {
+      "start": 34.8,
+      "end": 67.47,
+      "text": "and a ticket office down the hall where you can buy tickets to all the major jazz concerts in the city. Also, we have our own studio next door where we produce albums for up-and-coming artists. We're committed to fostering new music talent. Wow, that's so cool. I guess there's not much of a jazz scene anymore, not like there used to be. But here you're trying to promote this great music genre. Yes, indeed."
+    },
+    {
+      "start": 67.7,
+      "end": 100.82,
+      "text": "Nowadays, most people like to listen to pop and rock music. Hip-hop music from America is also getting more and more popular. So as a result, there are fewer listeners of jazz, which is a great shame, because it's an incredibly rich genre. But that's not to say there isn't any good new jazz music being made out there anymore. Far from it. It's just a much smaller market today. So how would you define jazz?"
+    },
+    {
+      "start": 101.58,
+      "end": 130.54,
+      "text": "Well, interestingly enough, there's no agreed upon definition of jazz. Indeed, there are many different styles of jazz. Some have singing, but most don't. Some are electric and some aren't. Some contain live experimentation, but not always. While there's no simple definition for it, and while there are many different styles of jazz, you simply know it when you hear it."
+    },
+    {
+      "start": 131.28,
+      "end": 185.89,
+      "text": "Honestly, the only way to know what jazz is, is listen to it yourself. As the great trumpet player Louis Armstrong said, if you gotta ask, you'll never know. Questions one to four are based on the conversation you have just heard. Question one, what do we learn about the woman's store? Question two, what does the man say about jazz music? Question three, what does the woman say about jazz? Question four,"
+    },
+    {
+      "start": 185.89,
+      "end": 190.64,
+      "text": "What should you do to appreciate different styles of jazz according to the woman?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "110",
+      "sectionId": "cet6_2019_12_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "111",
+      "sectionId": "cet6_2019_12_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

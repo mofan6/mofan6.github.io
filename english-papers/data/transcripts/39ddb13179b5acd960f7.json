@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/39ddb13179b5acd960f7.mp3",
+  "audioSHA256": "fd31aa47f4d74baeb2e537541de747e07a7a1a5e6923fafcca03b718a247cc4f",
+  "duration": 202.226,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:57.548102+00:00",
+  "wordCount": 448,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.65,
+      "text": "Recording 2. Sweden was the first European country to print and use paper money. But it may soon do away with physical currencies. Banks can save a lot of money and avoid regulatory headaches by moving to a cash-free system. And they can also avoid bank robberies, theft, and dirty money. Claire Barrett, the editor of Financial Times Money, says the Western world is headed toward a world without physical currency."
+    },
+    {
+      "start": 29.74,
+      "end": 55.98,
+      "text": "Andy Holder, the chief economist at the Bank of England, suggested that the UK move towards a government-backed digital currency. But does a cashless society really make good economic sense? The fact that cash is being drawn out of society is less a feature of our everyday lives and the ease of electronic payments. Is this actually making us spend more money without realizing it?"
+    },
+    {
+      "start": 56.14,
+      "end": 83.5,
+      "text": "Barrett wanted to find out if the absence of physical currency does indeed cause a person to spend more. So she decided to conduct an experiment a few months ago. She decided that she was going to try to just use cash for two weeks to make all of her essential purchases and see what that would do to her spending. She found she did spend a lot less money because it is incredibly hard to predict how much cash one is going to need."
+    },
+    {
+      "start": 83.66,
+      "end": 109.68,
+      "text": "She was forever drawing money out of cash points. Months later she was still finding cash stuffed in her trouser pockets and the pockets of her handbags. During the experiment Barrett took a train ride. On the way there was an announcement that the restaurant car was not currently accepting credit cards. The train cars were filled with groans because many of the passengers were traveling without cash."
+    },
+    {
+      "start": 109.87,
+      "end": 137.92,
+      "text": "It underlines just how much things have changed in the last generation, Barrett says. My parents, when they were younger, used to budget by putting money into envelopes. They'd get paid and they'd immediately separate the cash into piles and put them in envelopes so they knew what they had to spend week by week. It was a very effective way for them to keep track of their spending. Nowadays we're all on credit cards."
+    },
+    {
+      "start": 137.92,
+      "end": 190.61,
+      "text": "We're doing online purchases and money is kind of becoming a less physical and more imaginary type of thing that we can't get our hands around. Questions 19 to 22 are based on the recording you have just heard. Question 19. What does the speaker say about Sweden? Question 20. What did Claire Barrett want to find out with her experiment? Question 21. What did Claire Barrett find on her train ride? Question 22."
+    },
+    {
+      "start": 190.61,
+      "end": 194.29,
+      "text": "How did people of the last generation budget their spending?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "97",
+      "sectionId": "cet6_2017_06_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21,
+        22
+      ]
+    }
+  ]
+}

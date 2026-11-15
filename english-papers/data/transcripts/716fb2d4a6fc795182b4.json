@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/716fb2d4a6fc795182b4.mp3",
+  "audioSHA256": "2173d951ecb80ec47872b0b1cef5636e66bf59f77ae6c6c0b93cd6906127789d",
+  "duration": 210.954,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:14.672335+00:00",
+  "wordCount": 453,
+  "sourcePreviewMatch": 0.972,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.88,
+      "text": "recording too. In last week's lecture, we discussed the characteristics of the newly born offspring of several mammals. You probably remember that human infants are less developed physically than other mammals of the same age. But in today's lecture, we'll look at three very interesting studies that hint at the surprising abilities of human babies. In the first study, three-year-olds watched two videos shown side by side."
+    },
+    {
+      "start": 28.88,
+      "end": 58.11,
+      "text": "each featuring a different researcher, one of whom they'd met once, two years earlier. The children spent longer watching the video showing the researcher they hadn't met. This is consistent with young children's usual tendency to look longer at things that aren't familiar. And really, this is amazing. It suggests the children remembered the researcher they'd met just one time when they were only one-year-olds. Of course,"
+    },
+    {
+      "start": 58.11,
+      "end": 86.91,
+      "text": "As most of us forget memories from our first few years as we grow older, these early, long-term memories will likely be lost in subsequent years. Our second study is about music. For this study, researchers played music to babies through speakers located on either side of a human face. They waited until the babies got bored and averted their gaze from the face. And then they changed the mood of the music"
+    },
+    {
+      "start": 86.91,
+      "end": 115.23,
+      "text": "either from sad to happy or the other way around. This mood switch made no difference to the three-month-olds, but for the nine-month-olds, it was enough to renew their interest, and they started looking again in the direction of the face. This suggests that babies of that age can tell the difference between a happy melody and a sad tune. Our final study is from 1980, but it's still relevant today. In fact,"
+    },
+    {
+      "start": 115.23,
+      "end": 145.2,
+      "text": "It's one of the most famous pieces of research about infant emotion ever published. The study involved ordinary adults watching video clips of babies nine months or younger. In the video clips, the babies made various facial expressions in response to real life events, including playful interactions and painful ones. The adult observers were able to reliably discern an assortment of emotions on the baby's faces."
+    },
+    {
+      "start": 145.33,
+      "end": 175.26,
+      "text": "These emotions included interest, joy, surprise, sadness, anger, disgust, contempt, and fear. Next week, we'll be looking at this last study more closely. In fact, we will be viewing some of the video clips from that study and together see how well we do in discerning the baby's emotions. Questions 19 to 22 are based on the lecture you have just heard. Question 19."
+    },
+    {
+      "start": 175.26,
+      "end": 202.99,
+      "text": "What are the three interesting studies about? Question 20. What does the second study find about nine-month-old babies? Question 21. What is the 1980 study about?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "109",
+      "sectionId": "cet6_2019_12_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

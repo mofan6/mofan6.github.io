@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/f115163259e4274f0bfd.mp3",
+  "audioSHA256": "c2d7f3e0748cd78d9fc6f0da5aa2afaaec0cbb2eb5f8d31f9aa09281ad2c2024",
+  "duration": 195.617,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:34.297426+00:00",
+  "wordCount": 398,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 31.06,
+      "text": "Conversation 1. So, I've been thinking, this summer, instead of our usual holiday rental, I'd like to try renting a camper van and exploring a bit more. A camper van? You mean to spend the summer living out of a car? Yes, a camper van. And no, it's nothing like living out of a car. These are proper vans with full-sized beds to sleep in. Some even have kitchens."
+    },
+    {
+      "start": 31.34,
+      "end": 61.33,
+      "text": "This way, we wouldn't have to be locked into one place during our holiday. We'd be able to visit so many more places and travel at our own pace. The rates of most hotels and holiday homes really soar in the summer anyway. We'd probably save a lot of money as well. I think my grandfather had a van like that. It doesn't sound that appealing to me. Today's camper vans are completely different."
+    },
+    {
+      "start": 61.58,
+      "end": 93.39,
+      "text": "These days, they're equipped with all the modern comforts. I've seen quite a few with solar panels that provide electricity for when you're stopped. This way, you can still use your computer or charge your phone. And most even have Wi-Fi, so if the weather's not great, you could stream videos. I'm warming up to the idea. Keep talking. Loads of people are committing to this trend full-time. Check it out online."
+    },
+    {
+      "start": 93.62,
+      "end": 125.26,
+      "text": "Lots of people stream videos of their alternative lifestyles and actually earn a salary. Imagine having that kind of freedom to go anywhere you want and work from anywhere in the world. Okay. We can consider it. As long as the basic needs like toilets and showers are covered, I'm definitely in. Do you think there will be enough room for my mountain bike? What about food delivery? Will we be able to order to the van?"
+    },
+    {
+      "start": 125.52,
+      "end": 171.87,
+      "text": "Will there be enough space for the dog? We wouldn't want to leave him behind. Slow down. Glad you're excited about it. Let's start by looking at what's available first. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What has the woman been thinking of doing for this summer? Question 2. What do we learn about the man's grandfather from the conversation? Question 3."
+    },
+    {
+      "start": 171.87,
+      "end": 187.63,
+      "text": "What can many camper vans do nowadays according to the woman? Question 4. What idea does the woman find attractive?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "131",
+      "sectionId": "cet6_2023_12_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "132",
+      "sectionId": "cet6_2023_12_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

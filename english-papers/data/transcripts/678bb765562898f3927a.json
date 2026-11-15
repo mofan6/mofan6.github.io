@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/678bb765562898f3927a.mp3",
+  "audioSHA256": "86b068152c6ce52ef8ff9eb97e0788e2ad97f7bcf57a7649e8e1d27d6c0dcfeb",
+  "duration": 195.827,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:51.553216+00:00",
+  "wordCount": 377,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 34.93,
+      "text": "Conversation 1 This is unbelievable, unlike any video game I've ever played before. It's so boring, yet so relaxing at the same time. How did you hear about this driving simulator? My brother introduced it to me last year. I was surprised to find how educational and realistic it was. It's called Euro Truck Simulator, but they have other versions as well for America and so on. I was really drawn to the scenery."
+    },
+    {
+      "start": 35.73,
+      "end": 66.03,
+      "text": "The routes go through parts of the country you don't normally see as a tourist. Yeah, I can see that. It seems so simple, just transporting cargo from point A to point B, driving from one city to another. But I really appreciate all the details that go into the game. It's even given me a new appreciation for the logistics industry and traffic on the road. I completely agree."
+    },
+    {
+      "start": 66.77,
+      "end": 99.18,
+      "text": "My brother also introduced me to some videos of someone that streams their game online. It was fascinating to watch, really. This guy drove very carefully, obeyed all the road signs and traffic rules. Such a contrast to most violent games. Honestly, playing has inspired me to look into the industry more. I've read articles about how self-driving trucks may soon be available and could greatly impact cargo logistics."
+    },
+    {
+      "start": 100.02,
+      "end": 128.66,
+      "text": "Considering all that goes into driving these larger vehicles, it's amazing that we could soon have that kind of technology. Huh, I've gone one step further. I registered to take a safe driving course to improve my real-life driving skills. In a way, I feel like I have a head start compared to other students in the class. Playing this video game has given me some maneuvering practice already."
+    },
+    {
+      "start": 129.46,
+      "end": 174.99,
+      "text": "I'm not sure how accurate the video game is compared to real-life situations, but if it results in more drivers looking both ways before entering an intersection, I'd say that's a positive outcome. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What are the speakers mainly talking about? Question 2. What does the man say about the driving simulator? Question 3. What does the woman say she really appreciates?"
+    },
+    {
+      "start": 182.96,
+      "end": 187.86,
+      "text": "Question 4. What outcome does the woman expect from the driving simulator?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "113",
+      "sectionId": "cet6_2020_12_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

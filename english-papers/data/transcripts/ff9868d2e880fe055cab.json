@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "audio": "./data/audio/ff9868d2e880fe055cab.mp3",
+  "audioSHA256": "a3ba697080b0eaa94aeadd76948dbbe51d592dee34a6cd9c6f47b65a7052c836",
+  "duration": 135.137,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:37.070598+00:00",
+  "wordCount": 242,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.88,
+      "text": "Passage 1. The Nile, which begins in Central Africa and flows over 4,100 miles north into the Mediterranean, hosted one of the world's great ancient civilizations along its shores. Calm and peaceful for most of the year, the Nile used to flood annually, thereby creating, irrigating, and carrying new topsoil to the nearby farmland on which ancient Egypt depended for livelihood."
+    },
+    {
+      "start": 29.01,
+      "end": 54.64,
+      "text": "As a means of transportation, the river carried various vessels up and down its length. A journey through the unobstructed part of this waterway today would pass by the splendid Valley of the Kings, where the tombs of many of these ancient monarchs have stood for over 3,000 years. Great civilizations and intensive settlement are hardly associated with the Amazon."
+    },
+    {
+      "start": 54.77,
+      "end": 83.87,
+      "text": "Yet this 4,000-mile-long South American river carries about 20% of the world's freshwater, more than the Mississippi, Nile, and Yangtze combined. Other statistics are equally astonishing. The Amazon is so wide at some points that from its center neither shore can be seen. Each second, the Amazon pours some 55 million gallons of water into the Atlantic. There, at its mouth,"
+    },
+    {
+      "start": 83.87,
+      "end": 127.18,
+      "text": "stands one island larger than Switzerland. Most important of all, the Amazon irrigates the largest tropical rainforest on Earth. Questions 9 to 11 are based on the passage you have just heard. Question 9. What can be found in the Valley of the Kings? Question 10. In what way is the Amazon different from other big rivers? Question 11. What does the speaker say about the Amazon?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "104",
+      "sectionId": "cet6_2018_06_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

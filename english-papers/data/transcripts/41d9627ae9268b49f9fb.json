@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/41d9627ae9268b49f9fb.mp3",
+  "audioSHA256": "c02c87832e671ea3093bda297ec575dd24b591fff47665ba83ddd3a1a9fa1cff",
+  "duration": 239.811,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:15.942229+00:00",
+  "wordCount": 462,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.02,
+      "text": "Recording three. According to the report by the Department of Labor, according to official statistics, Thailand's annual road death rate is almost double the global average. Thai people know that their roads are dangerous, but they don't know this could easily be changed. Globally, road accidents kill more people every year than any infectious disease. Researchers at the Institute for Health Metrics and Evaluation in America"
+    },
+    {
+      "start": 30.02,
+      "end": 60.26,
+      "text": "put the death toll in 2017 at 1. 24 million. According to the Institute, the overall number of deaths has been more or less static since the turn of the century. But that disguises a lot of changes in individual countries. In many poor countries, road accidents are killing more people than ever before. Those countries have swelling, young populations, a fast-growing fleet of cars and motorbikes."
+    },
+    {
+      "start": 60.26,
+      "end": 88.59,
+      "text": "and a limited supply of surgeons. It is impossible to know for sure because official statistics are so inadequate, but deaths are thought to have risen by 40% since 1990 in many low-income countries. In many rich countries, by contrast, roads are becoming even safer. In Estonia and Ireland, for example, the number of deaths has fallen by about two-thirds since the late 1990s."
+    },
+    {
+      "start": 88.72,
+      "end": 118.11,
+      "text": "But the most important and intriguing changes are taking place in middle-income countries, which contain most of the world's people and have some of the most dangerous roads. According to researchers, in China and South Africa, traffic deaths have been falling since 2000 and in India since 2012, and the Philippines reached its peak four years ago. The question is whether Thailand can soon follow suit. Rob McKinney,"
+    },
+    {
+      "start": 118.11,
+      "end": 146.7,
+      "text": "Head of the International Road Assessment Program says that all countries tend to go through three phases. They begin with poor, slow roads. In the second phase, as they grow wealthier, they pave the roads, allowing traffic to move faster and pushing up the death rate. Lastly, in the third phase, countries act to make their roads safer. The trick, then, is to reach the third stage sooner."
+    },
+    {
+      "start": 146.7,
+      "end": 175.86,
+      "text": "by focusing earlier and more closely on fatal accidents. How to do that? The solution lies not just in better infrastructure but in better social incentives. Safe driving habits are practices which people know they should follow but often don't. Dangerous driving is not a fixed cultural trait, as some imagine. People respond to incentives such as traffic laws that are actually enforced."
+    },
+    {
+      "start": 176.05,
+      "end": 228.99,
+      "text": "Questions 23 to 25 are based on the lecture you have just heard. Question 22, what does the speaker say about traffic accidents in Thailand? Question 23, what do we learn from an American Institute statistics regarding road deaths? Question 24, what is said about middle income countries? Question 25, what else could be done to reduce fatal road accidents in addition to safer roads?"
+    },
+    {
+      "start": 228.99,
+      "end": 231.89,
+      "text": "That's the end of listening comprehension."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "115",
+      "sectionId": "cet6_2021_06_1_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

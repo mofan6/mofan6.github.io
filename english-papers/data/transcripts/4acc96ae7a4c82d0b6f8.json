@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/4acc96ae7a4c82d0b6f8.mp3",
+  "audioSHA256": "fe67ab10c2cb47858265e24859513ba29aa0759b20f52f03aca88dfbb7038977",
+  "duration": 223.438,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:43.020960+00:00",
+  "wordCount": 388,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 36.53,
+      "text": "Conversation 1. Guess what? The worst food I ever had was in France. Really? That's odd. I thought the French were all good cooks. Yes, that's right. I suppose it's really like anywhere else though. You know, some places are good, some bad. But it's really all our own fault. What do you mean? Well, it was the first time I'd been to France."
+    },
+    {
+      "start": 37.26,
+      "end": 72.46,
+      "text": "This was years ago when I was at school. I went there with my parents' friends from my father's school. They'd hired a coach to take them to Switzerland. A school trip? Right. Most of them had never been abroad before. We'd crossed the English Channel at night and we set off through France. And breakfast time arrived and the coach driver had arranged for us to stop at this little cafe. There we all were, tired and hungry."
+    },
+    {
+      "start": 72.46,
+      "end": 110.58,
+      "text": "And then we made the great discovery. What was that? Bacon and eggs. Fantastic. The real English breakfast. Yes. Anyway, we didn't know any better. So we had it and... What was it like? Disgusting? Oh, it was incredible. They just got a bowl and put some fat in it. And then they put some bacon in the fat, broke an egg over the top."
+    },
+    {
+      "start": 110.58,
+      "end": 146.18,
+      "text": "and put the whole lot in the oven for about 10 minutes. In the oven? You're joking. You can't cook bacon and eggs in the oven. Well, they must have done it that way. It was hot, but it wasn't cooked. There was just this egg floating about in gallons of fat and raw bacon. Did you actually eat it? No, nobody did. They all wanted to turn round and go home. You know..."
+    },
+    {
+      "start": 146.18,
+      "end": 186.59,
+      "text": "Back to tea bags and fish and chips. You can't blame them, really. Anyway, the next night we were all given another foreign speciality. What was that? Snails. That really finished them off. Lovely holiday that was. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What did the woman think of the French? Question 2."
+    },
+    {
+      "start": 186.59,
+      "end": 215.47,
+      "text": "Who did the man travel with on his first trip to Switzerland? Question 3. What does the man say about the breakfast at the Little French Cafe? Question 4. What did the man think of his holiday in France?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "95",
+      "sectionId": "cet6_2016_12_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "96",
+      "sectionId": "cet6_2016_12_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

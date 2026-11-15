@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "audio": "./data/audio/420cdc0dec44d85ced44.mp3",
+  "audioSHA256": "1f9f14bb148e5ccf60e568e1e5215980ed223dc224089ac3fc86723779e4662c",
+  "duration": 174.138,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:46.398257+00:00",
+  "wordCount": 283,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.86,
+      "text": "Passage 2. In recent years, the death rate among American centenarians, people who have lived to age 100 or older, has decreased, dropping 14% for women and 20% for men from 2008 to 2014. The leading causes of death in this age group are also changing. In 2000, the top five causes of death for centenarians were heart disease, stroke, flu,"
+    },
+    {
+      "start": 28.86,
+      "end": 49.71,
+      "text": "cancer, and Alzheimer's disease. But by 2014, the death rate from Alzheimer's disease for this age group had more than doubled, increasing from 3. 8% to 8. 5%, making the progressive brain disease the second leading cause of death for centenarians."
+    },
+    {
+      "start": 49.87,
+      "end": 79.06,
+      "text": "One reason for the rise in deaths from Alzheimer's disease in this group may be that developing this condition remains possible even after people beat the odds of dying from other diseases such as cancer. People physically fit enough to survive over 100 years ultimately given to diseases such as Alzheimer's which affects the mind and cognitive function. In other words, it appears their minds give out before their bodies do."
+    },
+    {
+      "start": 79.15,
+      "end": 109.97,
+      "text": "On the other hand, the death rate from flu dropped from seven, for percent in 2004, 1% in 2014. That pushed flu from the third leading cause of death to the fifth. Overall, the total number of centenarians is going up. In 2014, there were 72,197 centenarians, compared to 50,281 in 2000."
+    },
+    {
+      "start": 110.1,
+      "end": 139.5,
+      "text": "But because this population is getting larger, the number of deaths in this group is also increasing. 18,434 centenarians died in 2000, whereas 25,914 died in 2014. Questions 12 to 15 are based on the passage you have just heard. Question 13. What does the speaker say about the risk of dying for American centenarians in recent years?"
+    },
+    {
+      "start": 147.31,
+      "end": 166.19,
+      "text": "Question 14, what does the speaker say about Alzheimer's disease? Question 15, what is characteristic of people who live up to 100 years and beyond?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "95",
+      "sectionId": "cet6_2016_12_2_listening_4",
+      "questions": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "96",
+      "sectionId": "cet6_2016_12_3_listening_4",
+      "questions": [
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

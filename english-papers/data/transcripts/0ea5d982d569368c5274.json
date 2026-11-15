@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/0ea5d982d569368c5274.mp3",
+  "audioSHA256": "35da739c399698d50799d31b79dbefd27c05601f12e1a2df0408c4ca0a71f798",
+  "duration": 229.099,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:58.906072+00:00",
+  "wordCount": 507,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.58,
+      "text": "Recording 3. Tell me about yourself. May seem like an easy job interview question, but the open-ended nature of this question often leaves job seekers at a loss where to start. This common question is actually a critical test of a job candidate's communication skills, so it's important not to give an unprepared response or mess it up. Tell me about yourself is often the first question professional career coaches prepare people"
+    },
+    {
+      "start": 29.58,
+      "end": 57.52,
+      "text": "for when they give interview guidance. It's the opportunity for the candidate to take control of the narrative and tell their story in a way that really matters to their audience. It takes hard work and extensive preparation to answer this question well. When a person goes to a job interview, their interviewer has presumably read their resume, so they don't need to repeat the information. But that's what most people will do."
+    },
+    {
+      "start": 57.52,
+      "end": 86.03,
+      "text": "as it's their instinct to recite things that are already on their resume. It's important for job seekers to do their homework on two crucial aspects. First, they are not just telling someone a fact about themselves. They're telling a story and stories take work to create. Coming up with a good story means getting reflective about what made their career accomplishments something they're proud of and what strengths those accomplishments highlight."
+    },
+    {
+      "start": 86.29,
+      "end": 116.05,
+      "text": "Candidates shouldn't pick a broad general strength to elaborate on, such as, I'm smart, I work hard, and I get things done. To come up with multiple career accomplishments or examples for different interview questions, job seekers should talk with others, especially people who know them, partners, friends, or co-workers who will bring up different stories than the ones they remember. Secondly, candidates should know what's at stake for the opening."
+    },
+    {
+      "start": 116.21,
+      "end": 144.78,
+      "text": "What they really are asking you is, tell me why you are going to help me. If the person is a prepared candidate, they should have already figured out those things. They've read the job description and researched the company on the internet. What job applicants ought to be looking for is what the company is up to, what they are trying to accomplish, and what is preventing them from accomplishing those things. How long should it take to answer? Around a minute."
+    },
+    {
+      "start": 144.94,
+      "end": 174.67,
+      "text": "That's about right for most people's attention spans. Under a minute could seem rushed, while over two minutes will start to feel more like a speech. But the length of the answer is not an exact science, and candidates need to keep their career story focused and tailored to their audience. Questions 23 to 25 are based on the lecture you have just heard. Question 22. What does the speaker say about the job interview question?"
+    },
+    {
+      "start": 174.67,
+      "end": 221.14,
+      "text": "Tell me about yourself. Question 23. What will most people do when they come to a job interview? Question 24. Why should job seekers talk with partners, friends, and coworkers? Question 25. What other important preparations should job seekers make before an interview? That's the end of listening comprehension."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "113",
+      "sectionId": "cet6_2020_12_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

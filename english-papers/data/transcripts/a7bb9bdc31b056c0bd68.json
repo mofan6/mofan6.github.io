@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/a7bb9bdc31b056c0bd68.mp3",
+  "audioSHA256": "696fcdb1061f6000f4528b213f17d98382af6ae23245dd26e80bb01823436b1a",
+  "duration": 168.681,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:20.522303+00:00",
+  "wordCount": 304,
+  "sourcePreviewMatch": 0.959,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.37,
+      "text": "Passage 2. Researchers have found not just a diversity problem in Hollywood, but actually an inclusion crisis. With less than a week before an Oscar ceremony that has already been criticized for an all-white list of acting nominees, a study shows the film industry does worse than television. Just 3. For percent of film directors were female, and only 7% of films had a cast whose balance of race and ethnicity"
+    },
+    {
+      "start": 30.37,
+      "end": 59.95,
+      "text": "reflected the country's diversity. When researchers looked at all TV shows, they also found that women of color over 40 were regarded as largely invisible and just 22% of TV series creators were female. Overall, the study found half the films and TV shows had no Asian speaking characters and more than one fifth of them had no black characters with dialogue. The film industry still functions as a straight"
+    },
+    {
+      "start": 59.95,
+      "end": 88.91,
+      "text": "White Boys Club. When looking at how women are depicted, the study found female characters were four times more likely to be shown in sexy clothing and nearly four times as likely to be referred to as physically attractive. But their results also indicated films and TV shows with women or people of color in the important jobs behind the scenes. Director, producer, or writer tended to have better diversity numbers."
+    },
+    {
+      "start": 89.01,
+      "end": 118.96,
+      "text": "Across TV and film, the underrepresentation of non-white characters falls mostly on Hispanics. Among more than 10,000 characters, proportions of white, black and Asian characters came close to U.S. population figures. But Hispanics were just five. Eight percent of characters, despite being about 17 percent of the U.S. population. Questions 12 to 15 are based on the passage you have just heard."
+    },
+    {
+      "start": 119.12,
+      "end": 160.72,
+      "text": "Question 12. Why has the Oscar ceremony been criticized? Question 13. What do we learn from the research? Question 14. Who are regarded as largely invisible on TV shows? Question 15. What does the speaker say about Hispanics?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "101",
+      "sectionId": "cet6_2017_12_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

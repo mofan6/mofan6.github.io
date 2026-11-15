@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/14ec36b0c8c5997477a9.mp3",
+  "audioSHA256": "f4c1fff90e5f191dc0d4f9b49601e64e9ee8ed19371c58d0fd3c71878822c15f",
+  "duration": 172.185,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:54.952119+00:00",
+  "wordCount": 316,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.57,
+      "text": "Passage 2. Setting the office air conditioning at about 22 degrees Celsius has become standard practice across the world. Numerous guidebooks across the world on heating, ventilation, and air conditioning claim office performance peaks at 22 degrees. Many people indeed find relief from soaring summer temperatures in air-conditioned offices, but recent studies have challenged the accepted wisdom"
+    },
+    {
+      "start": 27.57,
+      "end": 53.89,
+      "text": "that a cool office is more productive. The reality is more complex. Researchers conducted a review of all studies relating to air conditioning and productivity. They found that 22 degrees was probably a little chilly, even at the height of summer. For a person dressed in typical summer clothing, an optimal range would be between 23 and 26 degrees."
+    },
+    {
+      "start": 53.89,
+      "end": 81.14,
+      "text": "and people can even tolerate temperatures beyond this comfort zone as long as they can adjust their clothing and expectations. In fact, even on very hot days, it makes sense to turn the air conditioning up. People often chase just one optimum temperature, and this is understandable when people feel hot, but there is a range of at least three to four degrees which does not have any adverse impact."
+    },
+    {
+      "start": 81.39,
+      "end": 110.61,
+      "text": "Another issue related to this is that people can become psychologically dependent on air conditioning. If they are used to the environment which is air conditioned, they tend to prefer lower temperatures, but the studies found that almost all humans became accustomed to the new temperature. It was only at the extreme ends of the temperature range where people's productivity suffered. This range was above 26 degrees and below 19 degrees."
+    },
+    {
+      "start": 110.77,
+      "end": 164.14,
+      "text": "Questions 12 to 15 are based on the passage you have just heard. Question 12, what is the accepted wisdom concerning the office environment? Question 13, what did researchers find from their review of all studies relating to air conditioning and productivity? Question 14, what do we learn about using a little less air conditioning during hot weather? Question 15, what happens when people are used to an air conditioned environment?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "113",
+      "sectionId": "cet6_2020_12_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

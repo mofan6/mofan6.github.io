@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "audio": "./data/audio/6665b437e26fe1e073e2.mp3",
+  "audioSHA256": "b642d62b2b578c0fbc7f57645511a1387f43147533f075d7569161a75dae9860",
+  "duration": 159.641,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:44.360012+00:00",
+  "wordCount": 310,
+  "sourcePreviewMatch": 0.978,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.22,
+      "text": "Passage 1 Researchers in the US have created a remote-controlled robot that is so small it can walk on the top of a US penny. In research published in the journal Science Robotics, a team at Northwestern University said the crab-like robot is zero, five millimeters wide. Researchers described it as the smallest ever remote-controlled walking robot. The tiny robot can bend, twist,"
+    },
+    {
+      "start": 30.22,
+      "end": 60.11,
+      "text": "crawl, walk, turn, and even jump without the use of complex hardware or special power. The engineers said this is because the robot is powered by the elastic property of its body. To construct the robot, the researchers used a shape memory alloy material that transforms to its remembered shape when heated. Using a laser, the team is able to heat the robot at specific parts of its body, causing it to change shape."
+    },
+    {
+      "start": 60.34,
+      "end": 86.69,
+      "text": "As the robot deforms and goes back to its original shape, it creates movement from one place to another. Because these structures are so tiny, the rate of cooling is very fast,\" project lead professor John A. Rogers said. In fact, reducing the sizes of these robots allows them to run faster. While the research is still in the exploratory phase,"
+    },
+    {
+      "start": 86.69,
+      "end": 114.29,
+      "text": "The team believes that technology could lead to micro-sized robots that can perform practical tasks in tightly confined spaces. You might imagine micro robots as agents to repair or assemble small structures or machines in industry, or as surgical assistants to clear clogged arteries, to stop internal bleeding, or to eliminate cancerous tumors, all in minimally invasive procedures, Rogers said."
+    },
+    {
+      "start": 114.45,
+      "end": 151.7,
+      "text": "Questions 9 to 11 are based on the passage you have just heard. Question 9. What does the passage say about a team of researchers at Northwestern University? Question 10. What did the researchers say about the robot they created? Question 11. What do the researchers expect their robots to do in the future?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "134",
+      "sectionId": "cet6_2024_06_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "135",
+      "sectionId": "cet6_2024_06_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/00ce6fab46430cfd0ce4.mp3",
+  "audioSHA256": "d181bb62f82f3f8cec52a7470e2238ac5138a10c2f3a00def0c2103ffaa7b35d",
+  "duration": 257.339,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:33.216792+00:00",
+  "wordCount": 480,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.64,
+      "text": "Recording 3. Good morning class. My topic today is how to feed a hungry world. The world's population is expected to grow from 6. 8 billion today to 9. 1 billion by 2050. Meanwhile, the world's population more than doubled from 3 billion between 1961 and 2007. Simultaneously, food production has been constrained by a lack of scientific research."
+    },
+    {
+      "start": 30.93,
+      "end": 60.99,
+      "text": "Still, the task of feeding the world's population in 2050 seems easily possible. What is needed is a second green revolution. This is an approach that is described as the sustainable growth of global agriculture. Such a revolution will require a wholesale shift of priorities in agricultural research. There is an urgent need for new crop varieties. They must offer higher yields but use less water,"
+    },
+    {
+      "start": 60.99,
+      "end": 90.13,
+      "text": "nitrogen-rich fertilizers, or other inputs. These new crops must also be more resistant to drought, heat, and pests. Equally crucial is lower-tech research into basics such as crop rotation and mixed farming of animals and plants on small farms. Developing nations could score substantial gains in productivity by making better use of modern technologies and practices, but that requires money."
+    },
+    {
+      "start": 90.22,
+      "end": 118.86,
+      "text": "It is estimated that to meet the 2050 challenge, investment must double to 83 billion U.S. dollars a year. Most of that money needs to go towards improving agricultural infrastructure. Everything from production to storage and processing must improve. However, research agendas need to be focused on the needs of the poorest and most resource-limited countries."
+    },
+    {
+      "start": 118.96,
+      "end": 146.96,
+      "text": "It is there that most of the world's population lives, and it is there that population growth over the next decades will be the greatest. To their credit, the world's agricultural scientists are embracing such a broad view. In March, for example, they came together at the first global conference on agricultural research to begin working out how to change research agendas to help meet the needs of farmers and poor nations."
+    },
+    {
+      "start": 147.12,
+      "end": 175.95,
+      "text": "But these plans will not bear fruit unless they get considerably more support from policymakers. The growth in public agricultural research spending peaked in the 1970s and has been shrinking ever since. The big exception is China, where spending has far surpassed other countries over the past decade. China seems set to transition to become the key supplier of relevant science and technology to poorer countries."
+    },
+    {
+      "start": 176.08,
+      "end": 213.38,
+      "text": "But developed countries have a humanitarian responsibility, too. Calls by scientists for large increases in the appropriation of funds for public spending on agricultural research are more than justified. Questions 23 to 25 are based on the lecture you have just heard. Question 22. What is an urgent need for feeding the world's population in 2050, according to the speaker? Question 23."
+    },
+    {
+      "start": 213.38,
+      "end": 249.39,
+      "text": "Where should most of the money be invested to feed the ever-growing population? Question 24. Why does the speaker give credit to the world's agricultural scientists? Question 25. What makes China exceptional in comparison with the rest of the world? That's the end of listening comprehension."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "118",
+      "sectionId": "cet6_2021_12_1_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

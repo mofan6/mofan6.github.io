@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/fa7c0d9e82b60430a699.mp3",
+  "audioSHA256": "5499c3d9ff9b346a1cf133c9f5a11cc536208b52d7787d42ea2b8bbd826cfcae",
+  "duration": 221.379,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:39.159550+00:00",
+  "wordCount": 479,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.55,
+      "text": "recording one. Greg Rosen lost his job as a sales manager nearly three years ago and is still unemployed. It literally is like something in a dream to remember what it's like to actually be able to go out and put in a day's work and receive a day's pay. At first, Rosen bought groceries and made house payments with the help from unemployment insurance. It pays laid-off workers up to half of their previous wages while they look for work."
+    },
+    {
+      "start": 29.65,
+      "end": 55.12,
+      "text": "But now that insurance has run out for him and he has to make tough choices He's cut back on medications and he no longer helps support his disabled mother. It is a devastating experience New research says the you s Recession is now over but many people remain unemployed and unemployed workers face difficult odds"
+    },
+    {
+      "start": 55.25,
+      "end": 83.3,
+      "text": "There is literally only one job opening for every five unemployed workers, so four out of five unemployed workers have actually no chance of finding a new job. Businesses have downsized or shut down across America, leaving fewer job opportunities for those in search of work. Experts who monitor unemployment statistics here in Bucks County, Pennsylvania, say about 28,000 people are unemployed"
+    },
+    {
+      "start": 83.3,
+      "end": 112.24,
+      "text": "and many of them are jobless due to no fault of their own. That's where the Bucks County CareerLink comes in. Local director Elizabeth Walsh says they provide training and guidance to help unemployed workers find local job opportunities. So here's the job opening. Here's the job seeker. Match them together under one roof, she says. But the lack of work opportunities in Bucks County limits how much she can help."
+    },
+    {
+      "start": 112.43,
+      "end": 140.08,
+      "text": "Rosen says he hopes Congress will take action. This month, he launched the 99 Airs Union, an umbrella organization of 18 internet-based grassroots groups of 99 Airs. Their goal is to convince lawmakers to extend unemployment benefits. But Pennsylvania State Representative Scott Petrie says governments simply do not have enough money to extend unemployment insurance."
+    },
+    {
+      "start": 140.21,
+      "end": 170.51,
+      "text": "He thinks the best way to help the long-term unemployed is to allow private citizens to invest in local companies that can create more jobs. But the boost in investor confidence needed for the plan to work will take time. Time that Rosen says still requires him to buy food and make monthly mortgage payments. Rosen says he'll use the last of his savings to try to hang on to the home he worked for more than 20 years to buy. But once that money is gone,"
+    },
+    {
+      "start": 170.51,
+      "end": 213.46,
+      "text": "He says he doesn't know what he'll do. Question 16 to 18 are based on the lecture you have just heard. Question 16. How does unemployment insurance help the unemployed? Question 17. What is local director Elizabeth Walsh of the Bucks County CareerLink doing? Question 18. What does Pennsylvania State Representative Scott Petrie say is the best way to help the long-term unemployed?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "93",
+      "sectionId": "cet6_2016_06_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "94",
+      "sectionId": "cet6_2016_06_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/a7b63455eda285ebba62.mp3",
+  "audioSHA256": "8d63e3f82dfa2c1e2ac78a1f1c2e455dc0bfb777b32d20aa273370890726cdc2",
+  "duration": 214.212,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:50.573939+00:00",
+  "wordCount": 379,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 33.87,
+      "text": "Conversation 1. Okay then. This here is your yearly performance review. You've been with the company for three years and under my direct supervision for the past 12 months. Your report is mostly good, but there are a couple of issues we must discuss. The report is yours to take with you. We'll go through the main points together now and you can comb through it in greater detail later. Do you have any questions before we start?"
+    },
+    {
+      "start": 34.64,
+      "end": 68.94,
+      "text": "No, sir. I'll get straight to it then. It is evident that you are a hard worker. You are punctual and industrious. Furthermore, you have strong analytical skills and attention to detail. The company, myself included, are happy with your productivity and overall performance. Thank you. I appreciate the recognition. Do you agree then with this depiction so far?"
+    },
+    {
+      "start": 69.78,
+      "end": 105.42,
+      "text": "Yeah, it's a little simplistic perhaps, but that's to be expected from this kind of evaluation. Sure. Would you want to add anything? Your comments can be added to the report if you wish. Oh, there's no need. It's a flattering portrayal, really. Thank you though. Okay. This leads me to the not so good part. This mostly centers around one behavioral aspect."
+    },
+    {
+      "start": 105.42,
+      "end": 139.7,
+      "text": "your ability to work with others. I see. Yes. As you already know, over the last several months there have been some complaints raised about your communication style. Of course. We already had like three meetings about this. Look, all I'm going to say is that it was never my intention to offend anyone. Simply put, I don't like to write long emails because, frankly, I think they're a waste of time."
+    },
+    {
+      "start": 140.53,
+      "end": 179.1,
+      "text": "Conceaseness is efficiency. I feel that writing long emails hurts that same productivity you praised me for just a minute ago. And I already apologized if anyone was offended. But to be perfectly honest, I think anyone who was offended was being a little too sensitive. Questions one to four are based on the conversation you have just heard. Question one, what are the speakers most probably doing? Question two."
+    },
+    {
+      "start": 179.1,
+      "end": 206.26,
+      "text": "What does the woman say she appreciates? Question 3. What has given rise to some complaints about the woman? Question 4. Why doesn't the woman like to write long emails?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "136",
+      "sectionId": "cet6_2024_12_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

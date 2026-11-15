@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/d82fe81390b92228c140.mp3",
+  "audioSHA256": "e2dc0a3a80c2f5bb161b3002025ce9c4cde8c9455b5ea631f879a2cedd0e3f43",
+  "duration": 200.363,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:00.000746+00:00",
+  "wordCount": 377,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 34.74,
+      "text": "Conversation 1. Welcome to the book club. Today's guest is Susan Lane, the author of a new book on personal finances that has already sold half a million copies. Hi, Susan. Your book is extremely successful. Why do you think that is? I think that's because of my message, which is making happiness a priority over money. So many of us in my generation have spent decades trying to earn more money just to consume more."
+    },
+    {
+      "start": 34.74,
+      "end": 67.5,
+      "text": "but it made us more miserable. You yourself were once caught in that cycle, working for two decades as an executive and earning a high salary, but still accumulating debt. I most certainly was. I earned millions, but by the time I quit my job four years ago to become a writer, I owed over $30,000. So how did you escape that pattern, and what would you advise other people to do? The first change is in what we value."
+    },
+    {
+      "start": 68.3,
+      "end": 100.46,
+      "text": "We need to emphasize things that actually make us happy, like relationships, the environment or even our hobbies. Once we make the right things our priority, our goals will change and so will our financial behavior. How does that translate into practical action? Can you give our audience examples of what you're talking about on an everyday basis? The major areas for action are usually housing, food and transportation."
+    },
+    {
+      "start": 101.36,
+      "end": 133.39,
+      "text": "So, people might share a home with friends instead of living on their own, bring lunch from home instead of going to restaurants, and use public transport instead of owning a car. Those sound like major sacrifices. I could never share my home. I need my own space. But they aren't sacrifices. When people change their values, their desires change. So in the example of housing,"
+    },
+    {
+      "start": 133.39,
+      "end": 180.62,
+      "text": "If we value relationships, sharing a home isn't depriving ourselves of space, but giving us an opportunity to spend more time with our loved ones. Indeed it is. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What message does the woman convey in her book? Question 2. What do we learn about the woman before she became a writer? Question 3. What does the woman say about one's financial behavior?"
+    },
+    {
+      "start": 188.46,
+      "end": 192.37,
+      "text": "Question 4. What does the man say about sharing a home?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "125",
+      "sectionId": "cet6_2022_12_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "126",
+      "sectionId": "cet6_2022_12_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

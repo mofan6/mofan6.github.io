@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/8aebdc3b47010becfdb9.mp3",
+  "audioSHA256": "c9e50c02eba00bc87b7f63ee4996ce0cbb5ba666c5f351aa58cdbb147b9c9477",
+  "duration": 156.122,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:29.290578+00:00",
+  "wordCount": 347,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.38,
+      "text": "Passage 2. Is there really a magic memory pill or a herbal recall remedy? I have been frequently asked if these memory supplements work. You know, one of the first things I like to tell people when they ask me about these supplements is that a lot of them are promoted as a cure for your memory. But your memory doesn't need a cure. What your memory needs is a good workout. So really, those supplements aren't going to give you that"
+    },
+    {
+      "start": 28.38,
+      "end": 58.21,
+      "text": "perfect memory in the way that they promise. The other thing is that a lot of these supplements aren't necessarily what they claim to be and you really have to be wary when you take any of them. The science isn't there behind most of them. They're not really well regulated unless they adhere to some industry standard. You don't really know that what they say is in there, is in there. What you must understand is that those supplements, especially in some Eastern cultures,"
+    },
+    {
+      "start": 58.21,
+      "end": 85.71,
+      "text": "are part of a medical practice tradition. People don't just go in a local grocery store and buy these supplements. In fact, they're prescribed and they're given at a certain level a dosage that is understood by a practitioner who's been trained. And that's not really the way they're used in this country. The other thing that people do forget is that these are medicines, so they do have an impact. A lot of times,"
+    },
+    {
+      "start": 85.71,
+      "end": 131.52,
+      "text": "people are not really aware of the impact they have. Or the fact that taking them in combination with other medications might put you at increased risk for something that you wouldn't otherwise be encountering or be at risk for. Questions 12 to 15 are based on the passage you have just heard. Question 12. What question is frequently put to the speaker? Question 13. What does the speaker say about most memory supplements? Question 14."
+    },
+    {
+      "start": 131.52,
+      "end": 148.18,
+      "text": "What do we learn about memory supplements in Eastern cultures? Question 15. What does the speaker say about memory supplements at the end?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "92",
+      "sectionId": "cet6_2016_06_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

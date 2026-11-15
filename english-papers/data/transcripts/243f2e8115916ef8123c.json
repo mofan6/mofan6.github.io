@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "audio": "./data/audio/243f2e8115916ef8123c.mp3",
+  "audioSHA256": "73d976e0a066a144371edf4483d34a3e0ccf1200952191bb6bd5799f7178882c",
+  "duration": 186.955,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:42.747211+00:00",
+  "wordCount": 388,
+  "sourcePreviewMatch": 0.905,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.71,
+      "text": "Conversation 1. Mr. David Jackson, a staff writer at The New Yorker, is known for his nonfiction books of adventure. Today we go on a different kind of adventure, Jackson's life of parenting his offspring. David, as a parent of an 11 and a 14-year-old, what is the most interesting issue you are dealing with right now? It's easy to focus on the challenges, but so far I find these ages to be kind of wonderful."
+    },
+    {
+      "start": 30.51,
+      "end": 63.47,
+      "text": "They are independent and they have their own curiosities and obsessions. You can talk to them about fairly sophisticated subject matter such as politics. Yes, that does sound refreshing compared with talking to younger children. Do they ask you to proofread their essays? Certainly with writing they do. I really just try to be encouraging. I think at this age editorial guidance is less important than encouragement."
+    },
+    {
+      "start": 64.21,
+      "end": 98.67,
+      "text": "Are there books that you think are important that your children read and that all children read? My general thought is to read widely and to incorporate a love for reading. Learning to love to read, I think, is the optimal thing because it gives you a skill you can take anywhere. So you're not too concerned, like some parents, with the content they're reading? I know I have some worries about that. Yeah, read what you like. If a child loves graphic novels or comic books,"
+    },
+    {
+      "start": 98.67,
+      "end": 132.21,
+      "text": "whatever it is that is turning them on to read and turning on their imagination. I feel that children's tastes in books change as they reach adolescence. I know that mine certainly did when I was a teenager. What do you think? I think it's especially important as they get older to read subject matter that will open their eyes to the world and people. So I think both fiction and nonfiction are really important because they give you the power to begin to perceive the world through the lives of others."
+    },
+    {
+      "start": 132.94,
+      "end": 178.99,
+      "text": "Questions one to four are based on the conversation you have just heard. Question one, what do we learn about David Jackson from the conversation? Question two, what does the man think of young teenagers? Question three, how does the man help his kids with their essays? Question four, what does the woman say about herself when she was a teenager?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "121",
+      "sectionId": "cet6_2022_06_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "122",
+      "sectionId": "cet6_2022_06_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "123",
+      "sectionId": "cet6_2022_06_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

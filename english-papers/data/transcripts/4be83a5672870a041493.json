@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/4be83a5672870a041493.mp3",
+  "audioSHA256": "792dd90f5962e823c2e736fab3f976abb6e903eefe772f2f1d3d22658b7ac660",
+  "duration": 167.259,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:46.471830+00:00",
+  "wordCount": 299,
+  "sourcePreviewMatch": 0.97,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.21,
+      "text": "Passage 2. There is something about water that makes it a good metaphor for life. That may be one reason why so many people find relief in swimming when life sees get rough and it goes some way towards explaining why books about swimming in which people tackle icy lakes, race in rivers, and overcome oceans while reflecting on their lives have recently become so popular. These books reflect a trend particularly strong in Britain."
+    },
+    {
+      "start": 30.21,
+      "end": 57.84,
+      "text": "where swimming in pools is declining, but more and more folks are opting for open water. Wild swimming seems to be especially popular among women. Jenny Landreth recently published a guide to the best swimming spots in London. Her new book, Swell, interweaves her own story with a history of female pioneers who accomplished remarkable feats and paved the way for future generations."
+    },
+    {
+      "start": 57.97,
+      "end": 85.58,
+      "text": "Notions of modesty restricted women in the Victorian era, but they still swam. A bathing machine was rolled down to the seashore, so women would not be seen in swimwear. In 1892, the gentlewoman's book of sport described a woman swimming in a heavy dress, boots, hat, gloves, and carrying an umbrella. Eventually, swimming became freer."
+    },
+    {
+      "start": 85.71,
+      "end": 113.17,
+      "text": "Mixed bathing was permitted on British beaches in 1901. Women won the right to swim in public pools, learned to swim properly, created appropriate swimwear, and, in time, even competed against men. The first woman to cross the English Channel was Gertrude Adelaide in 1926. She beat the record by almost two hours and her father rewarded her with a red sports car."
+    },
+    {
+      "start": 113.36,
+      "end": 159.31,
+      "text": "Questions 12 to 15 are based on the passage you have just heard. Question 12, what has become so popular recently? Question 13, what did Ginny Landreth do recently? Question 14, what do we learn about women in the Victorian era? Question 15, what does the passage say about Gertrude Adelaide?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "106",
+      "sectionId": "cet6_2018_12_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

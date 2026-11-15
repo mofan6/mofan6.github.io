@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/0f61bb6b6af6d27ebe07.mp3",
+  "audioSHA256": "82c43ec4ae6c25f8e07452f490087c193519c737d6d60a2dfb61ed1f01d85c0f",
+  "duration": 201.69,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:04.878130+00:00",
+  "wordCount": 417,
+  "sourcePreviewMatch": 0.972,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 23.79,
+      "text": "recording too Hans Rosling has identified a worrying trend Not only do many people across advanced economies have no idea that the world is becoming a much better place But they actually even think the opposite This is no wonder when the news focuses on reporting catastrophes terrorist attacks wars and famines"
+    },
+    {
+      "start": 23.95,
+      "end": 51.09,
+      "text": "Who wants to hear about the fact that every day some 200,000 people around the world are lifted above the $2 a day poverty line? Or that more than 300,000 people get access to electricity and clean water for the first time every day? These stories of people in low-income countries simply don't make for exciting news coverage. But as Rosling pointed out in his book Factfulness,"
+    },
+    {
+      "start": 51.09,
+      "end": 78.98,
+      "text": "it's important to put all the bad news in perspective. While it is true that globalization has put some downward pressure on middle-class wages in advanced economies in recent decades, it has also helped lift hundreds of millions of people above the global poverty line. If we really care about global welfare, globalization is the only way forward to ensure that economic prosperity is shared among all countries."
+    },
+    {
+      "start": 78.98,
+      "end": 106.1,
+      "text": "and not only a select few advanced economies. While some people glorify the past, one of the big facts of economic history is that until quite recently, a significant part of the world's population lived in extreme poverty. While there were many long-lasting ups and downs, like the Great Depression or the recent Great Recession, the constancy of the long-run growth rate is actually quite miraculous."
+    },
+    {
+      "start": 106.22,
+      "end": 135.09,
+      "text": "Low-income countries, including China and India, have been growing at a significantly faster pace in recent decades and are quickly catching up to the West. A 10% growth rate over a prolonged period means that income levels double roughly every seven years. It is obviously good news if prosperity is more shared across the globe. While inequality within countries has gone up as a result of globalization,"
+    },
+    {
+      "start": 135.09,
+      "end": 162.96,
+      "text": "Global inequality has been on a steady downward trend for several decades. This is mostly a result of the improvement of hundreds of millions of people's living standards. In fact, for the first time ever since the Industrial Revolution, about half of the global population can be considered middle class. Questions 19 to 21 are based on the recording you have just heard. Question 19."
+    },
+    {
+      "start": 170.67,
+      "end": 201.36,
+      "text": "What is the worrying trend the late Swedish academic has identified? Question 20. What does the speaker say about globalization? Question 21. What do we learn about half of the global population?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "137",
+      "sectionId": "cet6_2024_12_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "138",
+      "sectionId": "cet6_2024_12_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

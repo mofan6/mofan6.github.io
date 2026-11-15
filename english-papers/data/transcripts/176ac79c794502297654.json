@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/176ac79c794502297654.mp3",
+  "audioSHA256": "21a13f47b1662630e2d7c811f126d977d1bcecf993ebd6f6ff021c6437e71e0b",
+  "duration": 182.01,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:07.472428+00:00",
+  "wordCount": 394,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 35.6,
+      "text": "Conversation 1. Hi Lily, how's the new apartment? It's okay. What? How can it be just okay when last week you were thrilled about the place and kept posting photos of it online? Well, last week when I moved in, the apartment seemed cozy, just the right size for one person. But now it just seems tiny, shabby, and solitary. Ah, that's the problem. You miss your roommates from university."
+    },
+    {
+      "start": 35.6,
+      "end": 59.92,
+      "text": "Don't you? I'm going to sound like an idiot because I used to complain to you all the time about how crowded our dormitory room was and about all the things they did to irritate me, like watching movies late at night without headphones or talking loudly early in the morning, but now I miss them terribly. Of course you do. That's perfectly normal."
+    },
+    {
+      "start": 60.75,
+      "end": 90.61,
+      "text": "When I got my first place, I remember thinking I couldn't wait to live by myself and get away from my juvenile roommates and all their annoying habits. But then I began missing them and feeling lonely and thinking that our dormitory was like paradise, even though there were six of us guys in one small room. I thought it was just me who felt like that. Look, you lived at home with us, and then you had three roommates, and this is your first time living alone, so it's hard."
+    },
+    {
+      "start": 91.38,
+      "end": 124.18,
+      "text": "But your first apartment is a milestone in your life and you should celebrate it. Tell me about the apartment. Actually, it's not bad. In fact, it's pretty adorable now that I have decorated it and it has everything I need. I have a kitchen to cook in and a bathroom all to myself and then another room with my bed at one end and a sofa, a small table and chairs at the other end. That does sound adorable and I can't wait to see it."
+    },
+    {
+      "start": 124.18,
+      "end": 174.1,
+      "text": "and neither can mom and dad. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What was the woman's first impression of the apartment? Question 2. Why does the woman say she's going to sound like an idiot? Question 3. What do we learn about the man when he left the dormitory to live on his own? Question 4. What does the man say he can't wait to do?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "127",
+      "sectionId": "cet6_2023_06_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

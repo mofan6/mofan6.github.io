@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/d08d4567c40e950696eb.mp3",
+  "audioSHA256": "fdbea5f291274682fcc8363d3a3546f1dceba1dcf6e447f1e13526f832473db1",
+  "duration": 205.138,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:33.077014+00:00",
+  "wordCount": 402,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.4,
+      "text": "Recording 3. A new study has failed to find any conclusive evidence that lifestyle changes can prevent cognitive decline in older adults. Still, there are good reasons to make positive changes in how we live and what we eat as we age. Cognitive decline is the loss of ability to learn new skills or recall words, names, and faces that is most common as we age. To reduce or avoid it,"
+    },
+    {
+      "start": 30.4,
+      "end": 59.98,
+      "text": "Researchers have examined the effect of smoking, diet, brain challenging games, exercise, and other strategies. Researchers at Duke University scrutinized more than 160 published studies and found an absence of strong evidence that any of these approaches can make a big difference. Co-author James Burke helped design the study. In the observational studies, we found that some of the B vitamins were beneficial."
+    },
+    {
+      "start": 60.08,
+      "end": 86.1,
+      "text": "Exercise, diet, cognitive stimulation showed some positive effects, although the evidence was not so strong that we could actually consider these firmly established. Some previous studies have suggested that challenging your brain with mentally stimulating activities might help. And Burke says that actually does seem to help based on randomized studies. The researcher's gold standard."
+    },
+    {
+      "start": 86.26,
+      "end": 116.56,
+      "text": "Cognitive stimulation is one of the areas where we did find some benefit. The exact type of stimulation that an individual uses is not as important as being intellectually engaged. The expert review also found insufficient evidence to recommend any drugs or dietary supplements that could prevent or slow cognitive decline. However, given that there is at least some evidence for positive effects from some of these lifestyle changes,"
+    },
+    {
+      "start": 116.56,
+      "end": 143.66,
+      "text": "plus other benefits apparently unrelated to cognitive decline, Burke was willing to offer some recommendations. I think that by having people adopt a healthy lifestyle, both from a medical standpoint, as well as nutritional and cognitive stimulation standpoint, we can reduce the incidence of cognitive decline, which will be proof that these factors are, in fact, important. James Burke of Duke University"
+    },
+    {
+      "start": 143.66,
+      "end": 181.1,
+      "text": "is one of the authors of a study reviewing previous research on cognitive decline. The paper is published online by the Annals of Internal Medicine. Questions 23 to 25 are based on the lecture you have just heard. Question 23. According to the speaker, what might be a symptom of cognitive decline in older adults? Question 24. According to James Burke, what does seem to help reduce cognitive decline?"
+    },
+    {
+      "start": 189.14,
+      "end": 197.17,
+      "text": "Question 25. What did James Burke recommend to reduce the incidence of cognitive decline? Thank you for listening."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "92",
+      "sectionId": "cet6_2016_06_1_listening_7",
+      "questions": [
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "audio": "./data/audio/12191ffcb7398a3f3ff1.mp3",
+  "audioSHA256": "4f50bcd536c6c06ad28c70a5b942a83e14d0c1162c3c612a1ed42fd52e3c511f",
+  "duration": 153.977,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:28.148826+00:00",
+  "wordCount": 301,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.94,
+      "text": "Passage 1. A recent international labor organization report says the deterioration of real wages around the world calls into question the true extent of an economic recovery, especially if government rescue packages are phased out too early. The report warns the picture on wages is likely to get worse this year despite indications of an economic rebound."
+    },
+    {
+      "start": 26.13,
+      "end": 55.68,
+      "text": "Patrick Belser, an international labor organization specialist, says declining wage rates are linked to the levels of unemployment. The quite dramatic unemployment figures, which we now see in some of the countries, strongly suggest that there will be greater pressure on wages in the future as more people will be unemployed, more people will be looking for jobs, and the pressure on employers to raise wages to attract workers will decline."
+    },
+    {
+      "start": 55.68,
+      "end": 85.78,
+      "text": "We expect that the second part of the year will not be very good in terms of wage growth. The report finds more than a quarter of the countries experienced flat or falling monthly wages in real terms. They include the United States, Austria, Costa Rica, South Africa, and Germany. International labor organization economists say some nations have come up with policies to lessen the impact of lower wages during the economic crisis."
+    },
+    {
+      "start": 85.9,
+      "end": 116.37,
+      "text": "An example of these is work sharing with government subsidies. Under this scheme, the number of individual working hours is reduced in an effort to avoid layoffs. For this scheme to work, the government must provide wage subsidies to compensate for lost pay due to the shorter hours. Questions 9 to 11 are based on the passage you have just heard. Question 9. What is the International Labor Organization's report mainly about?"
+    },
+    {
+      "start": 124.18,
+      "end": 146.03,
+      "text": "Question 10. According to an international labor organization specialist, how will employers feel if there are more people looking for jobs? Question 11. What does the speaker mean by the work sharing scheme?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "92",
+      "sectionId": "cet6_2016_06_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

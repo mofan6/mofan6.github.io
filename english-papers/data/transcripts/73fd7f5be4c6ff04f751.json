@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/73fd7f5be4c6ff04f751.mp3",
+  "audioSHA256": "a56ac61c6f23658317610634956e162461ce6e2c0727be06039545daf1d6810e",
+  "duration": 203.556,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:17.168929+00:00",
+  "wordCount": 389,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 33.49,
+      "text": "Conversation 2. It's getting late, and we're both displaying signs of weariness. I think we should call it a day and meet again tomorrow morning. Oh, come on, Jeff. We are so close. Don't you think we are almost done? Let's do two more hours, please. One hour, then I'm going home. Okay, fine. I think we are making good progress."
+    },
+    {
+      "start": 34.29,
+      "end": 68.46,
+      "text": "And that with a few more amendments, we will be all done. I'm sure looking forward to it. I'm so tired of this project. Don't get me wrong. It's a great professional opportunity for me and a milestone for the company. But it's just been so long. Yeah, two months working on nothing but the same contract is a little tough. Nevertheless, I think that with a bit of luck, we'll be done by next week."
+    },
+    {
+      "start": 69.26,
+      "end": 103.18,
+      "text": "You must be delusional. You don't think so? No chance. Sections 4, 5, 8 and 9 still have to be aligned to the new framework. Then we need to proofread the whole thing and make sure all selling points are watertight. But that will all take no more than a couple of days. I wasn't finished. When we are done with it and send it upstairs, what do you think will happen? What?"
+    },
+    {
+      "start": 103.95,
+      "end": 136.18,
+      "text": "They'll argue about it for like a month. There's always going to be the odd board member who intervenes and demands rectifications be made. They might think they're being helpful, but in reality, they're being obstructive and hampering progress. Oh, Jeff, you're too preoccupied and cynical. It won't be anywhere as bad as that, you'll see. The entire managerial hierarchy wants to see this project implemented as soon as possible."
+    },
+    {
+      "start": 136.98,
+      "end": 190.69,
+      "text": "and the board too is virtually unanimous in its support. Go on then, let's stop there and meet up again same time tomorrow. Questions five to eight are based on the conversation you have just heard. Question five, why does the man suggest they call it a day? Question six, what does the woman say is a little tough? Question seven, what does the man say the woman must be in thinking they'll finish by next week? Question eight."
+    },
+    {
+      "start": 190.69,
+      "end": 195.63,
+      "text": "What does the entire managerial hierarchy want to see according to the woman?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "142",
+      "sectionId": "cet6_2025_12_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "144",
+      "sectionId": "cet6_2025_12_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "audio": "./data/audio/300e8a601d23e2ff10e5.mp3",
+  "audioSHA256": "b2d4ac4336126fbdfbb43031a35ea5e717ef02d918d13c613f3c1252ed97022c",
+  "duration": 223.513,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:57.126737+00:00",
+  "wordCount": 451,
+  "sourcePreviewMatch": 0.965,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.13,
+      "text": "Parents have a small window where they can influence their eight to ten year old children's music taste. Researchers have concluded. The 24-month time frame comes at an age when youngsters are old enough to appreciate poetic lyrics and snappy tunes, but have not yet started to be embarrassed by their mother and father's preferences. Dr. Hawk Eggerman, a lecturer in music at the University of York,"
+    },
+    {
+      "start": 26.13,
+      "end": 54.18,
+      "text": "carried out a literature review into more than a dozen studies looking at parental musical influence. Children have an openness to new music, and this means parents have an important role to play in developing the musical preferences of their kids, he said. However, time is of the essence, as parental influence is most likely to be effective during the critical time period before age 10, during adolescence."
+    },
+    {
+      "start": 54.18,
+      "end": 77.23,
+      "text": "children tend to gravitate away from their parents' choices and are more influenced by their peers. A separate survey of 2,000 British parents by music streaming service, Deezer, also found that nearly four-fifths of parents agreed that their children were far more receptive to their musical suggestions before the age of 10. In contrast,"
+    },
+    {
+      "start": 77.23,
+      "end": 107.28,
+      "text": "Just 10% of parents reported positive reactions from their teenage children when they shared their favorite music. Some 79% of fathers said they had tried to influence their children's music, but just 69% of mothers. However, mothers were more effective, with 38% reporting that their kids loved the tunes they shared, compared to 30% of dads who in some cases said their children cried or even fell asleep."
+    },
+    {
+      "start": 107.47,
+      "end": 135.71,
+      "text": "Dr. Eggerman claims introducing children to a variety of musical styles is the key to fostering good taste in later life. By playing children a variety of genres before this critical period, research on familiarization suggests they will enjoy lots of different types of music, as adults he added. The benefits of having a wider taste in music include the ability to manage their emotions more effectively,"
+    },
+    {
+      "start": 135.71,
+      "end": 165.68,
+      "text": "socialize and bond with others more easily, and to have a better understanding of other cultures as well. Dr. Eggerman advises parents not to push their favorite music too hard on their children, but instead play it as background music while a child is playing. They can also help create positive memories about artists and bands by going to concerts and live music events together. Questions 22 to 25 are based on the lecture you have just heard."
+    },
+    {
+      "start": 165.84,
+      "end": 215.54,
+      "text": "Question 22. What do we learn from the researcher's conclusion at the beginning of the talk? Question 23. What does Dr. Hawk-Eggerman say about adolescents? Question 24. What is the key to fostering good taste in later life, according to Dr. Hawk-Eggerman? Question 25. How can parents help children create positive memories about artists and bands?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "146",
+      "sectionId": "cet6_2026_06_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "147",
+      "sectionId": "cet6_2026_06_3_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

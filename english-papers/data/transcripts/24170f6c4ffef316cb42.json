@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "audio": "./data/audio/24170f6c4ffef316cb42.mp3",
+  "audioSHA256": "b04c2acf392b93aaf72280ab33eca88ae1eb3f2bdffa13606088e9628b7de660",
+  "duration": 148.811,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:28.413143+00:00",
+  "wordCount": 302,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.1,
+      "text": "Passage 1. Many people enjoy secret codes. The harder the code, the more some people will try to figure it out. In wartime, codes are especially important. They help armies send news about battles and the size of enemy forces. Neither side wants its code broken by the other. One very important code was never broken. It was used during World War II by the Americans. It was a spoken code"
+    },
+    {
+      "start": 30.1,
+      "end": 58.51,
+      "text": "never written down. And it was developed and used by Navajo Indians. They were called the Navajo Code Talkers. The Navajos created the code in their own language. Navajo was hard to learn, and only a few people know it. So it was pretty certain that the enemy would not be able to understand the Code Talkers. In addition, the Talkers used code words. They called a submarine an iron fish."
+    },
+    {
+      "start": 58.51,
+      "end": 88.02,
+      "text": "and a small bomb thrown by hand a potato. If they wanted to spell something, they used code words for letters of the alphabet. For instance, the letter A was ant or apple or axe. The code talkers worked mostly in the islands in the Pacific. One or two would be assigned to a group of soldiers. They would send messages by field telephone to the code talker in the next group. And he would relay the information to his commander."
+    },
+    {
+      "start": 88.18,
+      "end": 126.08,
+      "text": "The Code Talkers played an important part in several battles. They helped troops coordinate their movements and attacks. After the war, the U. S. Government honored them for what they had accomplished. Theirs was the most successful wartime code ever used. Questions 9 to 11 are based on the passage you have just heard. Question 9. What does the speaker say many people enjoy doing? Question 10."
+    },
+    {
+      "start": 126.08,
+      "end": 140.85,
+      "text": "What do we learn about the Navajo Code Talkers? Question 11. What is the speaker mainly talking about?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "103",
+      "sectionId": "cet6_2018_06_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "105",
+      "sectionId": "cet6_2018_06_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

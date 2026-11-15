@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/08a740e31d2b7c985774.mp3",
+  "audioSHA256": "82f6f184684efeee46f21d366cc42573df0d5dc8cbf321b97ad167b0add28821",
+  "duration": 184.85,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:20.766069+00:00",
+  "wordCount": 306,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.75,
+      "text": "Passage 2 Robert Goddard, an American born in 1882, is widely regarded as the world's first rocket scientist. At age 27, Goddard published his first book, in which he hypothesized that a rocket launched from Earth could reach the Moon. Like many visionaries, the young scientist encountered numerous skeptics. In January 1920,"
+    },
+    {
+      "start": 26.75,
+      "end": 56.43,
+      "text": "The New York Times ridiculed Goddard's theory that rockets could be utilized for space exploration. 49 years later Apollo 11 reached the moon and the famed newspaper published an apology to Goddard. Goddard launched his first rocket from an ant's farm in his native Massachusetts in March 1926. His maiden rocket voyage lasted a mere three seconds. It scaled an altitude of only 12 meters."
+    },
+    {
+      "start": 56.56,
+      "end": 82.46,
+      "text": "Nonetheless, it was a milestone in rocket science. Goddard later consulted with a weather expert and determined that the of New Mexico was ideal for year-round rocket launches. In 1930, Goddard and his family relocated there to a remote valley in the southwest of the country. There, he established a laboratory and test range. However,"
+    },
+    {
+      "start": 82.46,
+      "end": 110.98,
+      "text": "the ambitious scientist received negligible support from the government. For four years, wealthy businessman Daniel Guggenheim provided Goddard with an annual $25,000 grant to pursue his dreams. Other rocket enthusiasts also raised funds for him. Over time, Goddard's rockets grew more sophisticated and included the installation of instruments. In spite of his many successes,"
+    },
+    {
+      "start": 110.98,
+      "end": 148.0,
+      "text": "Goddard was never able to interest the U. S. Military and rocket-propelled weapons. He was granted over 200 patents and continued to pioneer rocket technology until his death in 1945. Questions 12 to 15 are based on the passage you have just heard. Question 12. What do we learn about Goddard's idea of using rockets for space exploration? Question 13."
+    },
+    {
+      "start": 148.0,
+      "end": 176.88,
+      "text": "What does the passage say about Goddard's first rocket launch? Question 14. Why did Goddard move to New Mexico? Question 15. What does the passage say about Goddard's achievements?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "116",
+      "sectionId": "cet6_2021_06_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "117",
+      "sectionId": "cet6_2021_06_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

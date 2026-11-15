@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "audio": "./data/audio/6e9819f0bcf51bb78e97.mp3",
+  "audioSHA256": "e66df336592f56f459d387df59a30b369a9c3508add9d00ff392e263ae9ba340",
+  "duration": 148.674,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:45.271670+00:00",
+  "wordCount": 303,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.58,
+      "text": "Passage 1. To achieve financial security, how much you save is always more important than the amount you earn or how shrewdly you invest. If you're under 30 years old, your goal should be to save 20% of your monthly income after tax deductions. This is irrespective of how much you earn. Approximately 50% should be reserved for essentials like food and accommodation."
+    },
+    {
+      "start": 26.7,
+      "end": 52.05,
+      "text": "The remaining 30% is for recreation and entertainment. But for many young people, it'll be difficult to designate such a large proportion of their income for savings. If you find it hard to save any money at all, start by cutting all unnecessary spending. Allocate a tiny amount of 1 or 2% for savings and gradually increase that amount."
+    },
+    {
+      "start": 52.18,
+      "end": 82.86,
+      "text": "Always keep that 20% goal in mind to prevent yourself from becoming complacent. It can be challenging to stick to such a strict plan. But if you adopt the right mindset, you should be able to make it work for you. So what should you be doing with the money that you're saving? Some must be kept easily accessible in case you need some cash in an emergency. The largest proportion should be invested in retirement plans, either through your employer or privately."
+    },
+    {
+      "start": 82.96,
+      "end": 121.04,
+      "text": "and you can keep some money for high risk, but potentially lucrative investments. Dividends can be reinvested or used to purchase something you like. By following this plan, you should hopefully be able to enjoy your life now and still be financially secure in the future. Questions nine to 11 are based on the passage you have just heard. Question nine, what are people under 30 advised to do to achieve financial security? Question 10."
+    },
+    {
+      "start": 121.04,
+      "end": 140.75,
+      "text": "What should people do if they find it difficult to follow the speaker's advice on their financial plan? Question 11. What does the speaker think is important for achieving financial security?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "112",
+      "sectionId": "cet6_2020_12_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "114",
+      "sectionId": "cet6_2020_12_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

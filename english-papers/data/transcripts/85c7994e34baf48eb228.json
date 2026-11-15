@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "audio": "./data/audio/85c7994e34baf48eb228.mp3",
+  "audioSHA256": "eec580616ab11566689d21b8f8f0a00a815387276981c3894357547a7614e726",
+  "duration": 162.666,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:53.911427+00:00",
+  "wordCount": 324,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.09,
+      "text": "Passage 1. Weather is a constant force in our lives, but there's little marketing research on how it affects businesses. Now, a new study reveals how sunny and snowy conditions influence consumer behavior. Those weather conditions trigger consumers to mentally visualize using products associated with the respective weather. This leads to consumers placing a higher value on those products. That is,"
+    },
+    {
+      "start": 29.09,
+      "end": 58.93,
+      "text": "they're willing to pay more money for them. But the correlation is only found with products related to being outside. How does this work? Researchers give the example of a beach towel. On a sunny day, consumers who see that product are not just looking at the towel itself. They are likely imagining themselves lying on the towel in the sun. This mental picture of using the towel increases the value of the product in the consumer's mind."
+    },
+    {
+      "start": 59.06,
+      "end": 87.12,
+      "text": "Researchers put forward the following hypothesis to explain their findings. They think the mental picture works in sunshine and snow because these weather conditions have a positive association with outside activities. The effect is not seen with rainy weather. Researchers assert this is because there aren't many activities that are enabled by rain. Most products associated with rain, like umbrellas,"
+    },
+    {
+      "start": 87.12,
+      "end": 117.17,
+      "text": "are only used for protection from the weather and not for any activities. Researchers believe that companies that sell a wide array of products online can benefit most from the insights this study provides. Online sellers often use complex mathematical formulas to determine what products to feature and how to price those products. Incorporating more data about weather would allow them to make better decisions. This could bolster sales."
+    },
+    {
+      "start": 117.36,
+      "end": 154.74,
+      "text": "Questions 9 to 11 are based on the passage you have just heard. Question 9, what do we learn about the findings of the new study? Question 10, what does the passage say may increase the value of products for consumers? Question 11, how can the findings of the new study benefit online sellers according to the researchers?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "113",
+      "sectionId": "cet6_2020_12_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

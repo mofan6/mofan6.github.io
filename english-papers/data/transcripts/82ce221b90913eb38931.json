@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/82ce221b90913eb38931.mp3",
+  "audioSHA256": "d9a2f94c47c2804cce132cf0e0c708f0fa2df334a437cd603b0e903aba60f33e",
+  "duration": 210.25,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:24.514347+00:00",
+  "wordCount": 462,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.59,
+      "text": "Recording 3. Sometimes, when you take a common drug, you may have a side effect. That is, the drug may cause some effect other than its intended one. When these side effects occur, they are called adverse reactions. Whenever you have an adverse reaction, you should stop taking the drug right away. Ask your pharmacist whether he can suggest a drug that will relieve the symptoms, but that will not cause the adverse reaction."
+    },
+    {
+      "start": 28.72,
+      "end": 58.69,
+      "text": "If an adverse reaction to a drug is serious, consult your doctor for advice at once. Drugs that are safe in the dosage stated on the label may be very dangerous in large doses. For example, aspirin is seldom thought of as dangerous, but there are many reports of accidental poisoning of young children who take too many aspirin pills, as well as the possible development of Reiss syndrome in children with the flu. In adults,"
+    },
+    {
+      "start": 58.69,
+      "end": 86.32,
+      "text": "Excessive use of some pain-killing drugs may cause severe kidney damage. Some drugs for relief of stomach upsets, when taken in excess, can perhaps cause serious digestive problems. You should never use any over-the-counter drug on a regular, continued basis or in large quantities, except on your doctor's advice. You could be suffering from a serious illness that needs a doctor's care."
+    },
+    {
+      "start": 86.45,
+      "end": 116.48,
+      "text": "Each drug you take not only acts on the body, but may also alter the effect of any other drug you are taking. Sometimes this can cause dangerous or even fatal reactions. For example, aspirin increases the blood thinning effects of drugs given to patients with heart disease. Therefore, a patient who has been taking such a drug may risk bleeding if he or she uses aspirin for a headache. Before using several drugs together,"
+    },
+    {
+      "start": 116.48,
+      "end": 147.22,
+      "text": "you should ask your doctor and follow his advice. Your pharmacist can tell you whether certain drugs can safely be taken together. Alcohol may increase the effect of a drug. Sleeping pills combine with alcohol to produce a sleepy feeling. When taking any drug, you should ask your doctor whether drinking alcohol could be dangerous in combination with the medicine. Experts believe there is a relationship between adult abuse of legitimate medicines"
+    },
+    {
+      "start": 147.22,
+      "end": 176.34,
+      "text": "and the drug culture that has swept our country. You can do your share to reduce the chances that your children will become part of the drug culture by treating all medicines with respect. Always let your children know that medicines and drugs should not be used carelessly. Questions 23 to 25 are based on the lecture you have just heard. Question 23. What does the speaker say you should do when you have an adverse reaction?"
+    },
+    {
+      "start": 184.18,
+      "end": 202.32,
+      "text": "Question 24. What does the speaker say about alcohol drinking? Question 25. What does the speaker call on parents to do at the end of the talk?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "101",
+      "sectionId": "cet6_2017_12_2_listening_7",
+      "questions": [
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

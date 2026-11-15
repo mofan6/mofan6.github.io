@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "audio": "./data/audio/7d3738aa5af78dbc125a.mp3",
+  "audioSHA256": "6043e87d01881da226becabbefb0b0197000eec02914bf9f2dc26796b6537f27",
+  "duration": 148.611,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:10.540037+00:00",
+  "wordCount": 292,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.64,
+      "text": "Passage 1. Barbie dolls have a particular look to them. They are thin, tall, long-legged, and virtually unlike any real human being. Although over the years, Barbie has had more than 180 different careers, including football coach, sign language teacher, ambassador, president, and astronaut. Her body shape hasn't changed much. Last year, Mattel, the company that makes Barbie dolls,"
+    },
+    {
+      "start": 30.64,
+      "end": 59.41,
+      "text": "added some Barbies to its line that have different skin tones and hair textures. There are now Barbies with one of seven skin tones, 22 eye colors, and 24 hairstyles to choose from. Last year, Mattel also gave Barbie a flat foot rather than forcing her to be in heels all the time like the original Barbie is. Now, they are introducing new Barbies with three slightly different body shapes."
+    },
+    {
+      "start": 59.41,
+      "end": 88.9,
+      "text": "while the original tall and thin Barbies will continue to be sold. In a statement on its website, the company says it wants Barbies to look more like real people and to give girls everywhere infinitely more ways to spark their imagination and play out their stories. Although many people say the new Barbies are a step in the right direction, some people say they don't go far enough. They say that the new body shapes could be even more different from the original tall"
+    },
+    {
+      "start": 88.9,
+      "end": 124.38,
+      "text": "Thin Barbies Sales of Barbie dolls have been falling every year since 2012, according to CBC News. The toys aren't in stores yet, but they will be sold online at the Barbie website, starting this week, for $9. Questions 9-11 are based on the passage you have just heard. Question 9. What do we know about the original Barbie dolls? Question 10."
+    },
+    {
+      "start": 124.38,
+      "end": 140.62,
+      "text": "Why do some people feel unsatisfied with the new Barbie dolls? Question 11 Where will the new Barbie dolls be sold first?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "100",
+      "sectionId": "cet6_2017_12_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "102",
+      "sectionId": "cet6_2017_12_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

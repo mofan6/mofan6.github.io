@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/84c4954cb687abb6a61c.mp3",
+  "audioSHA256": "11fb4f114ef114090d65e9937c79026a55a72938f0d4c1b201d622d809aa85ae",
+  "duration": 208.571,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:27.035442+00:00",
+  "wordCount": 399,
+  "sourcePreviewMatch": 0.875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 31.5,
+      "text": "Hello, I'm here with Frederick. Now Fred, you went to university in Canada? Yeah, that's right. Okay, and you have very strong views about universities in Canada. Could you please explain? Well, we don't have private universities in Canada. They're all public. All the universities are owned by the government."
+    },
+    {
+      "start": 32.34,
+      "end": 64.91,
+      "text": "So there's the Ministry of Education in charge of creating the curriculum for the universities, and so there's not much room for flexibility. Since it's a government-operated institution, things don't move very fast. If you want something to be done, then their staff do not have so much incentive to help you because he's a worker for the government. So I don't think it's very efficient. However, there are certain advantages of public universities, such as the fees being free."
+    },
+    {
+      "start": 65.71,
+      "end": 99.63,
+      "text": "You don't have to pay for your education. But the system is inefficient, and it does not work that well. Yeah, I can see your point. But in the United States, we have many private universities, and I think they're large bureaucracies also. Maybe people don't act that much differently because it's the same thing working for a private university. They get paid for their job. I don't know if they're that much more motivated to help people."
+    },
+    {
+      "start": 100.43,
+      "end": 133.94,
+      "text": "Also, we have a problem in the United States that usually only wealthy kids go to the best schools, and it's kind of a problem actually. I agree with you. I think it's a problem because you're not giving equal access to education to everybody. It's not easy, but having only public universities also might not be the best solution. Perhaps we can learn from Japan, where they have a system of private and public universities. Now in Japan,"
+    },
+    {
+      "start": 133.94,
+      "end": 176.56,
+      "text": "Public universities are considered to be the best. Right. It's the exact opposite in the United States. So, as you see, it's very hard to say which one is better. Right. A good point. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What does the woman want Frederick to talk about? Question 6. What does the man say about the curriculum in Canadian universities?"
+    },
+    {
+      "start": 184.4,
+      "end": 200.62,
+      "text": "Question 7. On what point do the speakers agree? Question 8. What point does the man make at the end of the conversation?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "92",
+      "sectionId": "cet6_2016_06_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

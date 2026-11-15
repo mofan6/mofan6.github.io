@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/04b7f1bd6c9d20318d6b.mp3",
+  "audioSHA256": "dfddbabe7f075266964acd9138208ddd53c4dcb889316066e833c9c42d56f567",
+  "duration": 173.379,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:28.246358+00:00",
+  "wordCount": 313,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.94,
+      "text": "Passage 2. Nottingham Trent University and the Chinese Academy of Sciences have been trying to find a way to prevent deadly outdoor air pollution from penetrating indoors. They found that if pollution is frozen to around minus 18 degrees Celsius in a condensing tube, the particles gather together and fall to the bottom, allowing fresh clean air to pass through. Their method was able to remove 99% of pollutants."
+    },
+    {
+      "start": 30.06,
+      "end": 58.64,
+      "text": "It is hoped that the work could pave the way for simple modification of air conditioning units so that they can also clean polluted indoor air. Outdoor air pollution in cities is a global problem, whether it behaves plaguing Kolkata or poor air impacting the health of children in London schools. While there are some existing technologies to purify indoor air, they can be inefficient, expensive, or produce harmful byproducts."
+    },
+    {
+      "start": 58.77,
+      "end": 87.1,
+      "text": "When outdoor air quality is poor, people tend to spend even more time indoors, but outdoor pollution also leads to indoor pollution and people still suffer. It is estimated that pollution is linked to over 40,000 early deaths in Britain each year. Professor Gong Pan of the Chinese Academy of Sciences said,"
+    },
+    {
+      "start": 87.1,
+      "end": 116.08,
+      "text": "we can remove most of the fine particles and gas pollutants. Our study makes it possible to add an air cleaner option to household appliances in areas which might experience extremely poor air conditions. By controlling indoor air pollution and improving air quality in this way, this work could be greatly beneficial to public health. Questions 12 to 15 are based on the passage you have just heard. Question 12."
+    },
+    {
+      "start": 116.08,
+      "end": 165.46,
+      "text": "What does the passage say about Nottingham Trent University and the Chinese Academy of Sciences? Question 13. What do we learn from the passage about existing technologies to purify indoor air? Question 14. What do people tend to do when outdoor air quality is poor? Question 15. What did Professor Gong Pan of the Chinese Academy of Sciences say about their study?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "143",
+      "sectionId": "cet6_2025_12_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

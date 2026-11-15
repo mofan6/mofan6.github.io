@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/19046c7a602b9dcdafe4.mp3",
+  "audioSHA256": "0d95828ac78117d8015cbf00feddfba625faf0ad70ca17a03da4c0beca3502d1",
+  "duration": 151.666,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:46.343092+00:00",
+  "wordCount": 322,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.9,
+      "text": "Passage 2. I work in advertising and I like to keep up with current trends, mainly because I'm aware that we live in an image-obsessed world. However, when I first started my job, occasionally I'd catch a glimpse of myself in the lifts and find myself thinking that I looked a total mess. Was I being held back by my choice of clothing? The short answer is yes, especially when clients are quick to judge you on your style rather than your work."
+    },
+    {
+      "start": 30.03,
+      "end": 60.22,
+      "text": "But no one can be unique with their outfit every day. I mean, that's why uniforms were invented. So here's what I did. I created my own uniform. To do this, I chose an appropriate outfit. Then I bought multiple items of the same style and different shades. Now, I never worry about what I'm wearing in the morning, even if I do get a bit tired of just wearing the same classic pieces. Overall, when it comes to work,"
+    },
+    {
+      "start": 60.22,
+      "end": 88.4,
+      "text": "you have to ask yourself, would looking smarter enhance my ability to do my job? For some, this question may not be an issue at all, especially if you work remotely and rarely see your colleagues or clients face to face. But if your job involves interacting with other people, the answer to this is often yes. So, rather than fighting the system, I think we should just do whatever helps us to achieve our goals at work."
+    },
+    {
+      "start": 88.53,
+      "end": 139.28,
+      "text": "If that means playing it safe with your image, then let's face it, it's probably worth it. Questions 12 to 15 are based on the passage you have just heard. Question 12. What do we learn about the speaker when she first started her job? Question 13. Why were uniforms invented according to the speaker? Question 14. What does the speaker say about looking smarter? Question 15."
+    },
+    {
+      "start": 139.28,
+      "end": 143.73,
+      "text": "What does the speaker advise people to do in an image-obsessed world?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "112",
+      "sectionId": "cet6_2020_12_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "114",
+      "sectionId": "cet6_2020_12_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

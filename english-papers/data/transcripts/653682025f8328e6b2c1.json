@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/653682025f8328e6b2c1.mp3",
+  "audioSHA256": "8cb29395869c862daed828e2fb28d9265477583e91d1659a11bebf9991f244b8",
+  "duration": 208.69,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:50.379444+00:00",
+  "wordCount": 459,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.98,
+      "text": "Recording three. We often hear people say that America is a land of opportunity, a country built on hope to aspire to greatness on the American dream. But is the dream as we once knew it dying? Today's demographics show that the middle class is disappearing and now the richest 1% of the population has amassed more wealth than the bottom 90%. Once upon a time, Americans thought that if they worked hard enough,"
+    },
+    {
+      "start": 29.98,
+      "end": 57.55,
+      "text": "Even in the face of adversity, they would be rewarded with success. These days though, the divide between rich and poor is greater than it has ever been. The question is, what is it going to take to change things? Maybe one day soon, real change will actually be made in our nation and the gap will be eradicated. But what happens in the meantime? Is there something that we can do to help close the gap?"
+    },
+    {
+      "start": 57.68,
+      "end": 87.28,
+      "text": "Is there something that we can do to prove that a little compassion goes a long way? If we want to fix the problem of the income gap, first we have to understand it. It is a grim reality that you can have one person who only makes around $13,000 a year, while across town, another is making millions. For me, it is kind of astonishing. And if you ask low-income people what's the one thing that would change their life,"
+    },
+    {
+      "start": 87.28,
+      "end": 111.47,
+      "text": "They'll say a full-time job. That's all they aspire to. So why is it so difficult for so many people to find employment? It partly comes down to profit-driven business models that are built around low-wage work and part-time jobs that don't provide benefits. Businesses, in order to bolster profits, hire employees as part-time workers only."
+    },
+    {
+      "start": 111.57,
+      "end": 139.82,
+      "text": "This means they are paid the lowest legal wage and receive no health care or other benefits provided to full-time employees Simultaneously technological advancement and a global economy has reduced the demand for well-paying blue-collar jobs here in the United States The cumulative effect of these two factors is that many Americans are forced to take two or more part-time jobs Just to make ends meet"
+    },
+    {
+      "start": 140.08,
+      "end": 185.38,
+      "text": "What has become obvious to me when it comes to the income gap is that there needs to be an opportunity for the people at the bottom to push them back up and push them into the middle class to give them hope in their lives. Questions 23 to 25 are based on the lecture you have just heard. Question 22. What do the surveys show about America according to the speaker? Question 23. What did Americans used to believe? Question 24."
+    },
+    {
+      "start": 185.38,
+      "end": 200.75,
+      "text": "What do low income people aspire to? Question 25. What do businesses do to increase their revenues?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "106",
+      "sectionId": "cet6_2018_12_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

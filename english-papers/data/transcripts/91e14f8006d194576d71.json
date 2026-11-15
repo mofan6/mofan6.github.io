@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/91e14f8006d194576d71.mp3",
+  "audioSHA256": "b44adfcbbcaa50c759f3561d19e0ffac7a68727b661874ea0197a451ea87e7c8",
+  "duration": 235.642,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:58.705661+00:00",
+  "wordCount": 504,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.1,
+      "text": "Recording 3. Throwing spare change into a fountain is a time-honored ritual. Throw a penny into the water, and your wish might come true. But all that money has to go somewhere. Otherwise, the growing piles of pennies, quarters, and euros could clog up the fountain's works. Today, I'm going to talk about where all the coins go. Well, the coins collected can go to all sorts of different places."
+    },
+    {
+      "start": 29.1,
+      "end": 55.92,
+      "text": "from fountain maintenance to charity or public service. In New York City, for example, coins collected from fountains in public parks often go towards the fountain's maintenance itself, though entrepreneurs who don't mind getting their hands wet often get to it first. There are over 50 beautiful decorative display fountains in New York City parks. They are cleaned by the park staff every few weeks."
+    },
+    {
+      "start": 56.08,
+      "end": 81.01,
+      "text": "But most of the coins have already been removed by entrepreneurial New Yorkers, and there is not a significant amount left to be collected. Other cities, though, can pull in a much more serious haul. Take, for example, Rome's famous Trevi Fountain. For hundreds of years, visitors have thrown coins over their shoulder into the fountain to ensure that they will return."
+    },
+    {
+      "start": 81.2,
+      "end": 110.69,
+      "text": "So many tourists toss in coins that Roman officials have the fountain cleaned every night reportedly getting as much as $4,000 in loose change from around the world each day Most of the money collected each night goes towards running a supermarket for the needy and collecting that cash is serious business Roman officials have been known to be tough on anyone caught skimming coins from the fountain in one case in 2005"
+    },
+    {
+      "start": 110.69,
+      "end": 140.7,
+      "text": "Police arrested four fountain cleaners after they were spotted slipping coins into their own pockets after collecting them. Authorities finally caught one notorious thief named Thomas Morgan and banned him from the fountain after he fished out thousands of dollars in change over 34 years using a magnetic stick. For the most part, money collected from privately owned fountains in the United States also goes to charity. The fountain in New York City's Bryant Park"
+    },
+    {
+      "start": 140.7,
+      "end": 167.17,
+      "text": "is owned and operated by a not-for-profit corporation, which puts the cash collected by cleaners towards the fountain's own maintenance. Tens of thousands of dollars in coins removed from wishing wells, fountains, and ponds in Florida's Walt Disney World are donated each year to support foster children living in the state. Whether or not your wish comes true after tossing a coin into a fountain,"
+    },
+    {
+      "start": 167.17,
+      "end": 212.4,
+      "text": "You can rest assured knowing that the change is likely going to someone who needs it. Questions 23 to 25 are based on the lecture you have just heard. Question 22. What problem might be caused by the growing piles of coins and fountains? Question 23. What does the speaker say about the coins collected from New York City's park fountains? Question 24. What do we learn about the money collected from Rome's Trevi Fountain?"
+    },
+    {
+      "start": 220.3,
+      "end": 227.7,
+      "text": "Question 25. What does the speaker say about Thomas Morgan? That's the end of listening comprehension."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "124",
+      "sectionId": "cet6_2022_12_1_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

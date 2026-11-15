@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "audio": "./data/audio/da9b99f9e78521ca9c6e.mp3",
+  "audioSHA256": "2246689e886425540d0e8ab9963d8b7e01fe9321d24f2e0f91a0c053eb2b0ff4",
+  "duration": 177.105,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:01.332992+00:00",
+  "wordCount": 306,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.95,
+      "text": "Passage 1 Increased television time for young children has long been linked with poorer progress in some areas of development. One possible way to counter those negative effects is talking while watching the screen. As a new study suggests, the more parents engaged in conversation with preschoolers during TV time, the more likely those children were to have higher curiosity levels when they reached kindergarten."
+    },
+    {
+      "start": 28.11,
+      "end": 48.75,
+      "text": "This was particularly true for children with socioeconomic disadvantages. Our findings reinforce the importance of parent conversation to promote early childhood development and curiosity,\" said lead author Prachi Shah at University of Michigan Health CS. Mott Children's Hospital."
+    },
+    {
+      "start": 48.88,
+      "end": 76.85,
+      "text": "Researchers assessed hours of daily television exposure and frequency of parent screen time conversation among 1,500 preschoolers and then measured early childhood curiosity in kindergarten. The study specifically focused on curiosity levels, which are associated with enhanced learning and higher academic achievement in reading and math at kindergarten and behavioral developmental benefits."
+    },
+    {
+      "start": 76.85,
+      "end": 105.9,
+      "text": "especially for children from families with lower socioeconomic status. While many young children are now growing up with digital media exposure through mobile devices like tablets and phones, television remains a dominant screen activity, accounting for 72% of all screen time. TVs are in 98% of all homes, keeping television exposure a relevant developmental context in young children."
+    },
+    {
+      "start": 106.03,
+      "end": 132.46,
+      "text": "Excessive media exposure, including television, can displace exploratory activities such as play and parent-child interactions, which are believed to be key to cultivating curiosity in kids. Our findings suggest the importance of parents finding opportunities to foster conversational exchanges in daily routines with their young children, including while watching television, Shaw said."
+    },
+    {
+      "start": 132.59,
+      "end": 176.75,
+      "text": "Questions 9 to 11 are based on the passage you have just heard. Question 9. What do we learn from a new study about young children? Question 10. What did Prachi Shah's study specifically focus on? Question 11. What does the passage say about excessive media exposure?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "137",
+      "sectionId": "cet6_2024_12_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "138",
+      "sectionId": "cet6_2024_12_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

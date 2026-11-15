@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/90ad738cac45ca08421c.mp3",
+  "audioSHA256": "7afaadb3ab2c90621aaac6450e1fb84be70e089bf4f844785bebdfdc7958a466",
+  "duration": 223.586,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:39.501760+00:00",
+  "wordCount": 443,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.61,
+      "text": "Recording 2. The genetic code of all one. Five million known species of animals and plants living on Earth will be mapped to help save species from extinction and boost human health. Scientists hope that cracking the genetic code of plants and animals could help uncover new treatments for infectious diseases, slow aging, improve crops and agriculture, and create new biomaterials. In Britain,"
+    },
+    {
+      "start": 28.61,
+      "end": 56.27,
+      "text": "Organizations including the Natural History Museum, the Royal Botanic Gardens at Kew, and the Welcome Sanger Institute have joined forces to sequence Britain's 66,000 species of animals and plants. Dubbed the Darwin Tree of Life Project, it is expected to take 10 years and cost 100 million pounds. Once completed, all the information will be publicly available to researchers."
+    },
+    {
+      "start": 56.4,
+      "end": 82.67,
+      "text": "Many scientists believe that Earth has now entered the sixth mass extinction with humans creating a toxic mix of habitat loss pollution and climate change which has already led to the loss of at least 77 species of mammals and 140 types of birds since 1500. It is the biggest loss of species since the dinosaurs were wiped out 66 million years ago."
+    },
+    {
+      "start": 82.9,
+      "end": 112.27,
+      "text": "Scientists say that sequencing every species will revolutionize the understanding of biology and evolution, bolster efforts to conserve as well as protect and restore biodiversity. Dr. Tim Littlewood, Head of Life Sciences Department at the Natural History Museum said, Whether you are interested in food or disease, the history of how every organism on the planet has adapted to its environment is recorded in its genetic makeup."
+    },
+    {
+      "start": 112.53,
+      "end": 143.33,
+      "text": "How you then harness that is dependent on your ability to understand it. We will be using modern methods to get a really good window on the present and the past. And of course, a window on the past gives you a perspective model on the future. Sir Jim Smith, Director of Science at Wellcome said, try as I might. I can't think of a more exciting, more relevant, more timely, or more internationally inspirational project. Since 1970,"
+    },
+    {
+      "start": 143.33,
+      "end": 173.1,
+      "text": "humanity has wiped out 60% of animal populations. About 23,000 of 80,000 species surveyed are approaching extinction. We are in the midst of the sixth great extinction event of life on our planet, which not only threatens wildlife species, but also imperils the global food supply. As scientists, we all realize we desperately need to catalog life on our fragile planet now."
+    },
+    {
+      "start": 173.26,
+      "end": 215.63,
+      "text": "I think we're making history. Questions 19 to 22 are based on the lecture you have just heard. Question 19. What do scientists hope to do by cracking the genetic code of plants and animals? Question 20. What do many scientists believe with regard to Earth? Question 21. How does Sir Jim Smith, Director of Science at Welcome, describe the Darwin Tree of Life Project?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "133",
+      "sectionId": "cet6_2024_06_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

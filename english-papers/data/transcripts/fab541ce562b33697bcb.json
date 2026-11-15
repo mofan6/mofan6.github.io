@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "audio": "./data/audio/fab541ce562b33697bcb.mp3",
+  "audioSHA256": "d6a337f06d225df24eb72bb013d6c275f48c30c201f3319cc0748fa1fb701e9a",
+  "duration": 185.45,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:40.699726+00:00",
+  "wordCount": 404,
+  "sourcePreviewMatch": 0.964,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.45,
+      "text": "recording too. Good morning ladies and gentlemen and welcome to the third in our series of business seminars in the program doing business abroad. Today we are going to look at intercultural awareness, that is the fact that not everyone is British, not everyone speaks English, and not everyone does business in a British way. And why should they? If overseas business people are selling to us,"
+    },
+    {
+      "start": 26.45,
+      "end": 56.7,
+      "text": "then they will make every effort to speak English and to respect our traditions and methods. It is only polite for us to do the same when we visit them. It is not only polite. It is essential if we want to sell British products overseas. First, a short quiz. Let's see how interculturally aware you are. Where must you not drink alcohol on the first and seventh of every month? Okay, everyone had a chance to make some notes. Right?"
+    },
+    {
+      "start": 56.7,
+      "end": 85.5,
+      "text": "Here are the answers. Although I am sure that the information could equally well apply to countries other than those I have chosen. So, number one. You must not drink alcohol on the first and seventh of the month in India. In international hotels, you may find it served. But if you are having a meal with an Indian colleague, remember to avoid asking for a beer if your arrival coincides with one of those dates. In Arab countries,"
+    },
+    {
+      "start": 85.5,
+      "end": 111.66,
+      "text": "The politeness and generosity of the people is without parallel. If you admire your colleagues' beautiful golden bowls, you may well find yourself being presented with them as a present. This is not a cheap way to do your shopping. However, as your host will quite correctly expect you to respond by presenting him with a gift of equal worth and beauty. In Thailand, clicking the fingers,"
+    },
+    {
+      "start": 111.66,
+      "end": 140.62,
+      "text": "clapping your hands, or just shouting waiter will embarrass your hosts, fellow diners, the waiter himself, and most of all, you. Place your palm downward and make an inconspicuous waving gesture which will produce instant and satisfying results. And finally, in Spain, some businesses maintain the pattern of working until about two o'clock and then returning to the office from five. 30 to eight."
+    },
+    {
+      "start": 140.62,
+      "end": 177.52,
+      "text": "9 or 10 in the evening. Questions 19 to 22 are based on the lecture you have just heard. Question 19. What should you do when doing business with foreigners? Question 20. What must you avoid doing with your Indian colleague? Question 21. What do we learn about some Spanish business people?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "104",
+      "sectionId": "cet6_2018_06_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

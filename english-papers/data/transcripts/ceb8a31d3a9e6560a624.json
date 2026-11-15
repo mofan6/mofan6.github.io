@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/ceb8a31d3a9e6560a624.mp3",
+  "audioSHA256": "b8270504c192a3d723d850b1a518eee6de9e54d16c8363c74aaf449906ab5fab",
+  "duration": 210.396,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:42.113377+00:00",
+  "wordCount": 381,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 36.27,
+      "text": "Conversation 1. I've just bought a new blender. What's that? A blender. You know, a machine that blends food. Ah yes, of course. The electric kitchen appliance. Exactly. This one is state of the art. I've been meaning to buy one for a while, and I did thorough research on which specific model to get. I read through maybe hundreds of online user reviews."
+    },
+    {
+      "start": 37.01,
+      "end": 71.22,
+      "text": "Anyway, it's amazing. Really? What could be so special about it? I mean, it's just a blender. Well, basically, it's just a very good one. It feels heavy and sturdy and well made. It also has lots of power and can easily cut and crush practically anything. This way, the soups and juices I make come out really fine and smooth, with no lumpy bits. Hmm, I see."
+    },
+    {
+      "start": 72.02,
+      "end": 103.76,
+      "text": "I've never thought of getting one myself. It sounds like the kind of thing that, for me personally, I would rarely use. I've never had one before, and now that I do, I use it all the time. I make a fresh fruit juice in the morning. Maybe not every morning, but three or four times a week, and it feels fantastic. It's a really healthy habit. I can imagine that must feel quite satisfying."
+    },
+    {
+      "start": 104.56,
+      "end": 140.27,
+      "text": "I can picture you getting all creative in the kitchen and trying out a multitude of different ingredients. And it's obviously going to be healthier than buying packaged juice from a supermarket. It's so much healthier. It's not even close. Did you know that store-bought juice is like 10% sugar? Right. So then, you bought it for the health benefits? Mostly, yes. Basically, it allows me to have a more varied diet."
+    },
+    {
+      "start": 140.27,
+      "end": 186.42,
+      "text": "with a far whiter assortment of nutrients. Because it's not only fruit in my morning juices, you see. I can also throw in vegetables, nuts, yogurts, cereals, anything that tickles my fancy. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What does the man say he did before buying the blender? Question 2. What does the woman say she has never thought of doing? Question 3."
+    },
+    {
+      "start": 186.42,
+      "end": 202.45,
+      "text": "What does the man say is a really healthy habit? Question 4. What do we learn about store-bought Jews from the conversation?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "134",
+      "sectionId": "cet6_2024_06_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "135",
+      "sectionId": "cet6_2024_06_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

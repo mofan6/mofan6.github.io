@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/edbcba3500d4453246c7.mp3",
+  "audioSHA256": "a1e5071ac543034c53c65b8c784b5574fe6da94b089f32cb33044a50c725c71e",
+  "duration": 184.458,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:51.315544+00:00",
+  "wordCount": 396,
+  "sourcePreviewMatch": 0.905,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 33.3,
+      "text": "How's your dissertation going? I'm proofreading my first draft and will submit it to my professor tomorrow. Oh, I haven't even started writing mine yet, so I'm really worried about finishing by the end of next semester. You mean you haven't even begun yours yet? The final draft is due in five months. Of course I've started it, but I can't get to the writing yet, as I haven't found enough resources to use."
+    },
+    {
+      "start": 33.3,
+      "end": 63.57,
+      "text": "so I'm still researching the topic. Maybe the problem is the way you're doing your research. I started by talking to my professor about where to look for information, and based on that, I found books in the library and a lot of reputable journal articles on the internet. I've tried all that, but don't have enough to write the dissertation, as my department's minimum length is 70 pages. I think the problem is that my topic isn't viable."
+    },
+    {
+      "start": 63.57,
+      "end": 96.11,
+      "text": "And honestly, my professor did warn me at the beginning that I might not be able to find enough material, but I was so interested in the topic that I didn't let his advice deter me. Well, I suggest you find a new topic. After all, our professors are here to guide us, so it's best to listen to them. In retrospect, I wish I had listened to him. But I didn't, and now I don't want to give up my topic, as I've already invested so much time and energy."
+    },
+    {
+      "start": 96.94,
+      "end": 130.83,
+      "text": "If you're committed to your current topic, maybe you could make some adjustments, rather than abandoning it completely. What is your topic? It's depictions of femininity in folklore from the south of the country. That's pretty narrow. You could find more material if you made the topic broader, maybe by including other kinds of depictions. Broadening the topic is a great idea. I'll start by including folklore from other regions of the country."
+    },
+    {
+      "start": 131.63,
+      "end": 176.53,
+      "text": "Questions one to four are based on the conversation you have just heard. Question one, what does the woman say about her dissertation? Question two, what does the man say about his professor? Question three, what does the woman say about her professor? Question four, what do we learn the woman will do to complete her dissertation?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "124",
+      "sectionId": "cet6_2022_12_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "audio": "./data/audio/cb7c327bda2159c2fb40.mp3",
+  "audioSHA256": "d0a902d2aaa2964f96ea5a2a53af6ca0752dc5d6c2dd9b6a1b0426e30313a81b",
+  "duration": 234.091,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:06.253680+00:00",
+  "wordCount": 477,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.06,
+      "text": "Recording 3. We all know that the sense of smell is powerful. The delicious scent of bread, for example, can act like a time machine. One sniff can bring back a memory from many years ago. Indeed, scent particles, in general, can revive memories that have been long forgotten. But why do smells sometimes trigger powerful memories, especially emotional ones?"
+    },
+    {
+      "start": 27.15,
+      "end": 55.84,
+      "text": "The short answer is that the brain regions that handle smells, memories, and emotions are linked. A scent is a chemical particle that floats in through the nose and into the region of the brain responsible for smell, where the sensation is first processed into a form that the brain can read. Brain cells then carry that information to the area of the brain where emotions are processed and then to an adjacent area of the brain"
+    },
+    {
+      "start": 55.84,
+      "end": 85.58,
+      "text": "where learning and memory formation take place. Sense are the only sensations that travel such a direct path to the emotional and memory centers of the brain. That results in an intimate connection between emotions, memories, and sense, which is why memories triggered by sense are experienced as more emotional than those triggered by sight or sound. Let's take a closer look at how those memories are activated. Usually,"
+    },
+    {
+      "start": 85.58,
+      "end": 115.02,
+      "text": "When a person smells something that's connected to a meaningful event in their past, they'll first have an emotional response to the sensation and then a memory might follow. But sometimes, the memory doesn't come to the surface. The person might feel the emotion of something that happened in the past, but won't remember what they experienced. What causes this baffling phenomenon? The explanation is context. Imagine this scenario."
+    },
+    {
+      "start": 115.15,
+      "end": 144.0,
+      "text": "A person is walking down the street, smelling a scent that they first encountered decades ago, which activates an emotional response. If the person had first come across that smell in a very different context, it will be much more difficult to recover the associated memory, because the brain uses the context to give meaning to the information and find that memory. The special nature of memories brought back by scents notwithstanding"
+    },
+    {
+      "start": 144.0,
+      "end": 169.78,
+      "text": "they have the same drawbacks as other memories. They aren't always accurate, and they can change over time. In fact, each time we remember something, that memory can become distorted. But, because of the strong emotional associations these memories evoke, people who remember something due to a scent are often convinced that the memories are accurate, even when they aren't."
+    },
+    {
+      "start": 169.97,
+      "end": 221.81,
+      "text": "Questions 22 to 25 are based on the recording you have just heard. Question 22. What question does the speaker try to answer in this talk? Question 23. What is said to result in an intimate connection between emotions, memories, and sense? Question 24. What is the brain used to give meaning to information and find a memory? Question 25."
+    },
+    {
+      "start": 229.62,
+      "end": 233.74,
+      "text": "What drawback do memories of sense share with other memories?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "137",
+      "sectionId": "cet6_2024_12_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "138",
+      "sectionId": "cet6_2024_12_3_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

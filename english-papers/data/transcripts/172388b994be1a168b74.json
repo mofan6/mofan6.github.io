@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/172388b994be1a168b74.mp3",
+  "audioSHA256": "3f69f42e5df0a41e8f8674b7ff32017812e3740e8c4b49561fbc4d598a70b620",
+  "duration": 183.763,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:58.970212+00:00",
+  "wordCount": 359,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.95,
+      "text": "Conversation 1. Hi, Alan. Sorry for not calling you back sooner. You said on the phone you had something you needed to discuss with me? Well, to get right down to it, I'm having second thoughts about my major. With my family situation getting more complicated, and the end of my university education nearing, persisting with art history just doesn't seem the right choice."
+    },
+    {
+      "start": 28.72,
+      "end": 59.39,
+      "text": "Alan, in the last three years, I have heard nothing but how passionate you are about the art history program. You often told fellow classmates how fabulous the instructors were, and that you finally felt accepted. What would cause you to abandon it? My father's current financial situation has helped me realize that a more financially viable employment opportunity is not necessarily a bad thing. Art history nourishes my soul."
+    },
+    {
+      "start": 59.39,
+      "end": 93.14,
+      "text": "but does nothing to put food on my plate. What about all the work opportunities one discussed with you last month? Have you gone to those places of business to investigate whether any legitimate positions might be available for someone with your background? Um, well. Look, Alan, if your heart is set on working in the art industry, you need to be more assertive and start talking with people. Networking is key if you want to become a celebrity in the world of museums and galleries."
+    },
+    {
+      "start": 93.94,
+      "end": 129.1,
+      "text": "Time is a very precious commodity right now. My social life does not exist. I can barely keep up with my studies, and thesis is due by the end of this year. When can I find time to research jobs when I have so much to do as it is? What you do now will determine your future options. Now is the optimum time to put forth your best effort. I will take what you set into consideration. The advice is much appreciated."
+    },
+    {
+      "start": 129.87,
+      "end": 183.38,
+      "text": "Questions 1 to 4 are based on the conversation you have just heard. Question 1. What did the man want to discuss with the woman? Question 2. Why does the man want to give up art history? Question 3. What does the woman advise the man to do? Question 4. What does the man say he really lacks right now?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "137",
+      "sectionId": "cet6_2024_12_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "138",
+      "sectionId": "cet6_2024_12_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

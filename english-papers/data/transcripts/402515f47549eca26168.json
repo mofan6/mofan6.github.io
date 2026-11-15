@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/402515f47549eca26168.mp3",
+  "audioSHA256": "40a50bc8ee2a7f0e0dd3cd69b440ebefad08303081012e49717bd65f252847f1",
+  "duration": 166.378,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:45.296107+00:00",
+  "wordCount": 315,
+  "sourcePreviewMatch": 0.952,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.23,
+      "text": "Passage 1. Birds are famous for carrying things around. Some, like homing pigeons, can be trained to deliver messages in packages. Other birds unknowingly carry seeds that cling to them for the ride. Canadian scientists have found a worrisome new example of the power that birds have to spread stuff around. Way up north in the Canadian Arctic,"
+    },
+    {
+      "start": 25.23,
+      "end": 55.6,
+      "text": "Seabirds are picking up dangerous chemicals in the ocean and delivering them to ponds near where the birds live. Some 10,000 pairs of the birds, called fulmers, a kind of Arctic seabird, make their nests on Devon Island, north of the Arctic Circle. The fulmers travel some 400 kilometers over the sea to find food. When they return home, their droppings end up all around their nesting sites, including in nearby ponds."
+    },
+    {
+      "start": 55.79,
+      "end": 84.67,
+      "text": "Previously, scientists noticed pollutants arriving in the Arctic with the wind. Salmon also carry dangerous chemicals as the fish migrate between rivers and the sea. The bodies of fish and other meat eaters can build up high levels of the chemicals. To test the polluting power of fulmers, researchers collected samples of deposit from 11 ponds on Devon Island, in ponds closest to the colony."
+    },
+    {
+      "start": 84.67,
+      "end": 114.61,
+      "text": "The results showed there were far more pollutants than in ponds less affected by the birds. The pollutants in the ponds appear to come from fish that fulmers eat when they're out on the ocean. People who live, hunt, or fish near bird colonies need to be careful, the researchers say. The birds don't mean to cause harm, but the chemicals they carry can cause major problems. Questions 9 to 11 are based on the passage you have just heard."
+    },
+    {
+      "start": 114.8,
+      "end": 158.42,
+      "text": "Question 9. What have Canadian scientists found about some seabirds? Question 10. What does the speaker say about the seabirds called fulmers? Question 11. What did scientists previously notice about pollutants in the Arctic? Question 12. What does the speaker warn about at the end of the talk?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "95",
+      "sectionId": "cet6_2016_12_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "paperId": "96",
+      "sectionId": "cet6_2016_12_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ]
+}

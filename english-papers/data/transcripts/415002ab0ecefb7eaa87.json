@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/415002ab0ecefb7eaa87.mp3",
+  "audioSHA256": "10589d832bdab9ccf8548e66d156012956d4bcca0298e8230c4444aa51bef1a7",
+  "duration": 217.668,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:07.294975+00:00",
+  "wordCount": 394,
+  "sourcePreviewMatch": 0.974,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 34.51,
+      "text": "Conversation 1. We are down to two candidates for one position, and we need to decide by the end of the day in order to finalize this whole procedure. Yes, but it isn't an easy choice to make. Both applicants are quite strong. Let's get to it then. Both of them went to good universities, and both of them studied business related subjects. So, academically, I'd say they're pretty much the same. What do you think?"
+    },
+    {
+      "start": 35.31,
+      "end": 67.79,
+      "text": "I would agree, yes. The only difference worth noting, perhaps, is that it looks like Rachel scored moderately stronger grades throughout high school and university. But as I said, only a tiny bit higher than Peter. That's true, and worth noting. Thank you. In addition, Rachel interviewed very well. I thought she came across as bright and alert. Yes."
+    },
+    {
+      "start": 68.66,
+      "end": 99.82,
+      "text": "She asked some very good questions about the position and the company, which made me think she is very keen about the job. I thought so too. Now, let's look at Peter's interview performance. I thought he also did very well. He came across as respectful and professional, wouldn't you say? Calm and poised. Very mature for his age. Exactly."
+    },
+    {
+      "start": 100.62,
+      "end": 135.47,
+      "text": "In my notes, I wrote that he seemed composed and in control of his emotions. I think he definitely looked more mature than Rachel. Interesting. So, we agree that Rachel appeared inexperienced and less mature than Peter, even though both candidates are the same age and have practically no work experience. When comparing them side by side, yes, Peter seemed more self-assured somehow. Maybe it was something about their body language. Sure."
+    },
+    {
+      "start": 136.27,
+      "end": 178.77,
+      "text": "Maybe he was simply less nervous. Maybe. Who knows? To be honest, I think I like Rachel better. Really? I think I like Peter. Well, if there's a tie and we can't come to an agreement, then we'll take it to John and let him cast the deciding vote. Questions 1 to 4 are based on the conversation you have just heard. Question 1. Why does the man think it is difficult to make the decision? Question 2."
+    },
+    {
+      "start": 178.77,
+      "end": 209.62,
+      "text": "What do the speakers say may be worth noting? Question 3. According to the man, what might account for Peter appearing somewhat more self-assured than Rachel? Question 4. What does the man say they will do if they can't reach an agreement?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "140",
+      "sectionId": "cet6_2025_06_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

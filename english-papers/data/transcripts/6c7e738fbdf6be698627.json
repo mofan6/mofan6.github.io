@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/6c7e738fbdf6be698627.mp3",
+  "audioSHA256": "970d724833534b25db7249b3288e37541a630b893d761092b27aa6df1aae4272",
+  "duration": 157.962,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:53.906678+00:00",
+  "wordCount": 327,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.18,
+      "text": "Passage 1. When facing a new situation, some people tend to rehearse their defeat by spending too much time anticipating the worst. I remember talking with a young lawyer who was about to begin her first jury trial. She was very nervous. I asked what impression she wanted to make on the jury. She replied, I don't want to look too inexperienced. I don't want them to suspect this is my first trial."
+    },
+    {
+      "start": 28.34,
+      "end": 57.42,
+      "text": "This lawyer had fallen victim to the don't syndrome a form of negative goal setting The don'ts can be self-fulfilling because your mind responds to pictures Research conducted at Stanford University shows a mental image fires the nervous system the same way as actually doing something That means when a golfer tells himself don't hit the ball into the water His mind sees the image of the ball flying into the water"
+    },
+    {
+      "start": 57.65,
+      "end": 84.32,
+      "text": "So guess where the ball will go. Consequently, before going into any stressful situation, focus only on what you want to have happen. I asked the lawyer again how she wanted to appear at her first trial and this time she said, I want to look professional and self-assured. I told her to create a picture of what self-assured would look like. To her, it meant moving confidently around the courtroom."
+    },
+    {
+      "start": 84.32,
+      "end": 121.01,
+      "text": "using convincing body language and projecting her voice so it could be heard from the judge's bench to the back door. She also imagined a skillful closing argument and a winning trial. A few weeks after this positive dress rehearsal, the young lawyer did win. Questions 9 to 12 are based on the passage you have just heard. Question 9. What do some people do when they face a new situation? Question 10."
+    },
+    {
+      "start": 121.01,
+      "end": 150.03,
+      "text": "What is the research conducted at Stanford University's show? Question 11. What advice does the speaker give to people in a stressful situation? Question 12. What do we learn about the lawyer in the court?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "97",
+      "sectionId": "cet6_2017_06_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ]
+}

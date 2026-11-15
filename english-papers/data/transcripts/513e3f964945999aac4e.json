@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/513e3f964945999aac4e.mp3",
+  "audioSHA256": "a660a079fed7a0740b459ea41ba00385f2ca2750d1fa465b10efd6f74e22721b",
+  "duration": 199.33,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:52.793267+00:00",
+  "wordCount": 398,
+  "sourcePreviewMatch": 0.971,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.59,
+      "text": "conversation to. How do you like being self-employed? There are obvious benefits, though I don't seem to have the freedom I anticipated, as I just don't seem able to decline work offers. And working alone, there have been times when I've found that money alone provides insufficient motivation. Have you experienced the same since you began working for yourself? Sometimes, yes."
+    },
+    {
+      "start": 29.36,
+      "end": 57.74,
+      "text": "Unlike the rest of the workforce, who have managers to prompt motivation whenever they're feeling lazy or bored, we self-employed workers perform our jobs without a manager to lift our spirits. There's no one around to offer praise or initiate collaboration, no one to make greater use of our interests and talents. That's a fact. Not every manager behaves with such awareness and care, of course."
+    },
+    {
+      "start": 58.48,
+      "end": 85.68,
+      "text": "and certainly not all managers have a clue how to motivate people still, having a manager nearby at least indicates there's an opportunity they'll be decent enough to look out for you when your energy and focus begin to deplete the motivator I value most is autonomy I've learned not to sacrifice my prized autonomy by working all hours of the day and by saying yes to every client request"
+    },
+    {
+      "start": 86.45,
+      "end": 119.17,
+      "text": "Yes, I need to remind myself that I selected this lifestyle for the independence. I don't miss aspects of permanent full-time employment I disliked, such as the office politics, job insecurity, inflexible hours, and so on. I wouldn't mind a bit more in the form of praise, though. Praise which is on the record. That'll come with time. Relatedness is inevitably cultivated via human interaction, engaging with clients."
+    },
+    {
+      "start": 119.17,
+      "end": 151.98,
+      "text": "getting written testimony and recommendations, staying in contact with clients afterwards. These are things you'll find will come in due course and provide you with motivation. You're right. That's an area I do need to put some more effort into, building closer relationships with those who engage my services and skills. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What does the man say about his life of being self-employed?"
+    },
+    {
+      "start": 159.76,
+      "end": 191.41,
+      "text": "Question six, what does the man say about managers? Question seven, what do both speakers value most about self-employment? Question eight, on what point does the man agree with the woman? In this section, you'll hear two passages."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "113",
+      "sectionId": "cet6_2020_12_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/dd1cb2a40f7b08b35800.mp3",
+  "audioSHA256": "d544805956857a8d4c81f7c13e6b31f6e9d65ee686e2a2b52a4b6b8e66cc3ab4",
+  "duration": 194.387,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:34.926286+00:00",
+  "wordCount": 358,
+  "sourcePreviewMatch": 0.938,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 32.98,
+      "text": "Conversation 1. Tonight we have a special guest from a local establishment, the Parisian Cafe. Welcome. Hi, thanks for having me on your show. Thank you for joining us. So please tell us, why did you decide to open a cafe? Well, we saw the opportunity to offer something a little special and different from other establishments. Cafes certainly are a very competitive market sector."
+    },
+    {
+      "start": 33.81,
+      "end": 68.14,
+      "text": "There are more than plenty in our city and we felt they are all rather similar to each other. Wouldn't you agree? Certainly, yes. So how is your establishment any different? Well, simply put, we have rabbits wandering freely around the place. Our customers come in and enjoy their food and drinks, while little rabbits play about and brush against their legs. There's no other place like it. That's amazing!"
+    },
+    {
+      "start": 68.94,
+      "end": 101.23,
+      "text": "How did you come up with the idea? We saw other cafes with cats in them, so we thought, why not rabbits? People love rabbits. They are very cute animals. But is it safe? Do the rabbits ever bite people or do any customers ever hurt the rabbits? It's perfectly safe for both the rabbits and our customers. Rabbits are very peaceful and certainly do not bite."
+    },
+    {
+      "start": 102.06,
+      "end": 130.9,
+      "text": "Furthermore, our rabbits are regularly cleaned and have all received the required shots, so there is no health risk whatsoever. As for our customers, they are all animal lovers, so they would never try to hurt the rabbits. Sometimes a young child may get overexcited and be a little too rough, but it's never a serious matter. On the contrary, the Parisian cafe offers a great experience for children."
+    },
+    {
+      "start": 130.9,
+      "end": 183.66,
+      "text": "a chance for them to learn about rabbits and how to take care of them. Well, it's certainly the first time I've heard of a cafe like that. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What do we learn about the woman? Question 2. What does the woman say about cafes in her city? Question 3. How does the Parisian cafe guarantee that its rabbits pose no health threat? Question 4."
+    },
+    {
+      "start": 183.66,
+      "end": 186.45,
+      "text": "What does the woman say about their customers?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "104",
+      "sectionId": "cet6_2018_06_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "audio": "./data/audio/4ff3efdcbadaf8c939d0.mp3",
+  "audioSHA256": "e534322aca359fcb7cb8a623d76f393518ee78bcba2d070fe103235436790407",
+  "duration": 236.523,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:39.465164+00:00",
+  "wordCount": 446,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.82,
+      "text": "recording one. Governments, private groups, and individuals spend billions of dollars a year trying to root out non-native organisms that are considered dangerous to ecosystems and to prevent the introduction of new intruders. But a number of scientists question the assumption that the presence of alien species can never be acceptable in a natural ecosystem. They say that portraying introduced species as inherently bad"
+    },
+    {
+      "start": 29.82,
+      "end": 58.86,
+      "text": "is an unscientific approach. Distinctions between exotic and native species are artificial, said DR. Michael Rosenzweig, a professor of evolutionary biology at the University of Arizona. Because they depend on picking a date and calling the plants and animals that show up after that date exotic. Ecosystems free of species defined as exotic are, by default, considered the most natural."
+    },
+    {
+      "start": 58.99,
+      "end": 86.35,
+      "text": "You can't roll back the clock and remove all exotics or fix habitats dr Rosenzweig said Both native and exotic species can become invasive And so they all have to be monitored and controlled when they begin to get out of hand at its core The debate is about how to manage the world's remaining natural Ecosystems and about how and how much to restore other habitats"
+    },
+    {
+      "start": 86.61,
+      "end": 116.78,
+      "text": "Species that invade a territory can harm ecosystems, agriculture, and human health. They can threaten some native species or even destroy and replace others. Next to habitat loss, these invasive species represent the greatest threat to biodiversity worldwide, many ecologists say. Ecologists generally define an alien species as one that people accidentally or deliberately carry to its new location."
+    },
+    {
+      "start": 116.91,
+      "end": 145.97,
+      "text": "Across the American continents, exotic species are those introduced after the first European contact. That date, rounded off to 1500 AD, represents what ecologists consider to have been a major shift in the spread of species, including crops and livestock, as they began to migrate with humans from continent to continent. Only a small percentage of alien species cause problems in their new habitats"
+    },
+    {
+      "start": 145.97,
+      "end": 175.25,
+      "text": "said Don Smith, professor of ecology and evolutionary biology at the University of Tennessee. Of the 7,000 alien species in the United States, out of a total of 150,000 species, only about 10% are invasive, he pointed out. The other 90% have fit into their environments and are considered naturalized. Yet appearances can deceive ecologists caution"
+    },
+    {
+      "start": 175.25,
+      "end": 210.54,
+      "text": "and many of these exotics may be considered acceptable only because no one has documented their harmful effects. What is more, non-native species can appear harmless for decades, then turn invasive. Question 16 to 18 are based on the lecture you have just heard. Question 16. What assumption about introduced species is challenged by a number of scientists? Question 17."
+    },
+    {
+      "start": 210.54,
+      "end": 228.59,
+      "text": "What does Dr. Michael Rosenzweig think of exotic and native species? Question 18. What does Professor Don Smith say about alien species?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "104",
+      "sectionId": "cet6_2018_06_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

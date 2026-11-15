@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "audio": "./data/audio/e285a2e3754dbbdbace6.mp3",
+  "audioSHA256": "8be2e7db329b9352874df6c097d2889c7b0cbf66f235e1ec3b57cfa904481a51",
+  "duration": 230.691,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:49.074553+00:00",
+  "wordCount": 440,
+  "sourcePreviewMatch": 0.943,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.28,
+      "text": "recording too. Last week I attended a research workshop on an island in the South Pacific. 30 people were present and all except me came from the island called Micalua in the nation of Vanuatu. They live in 16 different communities and speak 16 distinct languages. In many cases you could stand at the edge of one village and see the outskirts of the next community"
+    },
+    {
+      "start": 27.28,
+      "end": 57.68,
+      "text": "yet the residents of each village speak a completely different language. According to recent work by my colleagues at the Max Planck Institute for the Science of Human History, this island, just 100 kilometers long and 20 kilometers wide, is home to speakers of perhaps 40 different indigenous languages. Why so many? We could ask this same question of the entire globe. People don't speak one universal language or even a handful."
+    },
+    {
+      "start": 57.81,
+      "end": 87.34,
+      "text": "Instead, today our species collectively speaks over seven zero zero zero distinct languages. And these languages are not spread randomly across the planet. For example, far more languages are found in tropical regions than in the mild zones. The tropical island of New Guinea is home to over 900 languages. Russia, 20 times larger, has 105 indigenous languages."
+    },
+    {
+      "start": 87.44,
+      "end": 117.22,
+      "text": "Even within the tropics, language diversity varies widely. For example, the 250,000 people who live on Vanuatu's 80 islands speak 110 different languages. But in Bangladesh, a population 600 times greater speaks only 41 languages. How come humans speak so many languages? And why are they so unevenly spread across the planet? As it turns out,"
+    },
+    {
+      "start": 117.22,
+      "end": 147.12,
+      "text": "We have few clear answers to these fundamental questions about how humanity communicates. Most people can easily brainstorm possible answers to these intriguing questions. They hypothesize that language diversity must be about history, cultural differences, mountains, or oceans dividing populations. But when our diverse team of researchers from six different disciplines and eight different countries began to review what was known,"
+    },
+    {
+      "start": 147.12,
+      "end": 174.29,
+      "text": "We were shocked that only a dozen previous studies had been done, including one we ourselves completed on language diversity in the Pacific. These prior efforts all examined the degree to which different environmental, social, and geographic variables correlated with the number of languages found in a given location. The results varied a lot from one study to another, and no clear patterns emerged."
+    },
+    {
+      "start": 174.42,
+      "end": 217.15,
+      "text": "The studies also ran up against many methodological challenges, the biggest of which centered on the old statistical saying correlation does not equal causation. Questions 19 to 22 are based on the lecture you have just heard. Question 19. What does the speaker say about the island of Micalua? Question 20. What do we learn from the talk about languages in the world? Question 21."
+    },
+    {
+      "start": 217.15,
+      "end": 222.8,
+      "text": "What have the diverse team of researchers found about the previous studies on language diversity?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "106",
+      "sectionId": "cet6_2018_12_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

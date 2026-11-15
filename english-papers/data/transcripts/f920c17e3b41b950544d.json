@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/f920c17e3b41b950544d.mp3",
+  "audioSHA256": "f46dd299a4827dbe2b69fd649598bea63958fe73c85903473f9b58918a4f0791",
+  "duration": 217.027,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:30.583376+00:00",
+  "wordCount": 402,
+  "sourcePreviewMatch": 0.977,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.06,
+      "text": "recording one. The negative impacts of natural disasters can be seen everywhere. In just the past few weeks, the world has witnessed the destructive power of earthquakes in Indonesia, typhoons in the Philippines, and the destructive sea waves that struck Samoa and neighboring islands. A study by the Center for Research on the epidemiology of disasters finds that, between 1980 and 2007,"
+    },
+    {
+      "start": 28.06,
+      "end": 53.33,
+      "text": "Nearly 8,400 natural disasters killed more than 2 million people. These catastrophic events caused more than $1. 5 trillion in economic losses. UN weather expert Jeffrey Love says that is the bad news. Over the last 50 years, economic losses have increased by a factor of 50. That sounds pretty terrible."
+    },
+    {
+      "start": 53.33,
+      "end": 81.79,
+      "text": "But the loss of life has decreased by a factor of tense simply because we are getting better at warning people. We are making a difference. Extreme events, however, will continue to occur, but the message is that they need not be disasters. Love, who is director of weather and disaster risk reduction at the World Meteorological Organization, says most of the deaths and economic losses were caused by weather, climate,"
+    },
+    {
+      "start": 81.79,
+      "end": 110.96,
+      "text": "or water-related extremes. These include droughts, floods, windstorms, strong tropical winds, and wildfires. He says extreme events will continue, but he says extreme events become disasters only when people fail to prepare for them. Many of the remedies are well known. From a planning perspective, it's pretty simple. Build better buildings. Don't build where the hazards will destroy them."
+    },
+    {
+      "start": 111.15,
+      "end": 140.94,
+      "text": "From an early warning perspective make sure the warnings go right down to the community level build community action plans the world meteorological organization points to Cuba and Bangladesh as Examples of countries that have successfully reduced the loss of life caused by natural disasters by taking preventive action It says tropical storms formerly claimed dozens if not hundreds of lives each year in Cuba"
+    },
+    {
+      "start": 141.01,
+      "end": 167.34,
+      "text": "But the development of an early warning system has reversed that trend. In 2008, Cuba was hit by five successive hurricanes, but only seven people were killed. Bangladesh also has achieved substantial results. Major storm surges in 1970 and 1991 caused the deaths of about 440,000 people. Through careful preparation,"
+    },
+    {
+      "start": 167.34,
+      "end": 209.1,
+      "text": "The death toll from a super-tropical storm in November 2007 was less than 3,500. Questions 16 to 18 are based on the lecture you have just heard. Question 16. What is the talk mainly about? Question 17. How can we stop extreme events from turning into disasters? Question 18. What is the example of Cuba's serve to show?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "92",
+      "sectionId": "cet6_2016_06_1_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

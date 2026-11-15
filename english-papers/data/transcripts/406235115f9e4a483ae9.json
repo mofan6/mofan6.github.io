@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/406235115f9e4a483ae9.mp3",
+  "audioSHA256": "4dfc68028d0398236701b304d920abf9497caa6728ca862e10e2cf86de06d786",
+  "duration": 206.0,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:19.710994+00:00",
+  "wordCount": 309,
+  "sourcePreviewMatch": 0.943,
+  "segments": [
+    {
+      "start": 1.36,
+      "end": 31.42,
+      "text": "The shiny gadgets of today will be waste tomorrow. Manufacturers don't talk much about this when they announce the big new thing that will replace your mostly just as good old thing. In fact, technology firms often purposely design devices that will not last long and cannot be repaired, so that consumers will have to spend their money on a new one."
+    },
+    {
+      "start": 31.42,
+      "end": 61.68,
+      "text": "the French government began requiring tech manufacturers to list a repairability score. If a device can be repaired, then its life can be extended, saving consumers money and the planet the burden of so many trashed gadgets. Equipped with this knowledge, consumers can make better choices about which products to buy. Some 59 million tons of old TVs, computers,"
+    },
+    {
+      "start": 61.68,
+      "end": 88.1,
+      "text": "Screens, smartphones, washers and other electronics are discarded every year. This waste is dangerous. Batteries explode in recycling facilities. Toxic substances like mercury leak into soil and groundwater and disperse in the air. Manufacturing flat screens adds greenhouse gases to the atmosphere."
+    },
+    {
+      "start": 88.1,
+      "end": 116.27,
+      "text": "We need tech companies to take the lead to solve this problem. If they won't, governments must make them do so. Although tech companies will often speak of environmental sustainability, many lobby against repair legislation, fearful it will eat into their profits. Sustainability matters, but marketable design appears to matter more to these companies."
+    },
+    {
+      "start": 116.4,
+      "end": 156.83,
+      "text": "Consumers should support right to repair legislation. In this world, damage is a certainty. But we cannot leave things broken. A problem of our creation is a problem that can be fixed. Questions 12 to 15 are based on the passage you have just heard. Question 12. Why did new tech products soon become waste? Question 13."
+    },
+    {
+      "start": 156.83,
+      "end": 203.5,
+      "text": "What did the French government require tech companies to do to help consumers make better choices? Question 14. What should tech companies do to help ensure environmental sustainability? Question 15. What does the speaker think of the problem of waste?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "128",
+      "sectionId": "cet6_2023_06_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "129",
+      "sectionId": "cet6_2023_06_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

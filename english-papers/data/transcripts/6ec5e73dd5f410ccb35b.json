@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/6ec5e73dd5f410ccb35b.mp3",
+  "audioSHA256": "6b8cb3988daad027255caa9aa25cb684d8ea70d0920e3bd8f22c36ca9707630b",
+  "duration": 225.122,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:22.194689+00:00",
+  "wordCount": 483,
+  "sourcePreviewMatch": 0.938,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.13,
+      "text": "recording too. You've probably been with someone who ignored you while interacting with his or her smartphone, and you've probably engaged in this behavior yourself. In a recent survey, 9 out of 10 respondents said they'd used their smartphone during their most recent social activity. There's also evidence that this behavior is socially harmful. It can leave people less satisfied with their face-to-face interactions, and it can generate feelings of resentment"
+    },
+    {
+      "start": 30.13,
+      "end": 58.93,
+      "text": "and jealousy. Now, the Journal of Applied Social Psychology has published a new study exploring the reasons for these effects. The study included 128 mostly female student participants. The participants watched a three-minute animation in which two cartoon figures interacted and engaged in a conversation. The conversation couldn't be heard but could be detected through mouth movements."
+    },
+    {
+      "start": 59.09,
+      "end": 88.85,
+      "text": "Participants had to imagine themselves as the closest figure in the video and then make judgments about the conversations and how they felt about their conversation partners. In one version of the experiment, the phone of the participant's conversation partner remained and used on the table throughout the conversation. In another version, their partner's attention was quickly drawn to something on their phone and they spent the rest of the time interacting with their phone."
+    },
+    {
+      "start": 88.94,
+      "end": 118.38,
+      "text": "A third version involved the participants' partner alternating between periods of interaction with their phone and periods where they ignored their phone. If you've experienced a similar situation, you probably won't be surprised by the results of the experiments. The participants had a negative view of phone use during social interactions. The more it was present, the worse they considered both the quality of the interaction and the quality of the relationship."
+    },
+    {
+      "start": 118.58,
+      "end": 148.85,
+      "text": "The researchers believe that focusing on one's phone instead of the person one is what has this effect because it's seen as a form of social exclusion. They assert that the behavior is analogous to when people have no choice but to eat alone in the school cafeteria. The twist is that this exclusion occurs while sharing a physical encounter and having a conversation. Researchers found that the behavior had adverse effects on participants' sense of belonging,"
+    },
+    {
+      "start": 148.85,
+      "end": 178.38,
+      "text": "need for meaning, and self-esteem. These negative effects are similar to those caused by traditional forms of social exclusion. The new findings are important because they elaborate our understanding of a subtle but common aspect of our daily experience. This common behavior can create vicious cycles of detachment even as we try to connect with others. Questions 19 to 22 are based on the lecture you have just heard."
+    },
+    {
+      "start": 178.54,
+      "end": 217.17,
+      "text": "Question 19, what does the speaker say about using one smartphone during a face-to-face conversation? Question 20, how did the participants in the new study respond regarding phone use during social interactions? Question 21, what does the speaker say can result from the common behavior of using phones during face-to-face conversations?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "142",
+      "sectionId": "cet6_2025_12_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "144",
+      "sectionId": "cet6_2025_12_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

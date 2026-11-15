@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "audio": "./data/audio/6793f825e3a38b4e99e8.mp3",
+  "audioSHA256": "34fd65013fbc5f54146926cb200ac517d7f8e3524b7f14889c811dd63c49760a",
+  "duration": 195.738,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:30.548125+00:00",
+  "wordCount": 435,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.22,
+      "text": "Recording one. While it has long been a practice in Asian countries, many people in Western countries have yet to embrace the no shoes in house rule. For many in those countries, wiping their shoes before going inside is recorded as sufficient. After all, they may think a little dirt doesn't hurt anyone. But I can give you several good reasons why people should remove their shoes before going inside their homes. Bacteria are everywhere."
+    },
+    {
+      "start": 30.42,
+      "end": 59.66,
+      "text": "They collect on your shoes when you walk along sidewalks, public toilet floors, and even office carpets. In one study conducted at an American university, researchers collected microscopic germs from footwear. They found that up to 421,000 units of bacteria can collect on the outside of a single shoe. And it only takes a little bit of dirt to damage your timber floors. The more dirt you track in,"
+    },
+    {
+      "start": 59.66,
+      "end": 89.31,
+      "text": "The more it scratches and the more often you have to clean. The extra scrubbing will harm your floors over time. Shoes can also leave marks and scratches on floors, especially high heels or shoes with pointy or hard parts. These can dent and scratch your floor. And if you live in an apartment building, removing your noisy shoes is the polite thing to do out of consideration for your downstairs neighbors. Walking around with bare feet"
+    },
+    {
+      "start": 89.31,
+      "end": 118.77,
+      "text": "is actually better for your feet. It strengthens the muscles in your feet. Though many people are accustomed to wearing shoes during all their waking hours, the more time you spend wearing shoes, the more likely you are to incur foot injuries as a result. And if people aren't yet convinced by my arguments, I can give one final reason. The dust and toxic chemicals you bring into your house via your shoes can deteriorate the air quality in your home."
+    },
+    {
+      "start": 118.93,
+      "end": 148.21,
+      "text": "Toxic chemicals are everywhere in our lives. Insect killing chemicals used on public grass areas, cleaning chemicals on the floors of public areas. By kicking off your shoes before you enter the home, you are denying entry to these harmful chemicals. Given the amount of time we spend in classrooms and the number of shoes that pass through them every day, you may well understand me if I were to propose a no shoes in the classroom rule."
+    },
+    {
+      "start": 148.4,
+      "end": 187.79,
+      "text": "Question 16 to 18 are based on the lecture you have just heard. Question 16. Why don't many Westerners take off shoes before entering a house? Question 17. What is the finding of one study by researchers at an American university? Question 18. What is the final reason the speaker gives for removing shoes before entering a house?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "118",
+      "sectionId": "cet6_2021_12_1_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/7e9855e1a1e6290162f7.mp3",
+  "audioSHA256": "32df7a983aaa62f42f418c233278b3fe6e52e60dddb5e58563cf3201fbe20181",
+  "duration": 197.812,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:58.352260+00:00",
+  "wordCount": 377,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 35.23,
+      "text": "Conversation 1. Good morning. My name is Bob Fetterman. I'm the computer technician. Didn't I call for you last week? Maybe. I work for Alpha Maintenance. I imagine someone from your office called our central office, and I'm the engineer designated to your case. Yeah, I spoke to a lady there last Tuesday, which is now 10 days ago. I made it clear it was an urgent matter."
+    },
+    {
+      "start": 35.23,
+      "end": 67.86,
+      "text": "And please, send someone as soon as possible. Couldn't you or someone else have come sooner? I'm sorry, but I'm not in charge of scheduling or logistics. I simply do not know. All I can tell you is I got the call this week and came as soon as I could. I see. Well, I'll have you know my manager is rather indignant that it's taken you this long to come. I understand it might not be your fault."
+    },
+    {
+      "start": 67.86,
+      "end": 103.25,
+      "text": "But nevertheless, you should know what the feeling is around here. I understand, and I'm sorry for any inconvenience. I will try to resolve your computer problem as swiftly and optimally as I can. What and where is the issue? It's this machine right here. It was running slow for a while, I guess, and gradually got worse and worse. Last Tuesday, it just stopped working altogether. If you switch it on, you will see what I mean."
+    },
+    {
+      "start": 104.02,
+      "end": 138.58,
+      "text": "Okay. Do you know if it's backed up? Backed up? I mean, do you know if its contents have been copied and saved somewhere else? I don't know. Well, depending on the ensuing operative scenario, if I need to wipe the system directories clean in order to reconfigure default protocols, then my first intervention should be to intricately retrieve all inventories that I can. Otherwise, all data that was stored on its hard drive will be forever lost."
+    },
+    {
+      "start": 139.34,
+      "end": 189.87,
+      "text": "My manager would know Let me go get him Questions 1 to 4 are based on the conversation you have just heard Question 1. What did the woman do last Tuesday? Question 2. What does the man say he did when he got the call? Question 3. What is the feeling about the problem around the woman's workplace? Question 4. What does the woman say her manager would know?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "139",
+      "sectionId": "cet6_2025_06_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "141",
+      "sectionId": "cet6_2025_06_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

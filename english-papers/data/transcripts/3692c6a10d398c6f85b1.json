@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "audio": "./data/audio/3692c6a10d398c6f85b1.mp3",
+  "audioSHA256": "d832904251cb9697ba65ea1b871a097557c9309fa4efd167a0c2b0f686083db6",
+  "duration": 153.113,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:19.589960+00:00",
+  "wordCount": 291,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.54,
+      "text": "Passage 1. The role of homework in classrooms is not a new debate. Many parents and teachers are ardent supporters of homework. But do all students benefit from homework? A 2006 research paper suggested some correlation between the amount of homework done by a student and future academic achievement for middle and high school students, but not so much for younger kids."
+    },
+    {
+      "start": 26.67,
+      "end": 56.3,
+      "text": "A Stanford study in 2014 suggested that the same was true for students in California's affluent communities. The findings challenged the idea that homework was inherently good. The researchers concluded that there was an upper limit to the correlation between homework and achievement, suggesting that high school students shouldn't be doing more than two hours of homework a night. And the most valuable kind of homework for elementary level children"
+    },
+    {
+      "start": 56.3,
+      "end": 83.66,
+      "text": "was simply assigned free reading. The topic gets more complicated when we talk about the divide between rural and urban communities. Studies found that in remote areas, the poor quality or lack of internet access can put students at a disadvantage because 70% of teachers in these areas assign homework that requires internet access. But one in three households doesn't have internet."
+    },
+    {
+      "start": 83.86,
+      "end": 114.1,
+      "text": "Experts assert homework requiring the internet isn't fair. While the debate continues about the effect of homework on academic achievements, there are studies focusing on other benefits of homework. A study in Germany found that homework could have an effect on students' personalities, suggesting that doing homework might help kids to become more conscientious and independent learners. Questions 9 to 11 are based on the passage you have just heard."
+    },
+    {
+      "start": 114.29,
+      "end": 145.2,
+      "text": "Question 9. What did the 2006 research find about homework? Question 10. What do experts think of homework requiring internet access? Question 11. What conclusion could be drawn from the study in Germany?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "116",
+      "sectionId": "cet6_2021_06_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "117",
+      "sectionId": "cet6_2021_06_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

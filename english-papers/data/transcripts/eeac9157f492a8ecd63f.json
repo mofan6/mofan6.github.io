@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/eeac9157f492a8ecd63f.mp3",
+  "audioSHA256": "cf3107ff4f2e23160be28fee8d70b4d66aa60eb2924f30b25bcb4676785a533b",
+  "duration": 213.856,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:30.337646+00:00",
+  "wordCount": 446,
+  "sourcePreviewMatch": 0.985,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.54,
+      "text": "recording one. What makes humans different from other species? Some philosophers argue it's morals or ethics, while some scientists assert it's our greater cognitive development. But I argue that the main difference is our desire to combat routine. This makes being creative a biological mandate, as what we seek in art and technology is surprise, not simply a fulfillment of expectations. As a result,"
+    },
+    {
+      "start": 28.54,
+      "end": 57.97,
+      "text": "A wild imagination has characterized the history of our species. We build intricate habitats, devise complex recipes for our food, wear clothes that reflect constant changes in fashion, communicate with elaborate signs, symbols, and sounds, and travel between habitats on wings and wheels of our own design. To satisfy our appetite for novelty, innovation is key. But who innovates? Now."
+    },
+    {
+      "start": 57.97,
+      "end": 84.0,
+      "text": "Many people, both laymen and experts, believe that only geniuses innovate. But I believe that innovation is not something that only a few people do. The innovative drive lives in every human brain, and the resulting war against the repetitive is what powers the massive changes that distinguish one generation from the next. The drive to create the new is a trait of being human."
+    },
+    {
+      "start": 84.0,
+      "end": 113.82,
+      "text": "We build cultures by the hundreds and tell new stories by the millions. We create and surround ourselves with things that have never existed before while animals do not. But where do our new ideas come from? According to many, new ideas come from seemingly nowhere to great minds. From this perspective, new ideas are almost like magic. They come in a flash of inspiration to a select few. However, the reality is that"
+    },
+    {
+      "start": 113.82,
+      "end": 139.26,
+      "text": "Across the spectrum of human activities, prior work propels the creative process. We may think of innovation as being the result of inspiration or genius, but it's really the result of developing the ideas of others further. This happens in technology where one invention enables or inspires further inventions, and it happens in the arts as writers"
+    },
+    {
+      "start": 139.26,
+      "end": 168.83,
+      "text": "composers and painters use the work of previous artists in their own work. The human brain works from precedent. We take the ideas we've inherited and put them together into some new shape. What is a true creator? Is a creator a genius who makes something out of nothing? No. Creators are simply humans who use what they inherit, who absorb the past and manipulate it to create possible futures. Thus, humans are creators as a rule."
+    },
+    {
+      "start": 168.83,
+      "end": 205.9,
+      "text": "rather than as an exception. Question 16 to 18 are based on the recording you have just heard. Question 16. What question does the speaker address in this talk? Question 17. What does the speaker believe about innovation? Question 18. How does the human brain work, according to the speaker?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "130",
+      "sectionId": "cet6_2023_12_1_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

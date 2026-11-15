@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "audio": "./data/audio/a7b2cb1675b20fad8377.mp3",
+  "audioSHA256": "58a6c934db7c8af4894135f6bf2eb6d8d75bda940c04d5e556b01c93b2d7e2e8",
+  "duration": 149.553,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:45.402603+00:00",
+  "wordCount": 301,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.31,
+      "text": "Passage one in this week's edition of special series on bizarre medical conditions There's a report of the case of Michelle Myers Myers is an American woman who woke up one day speaking with a British accent even though she's lived in the United States all her life in 2015 Myers went to bed with a terrible headache. She woke up sounding like someone from England"
+    },
+    {
+      "start": 27.47,
+      "end": 55.06,
+      "text": "Her British accent has remained for the past two years. Previously, Myers had woken up speaking in Irish and Australian accents. However, on both of those occasions, the accents lasted for only a week. Myers has been diagnosed with foreign accent syndrome. It's a disorder in which a person experiences a sudden change to their speech so that they sound like they are speaking in a foreign accent."
+    },
+    {
+      "start": 55.22,
+      "end": 84.18,
+      "text": "The condition is most often caused by a stroke or traumatic brain injury. Although people with the syndrome have intelligible speech, their manner of speaking is altered in terms of timing and tongue placement, which may distort their pronunciation. The result is that they may sound foreign when speaking their native language. It's not clear whether Myers has experienced a stroke or other brain damage, but she also has a separate medical condition"
+    },
+    {
+      "start": 84.18,
+      "end": 112.86,
+      "text": "which can result in loose joints, easily bruised skin, and other problems. Foreign accent syndrome is rare, with only about 60 cases reported within the past century. However, a different American woman reportedly spoke with a Russian accent in 2010 after she fell down the stairs and hit her head. Questions 9 to 11 are based on the passage you have just heard. Question 9."
+    },
+    {
+      "start": 112.86,
+      "end": 141.62,
+      "text": "What happened to Michelle Myers one day? Question 10. What does the passage say about foreign accent syndrome? Question 11. What accent did another American woman speak with after a head injury?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "106",
+      "sectionId": "cet6_2018_12_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

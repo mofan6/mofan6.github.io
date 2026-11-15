@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/80a5edd9b38fbc5039bb.mp3",
+  "audioSHA256": "25eb88505838489120474467adc169b42a9347ed18941b9c4fc268e35130557e",
+  "duration": 213.042,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:23.502499+00:00",
+  "wordCount": 457,
+  "sourcePreviewMatch": 0.957,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.49,
+      "text": "recording too. Free market capitalism hasn't freed us. It has trapped us. It's imperative for us to embrace a workplace revolution. We are unlikely to spend our last moments regretting that we didn't spend enough of our lives slaving away at work. We may instead find ourselves feeling guilty about the time we didn't spend watching our children grow or with our loved ones or traveling."
+    },
+    {
+      "start": 27.49,
+      "end": 57.9,
+      "text": "or on the cultural or leisure pursuits that bring us happiness. Unfortunately, the average full-time employee in the world works 42 hours a week, while over a third of the time we're awake. Some of our all too precious time is being stolen. Office workers do around 2 billion hours of unpaid overtime each year. So it's extremely welcome that some government coalitions have started looking into potentially cutting the working week"
+    },
+    {
+      "start": 57.9,
+      "end": 87.12,
+      "text": "to four days. The champions of free market capitalism promised their way of life would bring us freedom, but it wasn't freedom at all. From the lack of secure affordable housing to growing job insecurity and rising personal debt, the individual is trapped. Nine decades ago, leading economists predicted that technological advances and rising productivity would mean that we'd be working a 15-hour week by now."
+    },
+    {
+      "start": 87.28,
+      "end": 116.56,
+      "text": "That target has been somewhat missed. Here is the most malignant threat to our personal freedom, particularly as the balance of power in the workplace has been shifted so dramatically from worker to boss. A huge portion of our lives involves the surrender of our freedom and personal autonomy. It's time in which we are directed by the needs and desires of others and denied the right to make our own choices. That's bad for us."
+    },
+    {
+      "start": 116.69,
+      "end": 145.58,
+      "text": "It's hardly surprising that over half a million workers suffer from work-related mental health conditions each year. All told, 15.4 million working days were lost to work-related stress last year, a jump of nearly a quarter. Yes, there are those who, far from being overworked, actually seek more hours. But a shorter working week would enable us to redistribute hours from the overworked to the underworked."
+    },
+    {
+      "start": 145.87,
+      "end": 174.46,
+      "text": "We need to look at ways of cutting the working week without slashing living standards. After all, the world's workers have already suffered the worst deduction in wages since the early 1800s. And cutting the working week would be conducive to the individual, giving millions of workers more time to spend as they see fit. Questions 19 to 21 are based on the recording you have just heard. Question 19."
+    },
+    {
+      "start": 174.46,
+      "end": 205.1,
+      "text": "What do people often feel guilty about according to the speaker? Question 20. What did leading economists predict 90 years ago? Question 21. What is the result of denying workers right to make their own choices?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "110",
+      "sectionId": "cet6_2019_12_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "111",
+      "sectionId": "cet6_2019_12_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

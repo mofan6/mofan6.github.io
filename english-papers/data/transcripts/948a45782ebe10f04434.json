@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/948a45782ebe10f04434.mp3",
+  "audioSHA256": "4b84f45c0c942aa19fd43457cac91ac7a85b0ad7bd70d5ae062950cddc77022b",
+  "duration": 197.962,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:25.949066+00:00",
+  "wordCount": 385,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 31.47,
+      "text": "Conversation 1. Good morning and welcome to People in the News. With me today is Megan Brown, an environmental activist whose controversial new book, Beyond Recycling, is making headlines. Hi, Brian. Thanks for having me today. I'm excited to explain to the audience what my book is really about. Critics of your book assert that you're trying to force radical changes on the entire country."
+    },
+    {
+      "start": 32.37,
+      "end": 64.66,
+      "text": "Some claim that you wanna force everyone to eat a vegetarian diet and make private transport illegal. I'm aware of those claims, but they simply aren't true. People who haven't read the book are making assumptions about my arguments. They know I'm a vegetarian, that I don't wear leather or fur, and that I always use public transportation. So they're depicting me as a radical animal rights activist and environmentalist determined to force my beliefs on others."
+    },
+    {
+      "start": 65.39,
+      "end": 95.22,
+      "text": "But don't you want others to adopt your practices? You've campaigned for animal rights in the environment for decades. I'd love it if people chose to live as I do, but my life choices are based on my personal convictions. They are my recommendations for others who don't share those convictions. Well, in this excerpt from your book, you argue that meat consumption and private transport are devastating the environment."
+    },
+    {
+      "start": 95.22,
+      "end": 124.4,
+      "text": "and that the best choices for the planet are vegetarian diets and public transport. I did write that, but those are examples of what I call best practices, not what I'm actually suggesting. In my guidelines for saving the environment, I suggest modest changes, like eating vegetarian meals two days a week. You also endorse high taxes on meat and other animal products, and increased taxes on gasoline."
+    },
+    {
+      "start": 125.1,
+      "end": 164.14,
+      "text": "Those taxes could force poor people to adopt your life choices. But the taxes I suggest aren't that high, less than 3% only. Plus, the money generated would be allocated to environmental protection, which benefits everyone. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What do we learn about the woman's new book? Question 2. What do some critics say about the author of the book?"
+    },
+    {
+      "start": 171.95,
+      "end": 190.0,
+      "text": "Question 3. What does the woman claim about the diet changes she suggested? Question 4. What does the woman say about her suggested tax increase?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "118",
+      "sectionId": "cet6_2021_12_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

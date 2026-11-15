@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "audio": "./data/audio/97771fb013dd690e70ec.mp3",
+  "audioSHA256": "0519108cafd56e096bcbbb9c951a564c47214169951a784c49c1784e8cbd77e6",
+  "duration": 259.1,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:22.722849+00:00",
+  "wordCount": 426,
+  "sourcePreviewMatch": 0.871,
+  "segments": [
+    {
+      "start": 12.53,
+      "end": 41.74,
+      "text": "Recording 2 When Julius Morton moved to Nebraska City in 1854, he faced a problem shared by many settlers in the territory. It was a treeless plain. That meant no trees for building materials, or for fuel. But Morton was one of the world's first conservationists, stating, For prosperity we ought to plant as many forests as we have exhausted and consumed."
+    },
+    {
+      "start": 41.74,
+      "end": 69.84,
+      "text": "So he started planting trees, beginning with his own land. By 1860, Morton possessed a forest of more than 300 trees. A few years later, he had more than 1,000. As the forests grew, so did Morton's influence in Nebraska. This was largely because Morton founded the Nebraska City News, the state's first newspaper, in which he frequently wrote editorials about the practical"
+    },
+    {
+      "start": 69.84,
+      "end": 98.96,
+      "text": "and aesthetic benefits of tree planting. He also organized the Nebraska State Gardening Society and served on the Nebraska State Board of Agriculture. While serving on the board, Morton came up with an idea to spread his belief in tree planting statewide. On January 4, 1872, Morton drafted a resolution that April 10 be designated Day for the Planting of Trees in the State of Nebraska."
+    },
+    {
+      "start": 99.12,
+      "end": 124.91,
+      "text": "and urged people to go out and plant trees themselves. Morton called the special event Arbor Day, as Arbor is Latin for tree. The state government agreed, and on April 10, 1872, the first unofficial Arbor Day was celebrated throughout Nebraska. Prizes were awarded to counties, cities, and individuals who planted the largest number of trees."
+    },
+    {
+      "start": 124.91,
+      "end": 153.36,
+      "text": "That day, an astounding one million trees were planted in Nebraska, an average of more than six for every man, woman, and child in the state. Since 1885, Nebraska has planted more than 700,000 acres of trees, earning it the nickname the tree planter state. Arbor Day became a legal civic holiday in the state in 1885."
+    },
+    {
+      "start": 153.36,
+      "end": 183.46,
+      "text": "It was held on April 22nd, Julius Morton's birthday. In addition to a parade in Nebraska City, Morton introduced what has since become a long-standing Arbor Day tradition. School children went outside and planted trees together. In 1970, nearly a century after Arbor Day was first celebrated, President Richard Nixon declared the last Friday of every April to be observed as National Arbor Day."
+    },
+    {
+      "start": 183.46,
+      "end": 226.67,
+      "text": "All 50 states recognize the April observance, although many hold an additional state arbor day in a month more suited to local tree planting. Question 19-21 A basin recording you have just heard. Question 19 What does the speaker say about Nebraska City in 1854 when Julius Morton moved there? Question 20 What did Julius Morton do that increased his influence in Nebraska City?"
+    },
+    {
+      "start": 239.31,
+      "end": 246.42,
+      "text": "Question 21. What does the speaker say happened on April 10th 1872?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "128",
+      "sectionId": "cet6_2023_06_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "129",
+      "sectionId": "cet6_2023_06_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

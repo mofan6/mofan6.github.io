@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "audio": "./data/audio/6dda06bf82ca4842c910.mp3",
+  "audioSHA256": "8af2bccd2bf808d62d24b3c3baf5efc214cf3a8f3f402a9908a7e0e64f859bb9",
+  "duration": 205.651,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:05.830874+00:00",
+  "wordCount": 473,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.89,
+      "text": "Recording 2. Psychological research shows we consistently underestimate our mental powers. If you think this does not apply to you, then here is a simple test to show you are wrong. Write down the names of all the American states you can remember. Put the list away and then set yourself the same task a week later. Provided you have not cheated by consulting an Atlas, you will notice something rather surprising."
+    },
+    {
+      "start": 28.02,
+      "end": 58.32,
+      "text": "The two lists will contain roughly the same number of states, but they will not be identical. Some names will have slipped away, but others will have replaced them. This suggests that somewhere in your mind you may well have a record of virtually every state. So it is not really your memory letting you down, just your ability to retrieve information from it. We would remember a lot more if we had more confidence in our memories and knew how to use them properly."
+    },
+    {
+      "start": 58.45,
+      "end": 84.3,
+      "text": "One useful tip is that things are more likely to be remembered if you are in exactly the same state and place as you were when you learned them. So if you are a student who always reviews over black coffee, perhaps it would be sensible to prime yourself with a cup before the exam. If possible, you should also try to learn information in the room where it is going to be tested. When you learn is also important."
+    },
+    {
+      "start": 84.43,
+      "end": 113.06,
+      "text": "Lots of people swear they can absorb new information more efficiently at some times of the day than at others. Research shows this is not just imagination. There is a biological rhythm for learning. Though it affects different people in different ways, for most of us the best plan is to take in new information in the morning and then try to consolidate it into memory during the afternoon. But this does not apply to everyone."
+    },
+    {
+      "start": 113.06,
+      "end": 142.51,
+      "text": "so it is essential to establish your own rhythm. You can do this by learning a set number of lines of poetry at different times of the day and seeing when most lines stick. When you have done this, try to organize your life so that the time set aside for learning coincides with the time when your memory is at its best. Avoid learning marathons. They do not make the best use of your mind. Take plenty of breaks because they offer a double bonus."
+    },
+    {
+      "start": 142.67,
+      "end": 195.12,
+      "text": "The time off gives your mind a chance to do some preliminary consolidation and it also gives a memory boost to the learning. Questions 19 to 22 are based on the recording you have just heard. Question 19, what does the simple test suggest? Question 20, what do we learn about the two lists in the test? Question 21, what does the speaker suggest about preparing for and taking an exam? Question 22."
+    },
+    {
+      "start": 195.12,
+      "end": 197.68,
+      "text": "What tip does the speaker give on learning?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "98",
+      "sectionId": "cet6_2017_06_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "paperId": "99",
+      "sectionId": "cet6_2017_06_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21,
+        22
+      ]
+    }
+  ]
+}

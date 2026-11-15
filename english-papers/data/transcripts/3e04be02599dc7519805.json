@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "audio": "./data/audio/3e04be02599dc7519805.mp3",
+  "audioSHA256": "64c92e7484405ab8cf00881e972693e02103a43b856dd00187687289e54cc4c4",
+  "duration": 152.401,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:44.120505+00:00",
+  "wordCount": 318,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.34,
+      "text": "Makeup can do more than just change your appearance. It can also alter others' perceptions of you, for better or for worse. According to new research from the University of Stirling in Scotland, although both men and women perceive women who wear makeup as being of a higher status, men associate makeup with prestigious, positive qualities, while women view other women wearing makeup as being dominant and a potential threat."
+    },
+    {
+      "start": 28.5,
+      "end": 56.75,
+      "text": "The research showed that men and women both rated the faces with cosmetics as being more attractive. But only women rated made-up faces as being more dominant, while only men rated made-up faces as being higher in prestige. A follow-up study investigated the root cause behind these differences in perception and found that female-on-female jealousy seemed to be the main cause for the differences in perception."
+    },
+    {
+      "start": 56.88,
+      "end": 85.14,
+      "text": "Women rating women with makeup said they would be more jealous of them and thought they would be more attractive to men than their non makeup wearing counterparts. Cosmetic products are good for more than just giving you a pretty face. It can be particularly useful for women to understand how wearing makeup alters others perceptions of them in situations where they are trying to gain others trust and admiration. At a job interview,"
+    },
+    {
+      "start": 85.14,
+      "end": 112.4,
+      "text": "Knowing whether the hiring committee will consist of men or women might influence a female candidate's decision about wearing makeup. Whether the interviewers will view her as attractive, dominant, and prestigious can affect the interviewer's actions and perhaps the outcome of the interview itself. Questions 9 to 11 are based on the passage you have just heard. Question 9. What can makeup do?"
+    },
+    {
+      "start": 112.4,
+      "end": 144.46,
+      "text": "according to new research from the University of Sterling. Question 10. How did both men and women rate the faces with cosmetics in the new research? Question 11. Why does a female candidate need to know the gender of the hiring committee members?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "145",
+      "sectionId": "cet6_2026_06_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

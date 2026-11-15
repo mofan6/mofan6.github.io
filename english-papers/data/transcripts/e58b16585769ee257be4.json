@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/e58b16585769ee257be4.mp3",
+  "audioSHA256": "34408886d6506c0ef64af82c2f604fd0e3af119c01fb9f1aac201e35f213b7d1",
+  "duration": 186.699,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:26.751047+00:00",
+  "wordCount": 388,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.68,
+      "text": "Conversation 2. Today on People In The News, our guest is John Williams. The name may not sound familiar to you, but John was once an acclaimed basketball player. John, you stunned fans by leaving the sport at just 25. Why did you retire so early? Meg, I loved being an athlete, but I didn't love being a celebrity."
+    },
+    {
+      "start": 26.0,
+      "end": 57.36,
+      "text": "I was in the limelight when I was still a high school student and went professional right after high school graduation, which was a mistake. I was a shy kid and I wasn't ready for all the media attention. But walking away for millions of dollars at the height of your career, most people wouldn't be able to resist the lure of such a high salary. When you left the sport, there was speculation that you were having issues with your teammates or even an injury. Not at all."
+    },
+    {
+      "start": 57.65,
+      "end": 86.67,
+      "text": "It was hard to quit. I was tempted to stay in the game because I loved basketball and I loved my team. As for money, I turned professional at 18, so I'd actually earned a lot and saved most of it because I had great financial advisors. I knew basketball wasn't a career with a lot of longevity for most players, so I wanted to change careers while I was still young. Okay, that was 20 years ago and you're back in the news."
+    },
+    {
+      "start": 86.93,
+      "end": 112.4,
+      "text": "You've created a foundation that works to get more kids playing team sports. Why? I went to university and I studied public health and learned about the seriousness of the obesity epidemic, particularly among kids and adolescents in poor communities. I spent the last two decades trying to alleviate the problem. The foundation is just the latest attempt."
+    },
+    {
+      "start": 113.17,
+      "end": 152.56,
+      "text": "The foundation uses private donations to support basketball teams for girls and boys in primary school, right? Actually, we support teams for secondary school students too and also have some public funding. Questions 5 to 8 are based on the conversation you have just heard. Question 5. Why did John Williams leave the sport of basketball at just 25? Question 6. What does the man say about basketball as a career for most players?"
+    },
+    {
+      "start": 160.4,
+      "end": 178.77,
+      "text": "Question 7. What do we learn from the woman about John Williams 20 years later? Question 8. What has the man spent the last two decades trying to do?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "130",
+      "sectionId": "cet6_2023_12_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

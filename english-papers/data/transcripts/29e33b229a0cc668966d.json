@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/29e33b229a0cc668966d.mp3",
+  "audioSHA256": "e796e76f036095c4213fccfd63c5d5c566505464601006068fda08c260036aaa",
+  "duration": 178.394,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:02.376878+00:00",
+  "wordCount": 290,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.96,
+      "text": "Passage one America's holiday shopping season starts on Black Friday the day after Thanksgiving It is the busiest shopping day of the year Retailers make the most money this time of year about 20 to 30 percent of annual revenue about 136 million people will shop during the Thanksgiving holiday weekend More and more will shop online in an era of instant information"
+    },
+    {
+      "start": 28.96,
+      "end": 59.12,
+      "text": "Shoppers can use their mobile phones to find deals. About 183.8 million people will shop on Cyber Monday, the first Monday after Thanksgiving. More than half of all holiday purchases will be made online. One in five Americans will use a tablet or smartphone. Online spending on Black Friday will rise 15% to hit $2.7 billion this year. Cyber Monday spending will increase"
+    },
+    {
+      "start": 59.12,
+      "end": 87.66,
+      "text": "12% to $3 billion. For many, shopping online was a more comfortable alternative than crowded malls. The shift to online shopping has had a big impact on traditional shopping malls. Since 2010, more than 24 shopping malls have closed and an additional 60 are struggling. However, Fortune says the weakest of the malls have closed. The sector is thriving again."
+    },
+    {
+      "start": 87.79,
+      "end": 114.8,
+      "text": "The International Council of Shopping Centers said 94.2% of malls were full or occupied with shops by the end of 2014. That is the highest level in 27 years. Economist Gus Fauchet said lower unemployment and rising wages could give Americans more money to spend. The average American consumer will spend about $805 on gifts."
+    },
+    {
+      "start": 114.93,
+      "end": 166.88,
+      "text": "That's about $630.5 billion between November and December, an increase of 3.7% from last year. Questions 9 to 12 are based on the passage you have just heard. Question 9. What is the speaker mainly talking about? Question 10. How many people will shop on Cyber Monday? Question 11. What does fortune say about traditional shopping malls? Question 12."
+    },
+    {
+      "start": 166.88,
+      "end": 170.45,
+      "text": "What is said to account for the increased number of shoppers?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "98",
+      "sectionId": "cet6_2017_06_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "paperId": "99",
+      "sectionId": "cet6_2017_06_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ]
+}

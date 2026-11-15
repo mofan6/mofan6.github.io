@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/62c4944f3a670efa3b0e.mp3",
+  "audioSHA256": "dc7076e012968f929c67ca8a0c9012676365742cb63e37f2ef15070b57535e67",
+  "duration": 159.273,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:29.531700+00:00",
+  "wordCount": 343,
+  "sourcePreviewMatch": 0.982,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 22.51,
+      "text": "Passage 2. If you are young and thinking about your career, you want to know where you can make a living. Well, there's going to be a technological replacement of a lot of knowledge-intensive jobs in the next 20 years, particularly in the two largest sectors of the labor force with professional skills. One is teaching, and the other, healthcare."
+    },
+    {
+      "start": 22.64,
+      "end": 52.53,
+      "text": "You have so many applications and software and platforms that are going to come in and provide information and service in these two fields. Which means a lot of health care and education sectors will be radically changed and a lot of jobs will be lost. Now, where will the new jobs be found? Well, the one sector of the economy that can't be easily duplicated by even smart technologies is the caring sector, the personal care sector."
+    },
+    {
+      "start": 52.69,
+      "end": 81.17,
+      "text": "That is, you can't really get a robot to do a great massage or physical therapy, or you can't get the kind of personal attention you need with regard to therapy or any other personal service. There could be very high-end personal services. Therapists do charge a lot of money. I think there's no limit to the amount of personal attention and personal care people would like if they could afford it. But the real question in the future is,"
+    },
+    {
+      "start": 81.17,
+      "end": 118.56,
+      "text": "How can people afford these things if they don't have money? Because they can't get a job that pays enough? That's why I wrote this book, which is about how to reorganize the economy for the future when technology brings about disruptive changes to what we use to consider high-income work. Questions 12 to 15 are based on the passage you have just heard. Question 12. What does the speaker say will happen in the next 20 years? Question 13."
+    },
+    {
+      "start": 118.56,
+      "end": 151.31,
+      "text": "Where will young people have more chances to find jobs? Question 14. What does the speaker say about therapists? Question 15. What is the speaker's book about? This is the corresponding letter on answer sheet 1 with a single line through the center."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "103",
+      "sectionId": "cet6_2018_06_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "105",
+      "sectionId": "cet6_2018_06_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

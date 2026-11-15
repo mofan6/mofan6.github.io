@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/4ef183cf2a50bfe5536e.mp3",
+  "audioSHA256": "a104e4b2f5f13861013489ee6c06b897054971000210fc1e223fd7c0ed47247b",
+  "duration": 214.882,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:40.404273+00:00",
+  "wordCount": 453,
+  "sourcePreviewMatch": 0.947,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.96,
+      "text": "recording too. Talk to anyone who is a generation or too older and they would most likely comment that children are more spoiled these days. No one wants to have or be around demanding, selfish, and spoiled children. Those who get bad-tempered or silently brewed when they're not given everything they want immediately. Paradoxically, the parents of such children encourage this demanding behavior in the mistaken belief"
+    },
+    {
+      "start": 28.96,
+      "end": 56.62,
+      "text": "that by giving their children everything they can, their children will be happy. In the short term, perhaps they are right. But in the longer term, such children end up lonely, dependent, chronically dissatisfied, and resentful of the parents who tried so hard to please them. Undoubtedly, parents want to raise happy children who are confident, capable, and likeable rather than spoiled and miserable."
+    },
+    {
+      "start": 56.75,
+      "end": 83.25,
+      "text": "One factor hindering this is that parents can't or don't spend enough quality time with their kids and substitute this deficit with toys, games, gadgets and the like. Rather than getting material things, children need parents devoted attention. The quantity of time spent together is less important than the content of that time. Instead of instantly satisfying their wishes,"
+    },
+    {
+      "start": 83.25,
+      "end": 112.46,
+      "text": "parents should help them work out a plan to earn things they'd like to have. This teaches them to value their effort as well as what it achieves. Allow them to enjoy anticipation. Numerous psychological studies have demonstrated that children who learn to wait for things they desire are more likely to succeed in a number of ways later in life. One famous experiment in the 1960s involved three to six-year-old children."
+    },
+    {
+      "start": 112.59,
+      "end": 140.56,
+      "text": "They were given a choice between receiving a small reward, such as a cookie, immediately, or if they waited 15 minutes. They could have too. Follow-up studies have found that those who chose to delay satisfaction are now more academically successful, have greater self-worth, and even tend to be healthier. If they fail, children should be encouraged to keep trying rather than to give up if they really want the desired result."
+    },
+    {
+      "start": 140.75,
+      "end": 168.59,
+      "text": "This teaches them how to handle and recover from disappointment, which is associated with greater success and satisfaction academically, financially, and in personal relationships. And lastly, parents should encourage their children to look at life from other points of view as well as their own. This teaches them to be understanding of and sympathetic towards others, quality sure to take them a long way in life."
+    },
+    {
+      "start": 168.94,
+      "end": 206.96,
+      "text": "Questions 19 to 22 are based on the lecture you have just heard. Question 19. What will happen to children if they always get immediate satisfaction? Question 20. What may prevent parents from raising confident and capable children? Question 21. Why should children be encouraged to keep trying when they fail?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "119",
+      "sectionId": "cet6_2021_12_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "120",
+      "sectionId": "cet6_2021_12_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

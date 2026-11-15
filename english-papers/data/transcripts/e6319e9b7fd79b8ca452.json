@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "audio": "./data/audio/e6319e9b7fd79b8ca452.mp3",
+  "audioSHA256": "6e5bb2abb8e2dad69fc349cb8500b52918aefe1ab4736701d52516a8945c5706",
+  "duration": 173.537,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:35.747729+00:00",
+  "wordCount": 307,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.83,
+      "text": "Passage 1. Dietary guidelines form the basis for nutrition advice and regulations around the world. While there is strong scientific consensus around most existing guidelines, one question has recently stirred debate. Should consumers be warned to avoid ultra-processed foods? Two papers published today in the American Journal of Clinical Nutrition outline the case for"
+    },
+    {
+      "start": 26.83,
+      "end": 52.5,
+      "text": "and against using the concept of ultra-processed foods to help inform dietary guidelines beyond conventional food classification systems. The authors, Carlos Monteiro of the University of São Paulo and Arnaustrup of Novo Nordisk Foundation, will discuss the issue in a live virtual debate, August 14th, during Nutrition 2024 Live Online."
+    },
+    {
+      "start": 52.62,
+      "end": 82.27,
+      "text": "The debate centers around a system developed by Monteiro and colleagues that classifies foods by their degree of industrial processing, ranging from unprocessed to ultra-processed. The system defines ultra-processed foods as those made using sequences of processes that extract substances from foods and alter them with chemicals in order to formulate the final product. Ultra-processed foods are characteristically designed to be cheap"
+    },
+    {
+      "start": 82.27,
+      "end": 110.54,
+      "text": "tasty and convenient. Examples include soft drinks and candy, packaged snacks and pastries, ready-to-heat products and reconstituted meat products. Studies have linked consumption of ultra-processed foods, which are often high in salt, sugar and fat, with weight gain and an increased risk of chronic diseases, even after adjusting for the amount of salt, sugar and fat in the diet."
+    },
+    {
+      "start": 110.7,
+      "end": 146.48,
+      "text": "While the mechanisms behind these associations are not fully understood, Montero argues that the existing evidence is sufficient to justify discouraging consumption of ultra-processed foods and dietary recommendations and government policies. Questions 9 to 11 are based on the passage you have just heard. Question 9. What question is said to have recently stirred debate? Question 10."
+    },
+    {
+      "start": 146.48,
+      "end": 165.62,
+      "text": "How does the system developed by Montero and colleagues classify foods? Question 11. What is consumption of ultra-processed foods linked with according to studies?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "133",
+      "sectionId": "cet6_2024_06_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

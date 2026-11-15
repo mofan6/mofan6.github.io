@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/29fc42123fe5314f4db5.mp3",
+  "audioSHA256": "c88f234ad1eb8e091d47333833a9fa7127cb0f3bbf67795371a47fb4a6be860c",
+  "duration": 209.091,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:12.173469+00:00",
+  "wordCount": 451,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.78,
+      "text": "recording one. In last week's lecture, we discussed reasons why people forget things. This week we will discuss a surprising reason why we might remember some things. Anxiety. Think about something as simple as buying a coffee. That may not seem like an experience that would make a deep impression on your memory, but anxiety could change that. In fact,"
+    },
+    {
+      "start": 25.78,
+      "end": 53.36,
+      "text": "A new study suggests that people with higher anxiety levels might remember certain information better than people with lower anxiety levels. That's because higher levels of anxiety may make people more susceptible to negative feelings, putting them in a more negative state of mind. That, in turn, may make them able to better remember some events. Let's take a closer look at that new study now. In the study,"
+    },
+    {
+      "start": 53.36,
+      "end": 82.77,
+      "text": "The researchers started by giving 80 undergraduate students an anxiety test. The test measured the participants' anxiety levels over the preceding two weeks. Then, to test memory, the participants were shown a series of neutral words, one at a time. Some of the words were printed onto photos of negative scenes, meaning images that could affect their emotions negatively, such as a photo of a car accident or a cemetery."
+    },
+    {
+      "start": 82.9,
+      "end": 112.88,
+      "text": "The rest of the words were printed onto photos of neutral scenes, such as a photo of a lake or trees. Neutral words included words like table or desk that don't elicit emotion. Later, the participants were asked to think back to the words they were shown earlier, which caused them to reenter either a negative or neutral mindset. The participants were then presented with another set of neutral words, and their memory of these new words was tested."
+    },
+    {
+      "start": 113.01,
+      "end": 143.15,
+      "text": "The researchers found that the new words presented to people in a negative mindset were better remembered by people with higher levels of anxiety than those with lower levels of anxiety. In other words, when highly anxious individuals took an otherwise emotionally neutral information that was presented to them, it became colored by their negative mindset, making them remember the information better. But these same effects were not seen in people with low levels of anxiety."
+    },
+    {
+      "start": 143.34,
+      "end": 172.54,
+      "text": "Previous studies have found that extreme levels of anxiety, such as those experienced by people diagnosed with an anxiety disorder, can be quite detrimental to memory and cognitive performance. But the highly anxious people in this study represent individuals who are managing their anxiety and for whom anxiety is not a serious problem. Questions 16 to 18 are based on the lecture you have just heard. Question 16."
+    },
+    {
+      "start": 172.54,
+      "end": 201.14,
+      "text": "What does the speaker say the new study suggests? Question 17. What did researchers do first in the new study? Question 18. What do we learn from previous studies about anxiety?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "127",
+      "sectionId": "cet6_2023_06_1_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/6eeb58bc741b02f4b144.mp3",
+  "audioSHA256": "e675ada8e10a84a510807a5182bbd5cc00dca40b557386aa010a71ea315fe3b8",
+  "duration": 174.496,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:37.666601+00:00",
+  "wordCount": 322,
+  "sourcePreviewMatch": 0.978,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.17,
+      "text": "Passage 2. Climate scientists predict that many parts of the world will be increasingly prone to floods. This is a serious risk to human lives and property. So understanding and accurately forecasting flood risks is a key challenge for vulnerable cities around the globe. In 2017, Derek Loftus of the Virginia Institute of Marine Science started a project called Catch the King."
+    },
+    {
+      "start": 27.17,
+      "end": 52.54,
+      "text": "It uses a smartphone app to collect the data of ordinary citizens during high tides. He'll use those data to validate and improve his mathematical flooding model called TideWatch. Loftus' mission is to know where the water goes before it goes there. But collecting necessary data and then processing that information quickly enough to make usable forecasts is anything but easy."
+    },
+    {
+      "start": 52.54,
+      "end": 82.62,
+      "text": "Accurate flood forecasts require an understanding of the situation on the ground. By the early 2000s, supercomputing had advanced enough that scientists could integrate weather forecasting models with such measurements. But they still didn't have the critically important ability to forecast fast-moving floods in real time. So, in 2017, Loftus and colleagues set up a group of 28 internet-connected water-level sensors"
+    },
+    {
+      "start": 82.62,
+      "end": 110.45,
+      "text": "throughout the flood risk community of Norfolk, Virginia. The new sensors relay rough measurements about water height and movement to a computer at the Virginia Institute. Along with those sensors, hundreds of local citizens take photos of rising tides and transmit them real time to the Institute. Scientists hope that the data collected by these citizens can help sharpen the ability to forecast exactly when"
+    },
+    {
+      "start": 110.45,
+      "end": 161.06,
+      "text": "and where damaging floods will occur. Questions 12 to 15 are based on the passage you have just heard. Question 12, what is said to be a key challenge for cities prone to floods? Question 13, for what purpose does Derek Loftus collect the data of ordinary citizens during high tides? Question 14, what does the passage say is Derek Loftus mission? Question 15."
+    },
+    {
+      "start": 161.06,
+      "end": 166.54,
+      "text": "What did Loftus and his colleagues do to obtain data about water height and movement?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "131",
+      "sectionId": "cet6_2023_12_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "132",
+      "sectionId": "cet6_2023_12_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

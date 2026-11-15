@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "audio": "./data/audio/954a9f5a88091ad60fff.mp3",
+  "audioSHA256": "8ed0f2817fe7542802305bf5a71cc875282e5cb3331a36bd080285b7048f0e12",
+  "duration": 148.401,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:18.306874+00:00",
+  "wordCount": 319,
+  "sourcePreviewMatch": 0.965,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.73,
+      "text": "Passage 1. One thing I've learned in a quarter century of management is that there are ample gray areas in human behavior and that there may not always be clear right or wrong solutions to employee disputes. When two people have different versions of the same event, it can be hard to know whom to believe. One such circumstance always comes back to me. It happened years ago."
+    },
+    {
+      "start": 25.73,
+      "end": 55.97,
+      "text": "and it's a measure of the forgettable nature of the conflict that I no longer even recall what the dispute was about, but I definitely recall the resolution. Two talented young executives, one of whom I was managing, had vastly different accounts of the same event and it seemed likely we'd never get to the truth. We reached a deadlock and the manager of the other individual said, here's something I learned from an excellent manager I once worked for. He used to say,"
+    },
+    {
+      "start": 55.97,
+      "end": 85.87,
+      "text": "And just like that, we had a path forward. My counterpart and I agreed we might never ascertain the actual facts of the matter. Quite likely, there were elements of truth in both employees' stories. We agreed to monitor their actions and relationship going forward, but to intervene no further. We assumed the best about both of them and moved on. The result was that we were able to put the conflict behind us."
+    },
+    {
+      "start": 85.97,
+      "end": 123.52,
+      "text": "In fact, their problems didn't recur. Over the years, this general approach has proved useful. Whenever the truth is obscure, assuming positive intent and agreeing to move on can be a constructive decision. Questions 9 to 11 are based on the passage you have just heard. Question 9. When can it be hard to know whom to believe? Question 10. What does the speaker definitely recall about the dispute mentioned"
+    },
+    {
+      "start": 123.52,
+      "end": 140.43,
+      "text": "as an example. Question 11. What did the speaker and his counterpart do when the two employees gave different accounts of the same event?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "142",
+      "sectionId": "cet6_2025_12_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "144",
+      "sectionId": "cet6_2025_12_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

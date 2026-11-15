@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "audio": "./data/audio/665c6e775e1513defc12.mp3",
+  "audioSHA256": "76255e1ce5f6776884476fd9975ce84eb6d8277c41b90adbc60b3e4955aaac3a",
+  "duration": 150.241,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:36.638539+00:00",
+  "wordCount": 317,
+  "sourcePreviewMatch": 0.98,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.38,
+      "text": "Passage 1. Whether it's in the hands of animated polar bears or Santa Claus, there's one thing you'll find in nearly all ads for Coca-Cola, the characteristic glass bottle. Most Americans don't drink soda out of the glass bottle seen in Coke's ads anymore. But this week, the company is celebrating a century of the bottle that's been sold in more than 200 countries. Flashback to 1915,"
+    },
+    {
+      "start": 28.38,
+      "end": 56.02,
+      "text": "when a bottle of Coca-Cola cost just a nickel. As the soft drink gained in popularity, it faced a growing number of competitors, counterfeits even trying to copy Coke's logo. So according to Coca-Cola historian Ted Ryan, the company decided to come up with packaging that couldn't be duplicated. A product request was sent to eight different glass makers. Workers at the Root Glass Company got the request"
+    },
+    {
+      "start": 56.02,
+      "end": 83.31,
+      "text": "and began flipping through the encyclopedia at the local library, landing on cocoa seed. Though cocoa seed is not an ingredient of the soda, they designed their bottle based on the seed shape and large middle. It won over Coke executives in Atlanta and would go on to receive its own trademark, spur collections, and earn Coca-Cola an iconic image that made it part of American culture for a century."
+    },
+    {
+      "start": 83.38,
+      "end": 110.19,
+      "text": "It was 100 years ago this week that the bottle earned a patent. By World War II, Coke bottle sales had ballooned into billions. Americans mostly consume Coke out of aluminum or plastic today, but the glass bottle remains a symbol of America that's readily recognized around the world. Questions 9 to 11 are based on the passage you have just heard. Question 9."
+    },
+    {
+      "start": 110.19,
+      "end": 142.29,
+      "text": "What does the passage say appears in almost all ads for Coca-Cola? Question 10. Why did the Coca-Cola company decide to have special packaging designed? Question 11. What do we learn about the Coca-Cola bottle designed by the Root Glass Company?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "119",
+      "sectionId": "cet6_2021_12_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "120",
+      "sectionId": "cet6_2021_12_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

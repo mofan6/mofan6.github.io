@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/d14c5e754d2b0655dfa0.mp3",
+  "audioSHA256": "48ec01a21c60614d852fa329dcc216edd182a3bf8de9f64744e0e851b9ddf4f1",
+  "duration": 165.297,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:52.818571+00:00",
+  "wordCount": 346,
+  "sourcePreviewMatch": 0.97,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 24.24,
+      "text": "conversation to. Mr. DeKaiser, I'm a great lover of your book, Moments Before the Flood. Can you tell us how you first became interested in this subject matter? In 2006, when the concert hall of the city of Bruges asked me to take some pictures for a catalog for a new concert season around the theme of water, I found myself working along the Belgian coastline."
+    },
+    {
+      "start": 25.01,
+      "end": 55.06,
+      "text": "As there had been numerous alarming articles in the press about a climate catastrophe waiting to happen, I started looking at the sea and the beach very differently, a place where I spent so many perfect days as a child. This fear of a looming danger became the subject of a large-scale photo project. It is clear now that it's a matter of time before the entire European coastline disappears under the water. The same goes for numerous big cities around the world."
+    },
+    {
+      "start": 55.86,
+      "end": 87.86,
+      "text": "My idea was to photograph this beautiful and very unique coastline, rich in history, before it's too late. As a last witness. Can you talk a bit about how history plays a role in this project? Sure, the project is also about the history of Europe looking at the sea and wondering when the next enemy would appear. In the images, you see all kinds of possible defense constructions to hold back the Romans, Germans, Vikings, and now nature is enemy number one."
+    },
+    {
+      "start": 88.66,
+      "end": 121.3,
+      "text": "For example, there is the image of the bridge into the sea, taken at the Normandy D-Day landing site. Also Venice, the city eternally threatened by the sea, where every morning wooden pathways have to be set up to allow tourists to reach their hotels. Thank you Mr. DeKaiser. It was a pleasure to have you with us today. Questions 5-8 are based on the conversation you have just heard. Question 5. What does the man say about the book moments before the flood?"
+    },
+    {
+      "start": 129.26,
+      "end": 157.36,
+      "text": "Question 6. When did the man get his idea for the work? Question 7. What will happen when the climate catastrophe occurs? Question 8. What does the man say about Venice?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "97",
+      "sectionId": "cet6_2017_06_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

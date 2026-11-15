@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/b97d8f5305c71650b140.mp3",
+  "audioSHA256": "f3a52a040780e3528e540bc55d3ba1c176c082a4221c5713b99349e394a32950",
+  "duration": 210.676,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:32.142554+00:00",
+  "wordCount": 494,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.11,
+      "text": "Recording three. Let me be honest with you. If you're living your life full of regrets, you're wasting your time. Why would you go through life regretting the very decisions that made you who you are today? There are plenty of unfavorable decisions we've made, but does that mean we should regret them? No. I've had many moments where I sit and think about all the things I wish I could have done differently. However, just because things could be different"
+    },
+    {
+      "start": 30.11,
+      "end": 57.9,
+      "text": "it doesn't necessarily mean they would be better. You don't have to continually be thinking of all your past decisions and whether or not you made the right one. You can't go back and change anything. So what's the point in worrying about it? Every single decision you've ever made, positive or negative, has made you the person you are today. We want to go back and change parts of our past, but what would be the benefit of that?"
+    },
+    {
+      "start": 58.03,
+      "end": 86.26,
+      "text": "We would have lost the valuable knowledge from the lessons we learned There are reasons you make the choices you do and that tells us about who you are So when it comes to any decision in life be unapologetically yourself Because at the end of the day it was you who made that decision with less time spent focused on regrets You'll finally have time to focus on the more essential things in life in any situation"
+    },
+    {
+      "start": 86.26,
+      "end": 115.06,
+      "text": "You grow more as a person with every decision you make. Life is full of lessons to learn, so we can't let regret stop us from moving forward. We don't know if we've made the right or wrong choice until after it's already been made. So it can be easy to start regretting your decision. But if the decision has already been made, what's the purpose of dwelling on it? There isn't one. All you can do is move forward."
+    },
+    {
+      "start": 115.15,
+      "end": 145.01,
+      "text": "You can't let yourself sit there and worry about every past choice. We aren't all perfect. Whenever you make a decision, there will always be a possibility for regret later. But that's how life is supposed to be. You will make poor decisions in life. We all do. But it's what you do with the lessons learned that matters. Think about every decision you've ever made. Were they always the best? Of course not."
+    },
+    {
+      "start": 145.14,
+      "end": 195.58,
+      "text": "But look at how far you've come since then. Questions 23 to 25 are based on the lecture you have just heard. Question 22. What should we do with the unfavorable decisions we've made? Question 23. What does the speaker say about every single decision we've ever made? Question 24. What is life full of according to the speaker? Question 25."
+    },
+    {
+      "start": 195.58,
+      "end": 202.74,
+      "text": "What is said to be of real importance when we make poor decisions in life? That's the end of listening comprehension."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "143",
+      "sectionId": "cet6_2025_12_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

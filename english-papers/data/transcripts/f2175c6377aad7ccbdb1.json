@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "audio": "./data/audio/f2175c6377aad7ccbdb1.mp3",
+  "audioSHA256": "325a84d0c91c0ec9c932e21ad47fcb7adb5f2518e129cb38dabdca72861526cd",
+  "duration": 165.274,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:46.144258+00:00",
+  "wordCount": 318,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.48,
+      "text": "Passage 2. A recent study overturned what we think we know about lying. Most of us have a theory about how to tell if someone is telling a lie. We may develop that theory from observations of those people we know well and see regularly. But we tend to generalize what we gather from that unscientific daily research and make it a universal theory. So, we might imagine that liars have evasive eyes or the opposite. They simply stare at you."
+    },
+    {
+      "start": 30.61,
+      "end": 61.26,
+      "text": "Or perhaps it is more generally nervous behavior we associate with lies. Whatever the particular theory, it is usually based on close observation of people we know. And we get lots of practice. On average, we are lied to some 200 times per day. These are mostly harmless lies, but lies nonetheless. But there is a problem with our theories, even though they are based on all this observation. The average person, you and me,"
+    },
+    {
+      "start": 61.26,
+      "end": 90.19,
+      "text": "tested rigorously on how well we detect lies, fails to do better than chance. That's well established over many studies and lots of attempts by researchers to work out reliable ways to detect lies. It's even relatively easy to fool lie detectors. The gold standard of lie detection by training yourself in breathing techniques and symptom suppression. Is there any way to get better at detecting lies?"
+    },
+    {
+      "start": 90.32,
+      "end": 126.82,
+      "text": "The new research offers some surprising advice. Stop looking and listen instead. It turns out that if we're unable to see the face, but rather focus on the voice of the person in question, our accuracy rate improves considerably. Questions 12 to 15 are based on the passage you have just heard. Question 12. According to the passage, how do most people detect lying? Question 13."
+    },
+    {
+      "start": 126.82,
+      "end": 157.33,
+      "text": "What does the passage say about most lies? Question 14. What have many studies uncovered about the average person's lie detection? Question 15. What advice does the new research offer regarding lie detection?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "121",
+      "sectionId": "cet6_2022_06_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "122",
+      "sectionId": "cet6_2022_06_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "123",
+      "sectionId": "cet6_2022_06_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

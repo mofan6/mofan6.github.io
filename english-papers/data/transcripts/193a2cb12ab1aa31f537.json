@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "audio": "./data/audio/193a2cb12ab1aa31f537.mp3",
+  "audioSHA256": "65af59814110ae06bc20396d978b7970d596eecd548e0cd1c8da2224c50c609d",
+  "duration": 170.298,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:09.560229+00:00",
+  "wordCount": 311,
+  "sourcePreviewMatch": 0.933,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.7,
+      "text": "Passage 1. Pet dogs can often readily understand a wide range of their owners' commands and gestures. But are these abilities inborn, or are they exclusively learned through training? To find out, a new study examined whether stray dogs could understand human gestures. The study revealed that 80% of participating dogs successfully followed pointing gestures to a specific location."
+    },
+    {
+      "start": 27.7,
+      "end": 53.46,
+      "text": "despite having never received prior training. The results suggest that dogs can understand complex gestures by simply watching humans. This could have implications in reducing conflict between stray dogs and humans. Dogs were domesticated 10,000 to 15,000 years ago. This means they are probably the oldest domesticated animals on the planet."
+    },
+    {
+      "start": 53.65,
+      "end": 82.48,
+      "text": "Humans then bred dogs with the most desirable and useful traits so that they could function as companions and workers. This resulted in domesticated dogs that are highly responsive to human commands and gestures. However, it was not clear whether dogs understand us through training alone or whether this was an inherent ability. Why does this matter? Stray dogs are a common feature in cities around the world."
+    },
+    {
+      "start": 82.61,
+      "end": 110.1,
+      "text": "They may observe and occasionally interact with people. But such dogs have never been trained and are behaviorally wild. Conflicts between stray dogs and humans are a problem. Understanding how humans shape stray dogs behavior may help alleviate this problem. According to the researchers of the new study, stray dogs are intelligent creatures. They closely observe humans"
+    },
+    {
+      "start": 110.1,
+      "end": 156.34,
+      "text": "and use their understanding of us to make a decision. Treating stray dogs with sensitivity and respect and giving them space, the researchers assert, can reduce much conflict. Questions 9 to 11 are based on the passage you have just heard. Question 9. What does the passage say about 80% of participating dogs in the new study? Question 10. What may help alleviate the problem caused by stray dogs? Question 11."
+    },
+    {
+      "start": 156.34,
+      "end": 162.35,
+      "text": "What do the researchers suggest we do to reduce conflicts between stray dogs and humans?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "140",
+      "sectionId": "cet6_2025_06_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

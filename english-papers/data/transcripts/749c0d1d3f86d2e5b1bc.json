@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/749c0d1d3f86d2e5b1bc.mp3",
+  "audioSHA256": "66132be770c2a149ceafe1764525c30528d1aeda2877abc06e68c280480814e1",
+  "duration": 207.771,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:43.352266+00:00",
+  "wordCount": 369,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 34.51,
+      "text": "Conversation 2. Today, we have a very interesting guest. Mr. Thomas Benjamin Grimm, the mayor of Birkton, is here to talk about his job and responsibilities overseeing this charming village. Mr. Grimm, thank you for being here. Thank you for having me. I'd like to start by stating the obvious. Birkton has become one of the most popular tourist destinations in the country."
+    },
+    {
+      "start": 34.51,
+      "end": 65.71,
+      "text": "And this has happened under your watch. Just how did you achieve this? The achievement belongs to all the residents of Birkton. It was a shared effort, where everybody pitched in for the communal good. But how did this change happen? In about 10 years, Birkton has gone from a relatively unheard of, sleepy village to a must-see destination. Yes, the change has truly been remarkable."
+    },
+    {
+      "start": 66.54,
+      "end": 92.27,
+      "text": "Berchton was always fortunate to be endowed with such a beautiful, natural allure. The Enbury Hills above the village remain untouched by human development, and the Sonora Valley just below it is equally stunning. The transformation commenced in a town hall meeting in spring 2008, over 10 years ago now, when an overwhelming majority of neighbors voted in favor of Motion 836."
+    },
+    {
+      "start": 93.04,
+      "end": 126.67,
+      "text": "This legislative proposal essentially set out to harmonize the aesthetic appearance of all the houses in Birkton. The idea was that if all the properties looked a certain way with shared design features, then a village as a whole would look more beautiful. And it worked. It certainly did. I'm looking now at a before and after photo, and the change is truly remarkable. It's hard to believe it's the same place. And how do the neighbors feel now?"
+    },
+    {
+      "start": 127.47,
+      "end": 160.18,
+      "text": "Great pride, I would say. But what about the multitudes of visitors now crowding the streets? Is everyone happy about that? The tourists we receive are a blessing, as they have completely revitalized our local economy. Every visitor is warmly welcome. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What is the question the woman asked Mr. Grimm after the introduction?"
+    },
+    {
+      "start": 168.02,
+      "end": 199.82,
+      "text": "Question 6. What do we learn about Birkton of 10 years ago? Question 7. What resulted from the passing of the legislative proposal motion 836? Question 8. Why does the man say the tourists are a blessing to Birkton?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "134",
+      "sectionId": "cet6_2024_06_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "135",
+      "sectionId": "cet6_2024_06_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

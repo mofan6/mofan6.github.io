@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/1c9fb7cadb98b8fabd68.mp3",
+  "audioSHA256": "6829462b144c5c67fc54b62be4198e64acbc20807b04a1d579aabbe20def6c6b",
+  "duration": 203.003,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:17.304456+00:00",
+  "wordCount": 389,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.03,
+      "text": "Conversation 1. How are you enjoying your new job? So far, so good. I don't miss having managers who deliver blunt, harsh feedback in the name of efficiency. From the way you described your last company, no wonder they had a problem with high staff turnover. Yeah, I couldn't wait to get out of there once my contract expired."
+    },
+    {
+      "start": 26.8,
+      "end": 53.71,
+      "text": "The problem with a company culture that prizes directness above all else is that it creates a toxic culture of brilliant jerks that drives people out and erodes itself from within. My company's managers tend to be accommodating and kind, overlooking mistakes or issues so as not to hurt feelings. Issues often get ignored there until they build up and reach a crisis point. That's not surprising."
+    },
+    {
+      "start": 54.51,
+      "end": 83.44,
+      "text": "My new company seems to employ a feedback policy that combines compassion and directness. Employees have the power to speak up, give feedback, disagree, and discuss problems in real time. It seems to help us to course correct, improve, and meet challenges, while also building teams that collaborate and care for one another. But that would be based on an atmosphere of mutual trust, wouldn't it?"
+    },
+    {
+      "start": 84.18,
+      "end": 118.03,
+      "text": "Otherwise people might interpret feedback as some kind of personal attack. True. Without an atmosphere of trust, feedback can create stress and self-doubt. But I think when we get feedback from someone we trust, we understand that the feedback isn't some kind of personal attack. It's actually a kind of support, because it's offered in the spirit of helping us improve. I think sometimes people need to shift their mindsets around how they receive feedback."
+    },
+    {
+      "start": 118.96,
+      "end": 153.71,
+      "text": "Yes. Constructive feedback, after all, is how we learn and grow. It's the basis for healthy parenting, lasting friendships, career development, and so much more. If we shelter our children, friends, and colleagues from information that might enrich and enhance their lives, we're not being caring. We're actually doing harm to them. That's exactly right. Questions 1 to 4 are based on the conversation you have just heard."
+    },
+    {
+      "start": 153.71,
+      "end": 195.06,
+      "text": "How does the woman describe her previous company's culture? Question 2. What does the man say about his company's managers? Question 3. What does the woman say the employees in her new company can do? Question 4. What does the man say about constructive feedback?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "116",
+      "sectionId": "cet6_2021_06_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "117",
+      "sectionId": "cet6_2021_06_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

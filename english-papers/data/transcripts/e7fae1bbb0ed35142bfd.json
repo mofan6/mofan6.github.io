@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/e7fae1bbb0ed35142bfd.mp3",
+  "audioSHA256": "0fef13c2d2cc88b65eb67f7c3ea4911a51d1614182ac93b5020111273b260e89",
+  "duration": 174.224,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:28.974084+00:00",
+  "wordCount": 331,
+  "sourcePreviewMatch": 0.992,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.17,
+      "text": "Passage 2. Why is adaptability an important skill to exercise in the workplace? Simply put, adaptability is a skill employers are increasingly looking for. When you spend time learning a new task rather than resisting it, your productivity goes up. You can also serve as an example to your co-workers who may be having trouble adapting and can help lead your team forward. Strategy consultant Dori Clark explains it to us this way."
+    },
+    {
+      "start": 29.17,
+      "end": 52.82,
+      "text": "I'd say that adaptability is an important skill in the workplace because, frankly, circumstances change. Competitors introduce new products. The economy might enter a recession. Customer preferences differ over time. If you shake your fist at the sky and say, why can't it stay the same, that's not going to do very much good. Instead,"
+    },
+    {
+      "start": 52.82,
+      "end": 82.1,
+      "text": "You need to recognize when circumstances have changed so you can take appropriate action based on what is, rather than how you wish the world would be. That enables you to make more accurate, informed and effective choices. Also, the workplace itself has been evolving. Today's work culture and management style is often based on teamwork rather than a rigid hierarchy. Brainstorming, which requires creativity, flexibility and emotional intelligence."
+    },
+    {
+      "start": 82.1,
+      "end": 111.28,
+      "text": "is a typical problem-solving technique. Employees who are unable or unwilling to participate will not easily move forward in the company. Employees who are flexible demonstrate other skills too. They can reprioritize quickly when changes occur and suggest additional modifications when something's not working. They can also regroup quickly when a setback occurs, adapting to the new situation confidently and without overreacting."
+    },
+    {
+      "start": 111.47,
+      "end": 161.57,
+      "text": "Questions 12 to 15 are based on the passage you have just heard. Question 12. Why does the speaker say adaptability is an important skill to exercise in the workplace? Question 13. What does adaptability enable us to do? According to strategy consultant Dory Clark. Question 14. What do we learn about today's work culture from the passage? Question 15."
+    },
+    {
+      "start": 161.57,
+      "end": 166.26,
+      "text": "What are employees with adaptability able to do when changes occur?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "130",
+      "sectionId": "cet6_2023_12_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

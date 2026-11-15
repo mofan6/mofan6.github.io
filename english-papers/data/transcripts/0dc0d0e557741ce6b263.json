@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/0dc0d0e557741ce6b263.mp3",
+  "audioSHA256": "491a9cdd63d56f97ce295017438b58fdc5963411f5b221a29eb6f8beac3f8020",
+  "duration": 200.612,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:01.218606+00:00",
+  "wordCount": 373,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 34.16,
+      "text": "Conversation 2. Thank you for inviting me to the gallery, Christopher. I haven't visited here since your predecessor's retirement function. Would you like to see the newest additions to our collection first, Catherine? Are those the landscapes by Danielle Gregory? I absolutely adore her work. This first piece was a gift to the gallery from the artist herself, and it's quite exquisite. I love how she depicts the barren landscape."
+    },
+    {
+      "start": 34.93,
+      "end": 68.05,
+      "text": "The colors complement each other perfectly. You can sense the desolation in the picture. This piece was inspired by Gregory's recent trek in the Gobi Desert. And how did you obtain her other piece over here? It was purchased at auction by an anonymous collector who lent it to the gallery for display. This composition is one of her most acclaimed paintings. It must have cost that collector a small fortune to purchase this."
+    },
+    {
+      "start": 68.82,
+      "end": 101.46,
+      "text": "Obviously. I can't disclose the exact amount he paid, but it was substantial. There's so much detail in this painting. I feel like I can really immerse myself in the scene. I particularly like the symmetry created by the reflection of the mountain in the lake. This particular piece was the one that was nominated for a Gateway Award. I was lucky enough to attend the award ceremony as Gregory's guest."
+    },
+    {
+      "start": 102.32,
+      "end": 139.79,
+      "text": "So, you know her personally. I assume she's an eccentric artist. Quite the opposite, in fact. She's not at all eccentric. I would say she's one of the most easygoing and intelligent people I know. I'd love to be able to meet her. There are so many questions I'd like to ask. What a coincidence. I'm meeting her for dinner tonight. Would you like to come along? I'd love to."
+    },
+    {
+      "start": 140.56,
+      "end": 192.69,
+      "text": "Thank you. Questions five to eight are based on the conversation you have just heard. Question five, what do we learn about one of the newest additions to the gallery's collection? Question six, what does the man say about one of the most acclaimed paintings by Daniel Gregory? Question seven, why does the woman say she can feel immersed in the scene in the painting? Question eight, how does the man describe Daniel Gregory?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "125",
+      "sectionId": "cet6_2022_12_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "126",
+      "sectionId": "cet6_2022_12_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

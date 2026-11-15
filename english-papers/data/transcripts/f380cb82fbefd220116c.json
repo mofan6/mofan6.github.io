@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/f380cb82fbefd220116c.mp3",
+  "audioSHA256": "c0e11941e5eedcfee34acdb9b2f9e863400359f2d30a51dd9a4f9150bbc9b314",
+  "duration": 191.258,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:10.922192+00:00",
+  "wordCount": 333,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.78,
+      "text": "Passage 2. Even before Colorado was a state, it had post offices. The first opened in 1859 in a settlement founded by migrants searching for gold. Life could be unpredictable out west. Gold failed to appear. Drought ruined farmers and settlers clashed with Native Americans. On the settlement's location now stands a sprawling university campus."
+    },
+    {
+      "start": 28.88,
+      "end": 59.31,
+      "text": "Amid all the changes, one feature remained constant, the postal service. The maps tracing America's westward expansion are telling. In 1864, there were few postal branches on land controlled by Native Americans, which still accounted for most of the west. Over the next 25 years, post offices grew quickly. Colonization of the west could be regarded as a result of big government rather than pioneers."
+    },
+    {
+      "start": 59.41,
+      "end": 88.37,
+      "text": "As federal subsidies and land grants tempted people into the deserts and plains, the post kept them connected. In the mid 19th century, the post office department was far from a centralized bureaucracy. To keep up with migration patterns, postal services were added to existing businesses. The federal government commissioned private wagons to carry the mail. Short-term contracts were granted to local businessmen"
+    },
+    {
+      "start": 88.37,
+      "end": 118.42,
+      "text": "to act as postmasters. These partnerships enabled the male to quickly follow migrants, helping knit together remote parts of the country. Mr. Belvins, a digital historian, wrote a book on the history of the US Postal Service. He used data science to analyze historical trends. Most strikingly, he built an accompanying website complete with interactive maps. They show readers how"
+    },
+    {
+      "start": 118.42,
+      "end": 164.35,
+      "text": "Within a generation, the Postal Service helped colonize a continent. These online interactive maps illustrate the formative power of snail mail. Questions 12 to 15 are based on the passage you have just heard. Question 12. What does the passage say about Colorado before it became a state? Question 13. How did the Postal Service contribute to America's westward expansion? Question 14. What did the federal government"
+    },
+    {
+      "start": 164.35,
+      "end": 183.31,
+      "text": "due to meet the increasing demand for the Postal Service in the West. Question 15. What did Mr. Belvins do to study the history of the U.S. Postal Service?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "127",
+      "sectionId": "cet6_2023_06_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/3af199935fd48100b850.mp3",
+  "audioSHA256": "e9884810eb89bb6bb3684dde2ac99b0343b0dd671875b479f606d40ca5afb2e2",
+  "duration": 193.147,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:44.417800+00:00",
+  "wordCount": 366,
+  "sourcePreviewMatch": 0.968,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 35.92,
+      "text": "conversation to good evening and welcome to physics today here we interview some of the greatest minds in physics as they help us to understand some of the most complicated theories today i'm very pleased to welcome dr melissa phillips professor of theoretical physics she's here to tell us a little about what it is she studies dr phillips you seem to study everything i guess that would be fair to say"
+    },
+    {
+      "start": 36.72,
+      "end": 68.82,
+      "text": "I spend most of my time studying the Big Bang Theory and where our universe came from. Can you tell us a little about that? Well, I'm very interested in why the universe exists at all. That may sound odd, but the fact is, at the moment of the Big Bang, both matter and antimatter were created. For a short time, and I mean just a fraction of a second, the whole universe was a super hot soup of radiation filled with these particles."
+    },
+    {
+      "start": 69.68,
+      "end": 102.98,
+      "text": "So, what's baffled scientists for so long is, why is there a universe at all? That's because matter and antimatter are basically opposites of each other. They are exactly alike, except that they have opposite electrical charges. So, when they collide, they destroy each other? Exactly. So, during the first few moments of the Big Bang, the universe was extremely hot and very small. Matter"
+    },
+    {
+      "start": 102.98,
+      "end": 131.76,
+      "text": "and the now more exotic antimatter, would have had little space to avoid each other. This means that they should have totally wiped each other out, leaving the universe completely barren. But a recent study seems to point to the fact that when matter and antimatter were first created, there were slightly more particles of matter, which allowed the universe we all live in to form? Exactly. Because there was slightly more matter."
+    },
+    {
+      "start": 131.76,
+      "end": 185.23,
+      "text": "The collisions quickly depleted all the antimatter and left just enough matter to create stars, planets, and eventually us. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What does the man say is physics today? Question 6. What is the woman physicist's main research area? Question 7. What is the woman interested in? Question 8. What seems to be the finding of the recent study?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "106",
+      "sectionId": "cet6_2018_12_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

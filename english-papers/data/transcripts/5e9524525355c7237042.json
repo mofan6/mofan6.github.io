@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/5e9524525355c7237042.mp3",
+  "audioSHA256": "65f7eda66ccdb5a130a48613ac2d77fdbe42e43fb3d4a200bae2c3880d15b1b1",
+  "duration": 214.353,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:40.184104+00:00",
+  "wordCount": 456,
+  "sourcePreviewMatch": 0.984,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 24.5,
+      "text": "recording too. While an increasing number of people are trying to eat less meat, a market research team has found in its latest fashion and sustainability report that the trend is now spreading from kitchen to closet. It found animal welfare came top of a list of issues that people considered before buying clothes, with 42% saying it was important to them."
+    },
+    {
+      "start": 24.62,
+      "end": 53.66,
+      "text": "The researchers of the team predicted that the next year would see a boom in animal-free shoe collections since they heard shoppers of all ages say they would buy footwear designated as vegan, meaning the goods were produced without using any animal or animal part. As well as being on trend and with a much better ring to it than synthetic leather, the vegan label does convey an important extra distinction. If you label something as vegan,"
+    },
+    {
+      "start": 53.66,
+      "end": 77.58,
+      "text": "then the whole product needs to be animal-free. That means checking things like the glue that holds the shoe together, for example, and the chemicals used for finishing them. At the top end, some of the world-renowned fashion designers have avoided leather and fur for some time. In fact, some of the companies are now exploring a leather substitute and a silk replacement made from mushrooms."
+    },
+    {
+      "start": 77.68,
+      "end": 105.87,
+      "text": "The Animal Free Products Society says they've seen a boom in products registered with the vegan trademark. In 2018, there were 119. So far this year, it says an unprecedented 1,956 have been registered. New products are being added daily. There are fur coats that are vegan, plastic vegan belts, and shoes made from tree bark or natural rubber labeled vegan."
+    },
+    {
+      "start": 105.97,
+      "end": 135.36,
+      "text": "These new products aren't coming at an extra cost to consumers, though. Vegan boots cost the same as the leather originals. New look, one of the first reputable store chains to use the vegan trademark, Price's Ballet shoes at 7 pounds and 99 pence, and the vegan laptop handbag at 29 pounds and 99 pence, comparable with its other products. This signifies a change. In the past, ethical products"
+    },
+    {
+      "start": 135.36,
+      "end": 164.46,
+      "text": "whether they were fair trade or organic, came at a premium. However, it is unclear whether these new products can be considered ethical. The debate over durability, crop growing impacts, pollution and recyclability is a complicated one, not to mention the ethics around the working conditions for people making the products, whatever the component materials. Environmental campaigners advise that the best approach is to buy less."
+    },
+    {
+      "start": 164.46,
+      "end": 206.38,
+      "text": "Never mind what the item is made of. Questions 19 to 21 are based on the recording you have just heard. Question 19. What has a market research team found in its latest fashion and sustainability report? Question 20. What have some world-renowned fashion designers done for some time? Question 21. What does the speaker say is unclear concerning vegan products?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "131",
+      "sectionId": "cet6_2023_12_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "132",
+      "sectionId": "cet6_2023_12_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

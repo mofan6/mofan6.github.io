@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/99fa15475d09568b2a60.mp3",
+  "audioSHA256": "7d61dddf183d1b3e35447fd4e062bcb9920f44aa6b57dea4931684333771ad2d",
+  "duration": 176.282,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:37.814479+00:00",
+  "wordCount": 312,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.45,
+      "text": "Passage 2. The U.S. has already lost more than a third of the native languages that existed before European colonization and the remaining 192 are classed by UNESCO as ranging between unsafe and extinct. We need more funding and more effort to return these languages to everyday use, says Fred Nowuski of the National Museum of the American Indian. We are making progress."
+    },
+    {
+      "start": 30.45,
+      "end": 58.26,
+      "text": "but money needs to be spent on revitalizing languages, not just documenting them. Some 40 languages, mainly in California and Oklahoma, where thousands of Indians were forced to relocate in the 19th century, have fewer than 10 native speakers. Part of the issue is that tribal groups themselves don't always believe their languages are endangered until they're down to the last handful of speakers."
+    },
+    {
+      "start": 58.38,
+      "end": 84.59,
+      "text": "But progress is being made through immersion schools, because if you teach children when they're young, it will stay with them as adults, and that's the future, says Mr. Nowuski, a Comanche Indian. Such schools have become a model in Hawaii, but the islander's local language is still classed by UNESCO as critically endangered because only one, zero, zero, zero people speak it."
+    },
+    {
+      "start": 84.69,
+      "end": 110.22,
+      "text": "The decline in American Indian languages has historical roots. In the mid-19th century, the U.S. government adopted a policy of Americanizing Indian children by removing them from their homes and culture. Within a few generations, most had forgotten their native tongues. Another challenge to language survival is television."
+    },
+    {
+      "start": 110.35,
+      "end": 151.39,
+      "text": "It has brought English into homes and pushed out traditional storytelling and family time together, accelerating the extinction of native languages. Questions 12 to 15 are based on the passage you have just heard. Question 12. What do we learn from the report? Question 13. For what purpose does Fred Nowoski appeal for more funding? Question 14."
+    },
+    {
+      "start": 151.39,
+      "end": 168.34,
+      "text": "What is the historical cause of the decline in American Indian languages? Question 15. What does the speaker say about television?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "93",
+      "sectionId": "cet6_2016_06_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "94",
+      "sectionId": "cet6_2016_06_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

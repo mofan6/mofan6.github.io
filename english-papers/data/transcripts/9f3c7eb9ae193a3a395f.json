@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "audio": "./data/audio/9f3c7eb9ae193a3a395f.mp3",
+  "audioSHA256": "dcdd405b317ab5874d36a24e7f9ee187c93ea3fa1b96fe49679ee7ee250128f2",
+  "duration": 233.073,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:49.390487+00:00",
+  "wordCount": 468,
+  "sourcePreviewMatch": 0.984,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.06,
+      "text": "recording three. Since NASA published a paper in 1989 claiming that house plants can soak up pollution and toxic chemicals, businesses and homeowners have increasingly invested in greenery to help clean their air. But a new analysis suggests it could actually take more than 1,000 plants per square meter to gain a benefit any greater than simply opening a couple of windows."
+    },
+    {
+      "start": 26.19,
+      "end": 54.61,
+      "text": "The problem lies in the fact that NASA conducted their tests in sealed containers that do not simulate the conditions in most people's homes or offices. The space agency was primarily concerned about keeping the air fresh for astronauts cut off in biospheres or space stations and helping to combat sick building syndrome, which had become a problem due to the super insulated and energy efficient offices of the late 1970s."
+    },
+    {
+      "start": 54.77,
+      "end": 84.08,
+      "text": "By the early 1980s, workers regularly complained of skin rashes, sleepiness, headaches, and allergies as they breathed in toxic chemicals from paints and plastics. NASA found that certain plants could remove chemicals from the air, and even today garden centers recommend the plants for air cleaning properties. However, a new evaluation of dozens of studies spanning 30 years found that houseplants in a normal environment"
+    },
+    {
+      "start": 84.08,
+      "end": 110.38,
+      "text": "have little impact. In fact, natural ventilation is far better at cleaning the air. The researchers also calculated the clean air delivery rate for plants in the studies they analyzed and found that the rate at which plants dispersed the compounds was well below the usual rate of air exchange in a normal building caused by the movement of people coming and going, opening doors and windows."
+    },
+    {
+      "start": 110.51,
+      "end": 140.46,
+      "text": "Many of the studies did show a reduction in the concentration of volatile organic compounds over time, which is likely why people have seized on them to praise the air purifying virtues of plants. But the researchers calculations showed it would take 10 to 1,000 plants per square meter of floor space to compete with the air cleaning capacity of a building's air handling system or even just a couple of open windows in a house. In contrast,"
+    },
+    {
+      "start": 140.46,
+      "end": 169.9,
+      "text": "NASA's sealed experiment recommended one pot plant per 100 square feet. This is certainly an example of how scientific findings can be misleading or misinterpreted over time. But it's also a great example of how scientific research should continually reexamine and question findings to get closer to the ground truth of understanding what's actually happening. Questions 23 to 25 are based on the lecture you have just heard."
+    },
+    {
+      "start": 170.1,
+      "end": 222.21,
+      "text": "Question 22. What does NASA's 1989 paper claim houseplants can do? Question 23. What is said to be the problem with NASA's study reported in its 1989 paper? Question 24. What is the finding of a new evaluation of dozens of studies spanning 30 years? Question 25. What is NASA's sealed experiment recommendation exemplify in scientists' pursuit of truth?"
+    },
+    {
+      "start": 222.21,
+      "end": 225.14,
+      "text": "That's the end of listening comprehension."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "134",
+      "sectionId": "cet6_2024_06_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "135",
+      "sectionId": "cet6_2024_06_3_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

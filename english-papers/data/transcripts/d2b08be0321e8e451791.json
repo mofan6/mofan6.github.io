@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "audio": "./data/audio/d2b08be0321e8e451791.mp3",
+  "audioSHA256": "7c912f0c582e7cccec342ccf685b6fbe0477dc0d967378d807921f77e26183df",
+  "duration": 188.859,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:11.954598+00:00",
+  "wordCount": 460,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.5,
+      "text": "recording one. My current research is mainly looking at factors like stress and how it affects our immune system. So the current projects that I'm quite excited about are looking at older people and factors that are important to them. In one project, we're looking at hip fracture in older people, which is a common event, and we're trying to understand the impact of depression. Often, people in hospital with a hip fracture develop depression,"
+    },
+    {
+      "start": 28.5,
+      "end": 57.09,
+      "text": "And these are the people that then go on to become feeble a lot more quickly than others. They get infections. Often, these infections lead to death. So we're trying to slow down that progression to feebleness. So if we can better understand how these factors interact, then we can actually start doing something about it. The impact that my research will have in Birmingham, first of all, is obviously for older people,"
+    },
+    {
+      "start": 57.09,
+      "end": 86.88,
+      "text": "because these are the people that are having hip fractures and developing depression and we're trying to improve their health and their quality of life. But this isn't just a problem in Birmingham or even in the UK. This is a problem globally. People are aging. There's a lot more people in the older generation who are living for longer but not necessarily staying healthy for a large part of their lives. So the last part of their life can often be full of ill health."
+    },
+    {
+      "start": 86.88,
+      "end": 115.49,
+      "text": "and we're trying to understand factors that can contribute to the quality of life later on. I think the thing that excites me most about my research is that it feels real and relevant. Lots of academics are probably very excited about their research, but it might not be that relevant to those around them, whereas I feel that the work I do is relevant to everyone, because everyone is aging. Health is an issue for everyone regardless of their age."
+    },
+    {
+      "start": 115.49,
+      "end": 144.37,
+      "text": "And what I'm trying to do is understand the factors that affect health and how we can improve the quality of life in people. So that's one of the things that really excites me about it. One of the other things is, rather than just taking one perspective, so rather than looking at aging and health just from the perspective of the psychologist, we are now bringing together a lot of different techniques and a lot of different viewpoints to actually look at the sort of different factors affecting health."
+    },
+    {
+      "start": 144.66,
+      "end": 180.88,
+      "text": "Question 16 to 18 are based on the lecture you have just heard. Question 16, what does he speaker say is quit common amen, all the people? Question 17, what does the speaker think excites her most about her research? Question 18, how does the speaker approach her research project?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "140",
+      "sectionId": "cet6_2025_06_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

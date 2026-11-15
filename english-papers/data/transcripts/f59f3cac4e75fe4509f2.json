@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/f59f3cac4e75fe4509f2.mp3",
+  "audioSHA256": "0ea9d7aed300b5e3fcb97a84efbde44fb8f361551171c116c9e188cdba5ae705",
+  "duration": 242.643,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:40.897270+00:00",
+  "wordCount": 486,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.21,
+      "text": "recording three. John Donne, the English poet, wrote in the 17th century, no man is an island entire of itself. Every man is a piece of the continent, a part of the main. Now, a British academic has claimed that human individuality is indeed just an illusion because societies are far more interconnected at a mental, physical and cultural level than people realize. In his new book,"
+    },
+    {
+      "start": 30.21,
+      "end": 60.27,
+      "text": "the self-delusion, Professor Tom Oliver, a researcher in the Ecology and Evolution Group at the University of Reading, argues there is no such thing as self, and not even our bodies are truly us. Just as Copernicus realized the Earth is not the center of the universe, Professor Oliver said society urgently needs a Copernican-like revolution to understand people are not detached beings, but rather part of one connected identity."
+    },
+    {
+      "start": 60.37,
+      "end": 88.05,
+      "text": "A significant milestone in the cultural evolution of human minds was the acceptance that the Earth is not the center of the universe, the so-called Copernican Revolution, he writes. However, we have one more big myth to dispose of, that we exist as independent selves at the center of a subjective universe. You may feel as if you are an independent individual acting autonomously in the world."
+    },
+    {
+      "start": 88.05,
+      "end": 117.18,
+      "text": "that you have unchanging inner self that persists throughout your lifetime, acting as a central anchor point with the world changing around you. This is the illusion I seek to tackle. We are intimately connected to the world around us. Professor Oliver argues there are around 37 trillion cells in the body, but most have a lifespan of just a few days or weeks, so the material us is constantly changing. In fact,"
+    },
+    {
+      "start": 117.18,
+      "end": 146.61,
+      "text": "There is no part of your body that has existed for more than 10 years. Since our bodies are essentially made anew every few weeks, the material in them alone is clearly insufficient. To explain the persistent thread of an identity, Professor Oliver claims that individualism is actually bad for society and only by realizing we are part of a bigger entity can we solve pressing environmental and societal problems."
+    },
+    {
+      "start": 146.83,
+      "end": 176.3,
+      "text": "Through selfish overconsumption, we are destroying the natural world and using non-renewable resources at an accelerating rate. We are at a critical crossroads as a species where we must rapidly reform our mindsets and behavior to act in less selfish ways,\" he said. So let's open our eyes to the hidden connections all around us. Questions 23 to 25 are based on the lecture you have just heard."
+    },
+    {
+      "start": 176.46,
+      "end": 225.62,
+      "text": "Question 22. What is indeed just an illusion according to Professor Tom Oliver? Question 23. What does Professor Tom Oliver think of the idea that we exist as independent selves at the center of a subjective universe? Question 24. Why does Professor Tom Oliver claim that the material us is constantly changing? Question 25."
+    },
+    {
+      "start": 225.62,
+      "end": 234.7,
+      "text": "How can we solve pressing environmental and societal problems according to Professor Tom Oliver? That's the end of listening comprehension."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "133",
+      "sectionId": "cet6_2024_06_1_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

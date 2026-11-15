@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/21faa6ec28eadae1f176.mp3",
+  "audioSHA256": "ddb1b0edf0a171c1525e60110d1471eb72eddb561054c91602d30e47325851d1",
+  "duration": 207.235,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:27.217898+00:00",
+  "wordCount": 365,
+  "sourcePreviewMatch": 0.95,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.58,
+      "text": "conversation to. With me in the studio today is Ms. Jane Logan, author of a new book, Secrets to Success. She claims to have uncovered how people achieve success. So, Ms. Logan, in your book, you claim that successful people have many things in common. For instance, they know their strengths when pursuing a goal. That's right."
+    },
+    {
+      "start": 31.34,
+      "end": 63.89,
+      "text": "They also tend to be motivated by a negative or positive life event. They credit their success to having someone in their life who believes in them. You're also right that there are a number of different factors related to success. And while successful people are driven to achieve their goals, the ultra successful have even greater ambition. Yes, greater ambition, as well as a burning desire to be the best of the best, is also a common characteristic."
+    },
+    {
+      "start": 64.66,
+      "end": 96.96,
+      "text": "Right. So, those who are determined don't see obstacles as something that prevents success, but mirror inconveniences that need to be overcome. Absolutely. Successful people are also optimistic, as it is important to stay positive while being aware of obstacles that can deter us from achieving our goals. That's a good point. All too often, people give up at the first hurdle. Would you say, then?"
+    },
+    {
+      "start": 96.96,
+      "end": 130.51,
+      "text": "that most successful people make it all by themselves? Not exactly. They are usually good at cooperating with people and understanding the needs of others. So, people will be willing to help them, I guess. That's correct. And this often leads to a great deal of mutual respect, whether it's with a colleague, an assistant, or even a receptionist. Most successful people I know are very passionate about their work."
+    },
+    {
+      "start": 131.28,
+      "end": 172.53,
+      "text": "Would you say that passion is the single biggest key to success? Not entirely. There's a prerequisite. That is, you have to work in an environment that nurtures passion. If that exists, success will follow. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What has the woman revealed in her book? Question 6. What do successful people attribute their achievements to?"
+    },
+    {
+      "start": 180.3,
+      "end": 199.28,
+      "text": "Question 7. What do successful people do when faced with difficulties? Question 8. What is one prerequisite for passionate work according to the woman?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "118",
+      "sectionId": "cet6_2021_12_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

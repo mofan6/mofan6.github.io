@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "audio": "./data/audio/024ac51a721c0d21ff7b.mp3",
+  "audioSHA256": "6cab5b3aede5fe563f153e0c4a40bd57fd69c4dc50d1286494f79147ef8fd0f9",
+  "duration": 139.984,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:52.791606+00:00",
+  "wordCount": 315,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.29,
+      "text": "Passage 1. Logging into your email account can sometimes feel like trying to hack into the Pentagon. If you follow all of the guidelines, you need to use a different password for every one of your accounts. Use an incomprehensible variety of letters, numbers, and symbols. Sign up for two-step verification and change every password every time one of them is compromised. More often than not, you then have to choose photos that include a street sign."
+    },
+    {
+      "start": 30.29,
+      "end": 55.41,
+      "text": "as this apparently provides solid evidence to your computer that you are, in fact, a human being. It's no small wonder most of us forget our passwords more often than our keys. Now, a new peer-reviewed study by researchers at Aalto University in Finland is attempting to figure out why we forget our passwords in order to help put an end to this frustrating phenomenon."
+    },
+    {
+      "start": 55.57,
+      "end": 82.42,
+      "text": "Their findings suggest that how likely you are to remember your password has less to do with the intricacy of the password itself, and more to do with how often you anticipate using it. Which is to say, you are far more likely to remember a complicated password if you know you'll frequently be using it to log into an account than you are to remember a simple password for an account that you don't expect to log into very often."
+    },
+    {
+      "start": 82.58,
+      "end": 127.65,
+      "text": "The researchers advise websites to include more of an incentive for users to log in more often in order to help them remember their secret codes. Questions 9 to 11 are based on the passage you have just heard. Question 9. Why do we often have to choose photos that include a street sign to log into our email accounts? Question 10. What do researchers at a university in Finland aim to do in their new study? Question 11."
+    },
+    {
+      "start": 127.65,
+      "end": 132.05,
+      "text": "What do the researchers advise websites to do at the end of the passage?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "136",
+      "sectionId": "cet6_2024_12_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

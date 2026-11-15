@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "audio": "./data/audio/a76aaccd97abc058ff94.mp3",
+  "audioSHA256": "33875099d405c5932372552a465db8702987358bf17abd0fe9e3816cbe32604d",
+  "duration": 223.483,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:49.149710+00:00",
+  "wordCount": 453,
+  "sourcePreviewMatch": 0.97,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.61,
+      "text": "recording too. Hi, I'm Elizabeth Hoffler, master of social work. I'm a social worker, a lobbyist, and a special assistant to the executive director at the National Association of Social Workers. Today, we're going to be talking about becoming a social worker. Social work is the helping profession. Its primary mission is to enhance human well-being and help meet the basic needs of all people."
+    },
+    {
+      "start": 28.61,
+      "end": 49.06,
+      "text": "with a particular focus on those who are vulnerable, oppressed, and living in poverty. We often deal with complex human needs. Social work is different from other professions because we focus on the person and environment. We deal with the external factors that impact a person's situation and outlook."
+    },
+    {
+      "start": 49.06,
+      "end": 77.14,
+      "text": "and we create opportunity for assessment and intervention to help clients and communities cope effectively with the reality and change that reality when necessary. In thousands of ways, social workers help other people. People from every age, every background, across the country. Wherever needed, social workers come to help. The most well-known aspect of the profession is that of a social safety net."
+    },
+    {
+      "start": 77.36,
+      "end": 107.74,
+      "text": "We help guide people to critical resources and counsel them on life-changing decisions. There are more than 600,000 professional social workers in the country, and we all either have a bachelor's degree, a master's degree, or a PhD in social work. There are more clinically trained social workers than clinically trained psychiatrists, psychologists, and psychiatric nurses combined. Throughout this series,"
+    },
+    {
+      "start": 107.74,
+      "end": 133.71,
+      "text": "You will learn more about the profession, the necessary steps to get a social work degree, the rich history of social work, and the many ways that social workers help others. Later in this series, you'll hear from Stacy Collins and Mel Wilson, fellow social workers at the National Association of Social Workers. Stacy is going to walk you through the step-by-step process of becoming a social worker."
+    },
+    {
+      "start": 133.84,
+      "end": 158.67,
+      "text": "And Mel will tell you about the range of options you have once you get your social work degree, as well as the high standards of responsibility that social workers must adhere to. The National Association of Social Workers represents nearly 145,000 social workers across the country. Our mission is to promote, protect, and advance the social work profession."
+    },
+    {
+      "start": 158.8,
+      "end": 212.42,
+      "text": "We hope you enjoy this series about how you can make a difference by becoming a social worker. Next, we're going to talk about choosing social work. Questions 19 to 22 are based on the lecture you have just heard. Question 19. What does the speaker mainly talk about? Question 20. What do social workers mainly do? Question 21. What do professional social workers have in common, according to the speaker? Question 22."
+    },
+    {
+      "start": 212.42,
+      "end": 215.54,
+      "text": "What is Mel Wilson going to talk about in this series?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "95",
+      "sectionId": "cet6_2016_12_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "paperId": "96",
+      "sectionId": "cet6_2016_12_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21,
+        22
+      ]
+    }
+  ]
+}

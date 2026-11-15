@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/e91591a6b924aa3dfe95.mp3",
+  "audioSHA256": "1384216ca7144e0ae5374cb4effdd969b5cc94c3025537b4e25c869114a7f825",
+  "duration": 194.907,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:08.468661+00:00",
+  "wordCount": 359,
+  "sourcePreviewMatch": 0.87,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 31.26,
+      "text": "conversation to. We're here with Clementine Ortega, head designer of the private fashion label Lawrence, to discuss her latest collection. Ms. Ortega, how would you describe this season's look? To be honest, my preferred style has always been on the ambiguous side, and I think this collection is even more so. I try not to adhere to social norms and expectations. Rather,"
+    },
+    {
+      "start": 31.26,
+      "end": 61.65,
+      "text": "I always try to incorporate something slightly absurd into my aesthetic. The assortment of accessories in this collection have had quite the impact on critics. The dazzling cape deployed at the end of the show, for example, bewildered many in the audience. What was your inspiration for this piece? Over the summer, I traveled through rural mountain villages throughout Asia in search of handicrafts to decorate my new studio with."
+    },
+    {
+      "start": 62.45,
+      "end": 94.16,
+      "text": "The embroidery done by the women in a particular village was so exquisite, I couldn't stop thinking about it. Trying to recreate their designs would have been futile, so instead I applied my own eccentric approach. Using glitter, I drew similar intricate patterns onto the velvet cape. This ended up in the glamorous, luminous look that concluded the show. It was indeed majestic, and yet, dare I say, masculine at the same time."
+    },
+    {
+      "start": 94.93,
+      "end": 122.32,
+      "text": "Well, yes, that was intentional. I like to merge styles that are often at opposite ends of the fashion spectrum. Hence, the sparkling cape was paired with a traditional power suit you would typically see in a business setting. It was sensational, if I do say so myself. Spectacular for sure. A stunning show all around."
+    },
+    {
+      "start": 123.09,
+      "end": 159.2,
+      "text": "Going against stereotypes, the incorporation of indigenous aspects, along with your underlying signature touch, made this collection a statement of the season. You have proven yourself a formidable young designer, and we can't wait to see what creations you come up with next. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What are the speakers mainly talking about? Question 6."
+    },
+    {
+      "start": 159.2,
+      "end": 186.99,
+      "text": "What does the woman say she always tries to incorporate into her aesthetic? Question 7. What does the woman say she likes to do? Question 8. What is the man looking forward to?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "140",
+      "sectionId": "cet6_2025_06_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

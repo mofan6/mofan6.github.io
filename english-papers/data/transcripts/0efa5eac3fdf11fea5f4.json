@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/0efa5eac3fdf11fea5f4.mp3",
+  "audioSHA256": "9b32bae56c9ca3b906723a8694f34fb4bea5beaca5895190af8dbcc47cab2469",
+  "duration": 159.457,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:20.773374+00:00",
+  "wordCount": 311,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.5,
+      "text": "Passage 2. Eat Grub is Britain's first new food company that breaks Western food boundaries by introducing edible insects as a new source of food. And Sainsbury's is the first UK supermarket to stock the company's crunchy roasted crickets. Sainsbury's insists that such food is no joke and could be a new sustainable source of protein. Out of curiosity, I paid a visit to Sainsbury's."
+    },
+    {
+      "start": 28.59,
+      "end": 56.86,
+      "text": "As I put my hand into a packet of crickets with their tiny eyes and legs, the idea of one going in my mouth made me feel a little sick. But the first bite was a pleasant surprise. A little dry and lacking in taste, but at least a wing didn't get stuck in my throat. The roasted seasoning largely overpowered any other flavor, although there was a slightly bitter aftertaste. The texture was crunchy,"
+    },
+    {
+      "start": 56.86,
+      "end": 86.35,
+      "text": "but smelt a little of cat food. Eat Grub also recommends the crickets as a topping for noodles, soups and salads. The company boasts that its dried crickets contain more protein than beef, chicken and pork, as well as minerals like iron and calcium. Unlike the production of meat, bugs do not use up large amounts of land, water or feed, and insect farming also produces far fewer greenhouse gases."
+    },
+    {
+      "start": 86.54,
+      "end": 123.84,
+      "text": "However, despite 2 billion people worldwide already supplementing their diet with insects, consumer disgust remains a large barrier in many Western countries. I'm not sure bugs will become a popular snack anytime soon, but they're definitely food for thought. Questions 12 to 15 are based on the passage you have just heard. Question 12. What do we learn from the passage about the food company Eat Grub? Question 13."
+    },
+    {
+      "start": 123.84,
+      "end": 151.47,
+      "text": "What does the speaker say about his first bite of roasted crickets? Question 14. What does he grub say about its dry? Question 15. What does the passage say about insect farming?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "110",
+      "sectionId": "cet6_2019_12_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "111",
+      "sectionId": "cet6_2019_12_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

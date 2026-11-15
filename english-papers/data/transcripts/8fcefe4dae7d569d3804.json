@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/8fcefe4dae7d569d3804.mp3",
+  "audioSHA256": "032c344d952ba0f09a7eaa75fcc29e5f7453179ea9fe63e9fac58dee58853b16",
+  "duration": 185.938,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:52.465197+00:00",
+  "wordCount": 378,
+  "sourcePreviewMatch": 0.979,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 31.9,
+      "text": "Conversation 2. Today on Book Talk, we're lucky enough to host John Robbins and discuss his new book, Why Americans Are Fat and How We Can Lose Weight. John isn't just a respected writer, he's also one of the rare celebrity authors writing about science today. Thanks for having me, Rebecca, but I'm hardly a celebrity. That's very modest of you to say, considering that your four books have sold a total of 7 million copies worldwide."
+    },
+    {
+      "start": 31.9,
+      "end": 65.07,
+      "text": "and they've been translated into 12 different languages. What makes people so fascinated with your work? Well, people read my books because more than 60% of Americans are overweight or obese, and other countries are facing similar problems. Basically, we all want to know how to fix things. We certainly do. I've read your new book, and it's fabulous, especially when it comes to the way you make difficult science easy for laymen to understand."
+    },
+    {
+      "start": 65.84,
+      "end": 95.5,
+      "text": "That's no small achievement. I'm glad to hear you find my work accessible, because I was worried when I wrote it that discussing the science might make the book more suited for a specialist audience. My last book was written primarily for the medical community, but this time, I want to help ordinary people take control of their weight. And how do you suggest they do that? Can you give us the basics of your advice for people who want to lose weight?"
+    },
+    {
+      "start": 96.34,
+      "end": 126.69,
+      "text": "Briefly, I argue that every person needs to consider their metabolism and eat what suits their bodies needs. I don't advocate one single diet. Some people should eat more carbohydrates than others, and different people need different amounts of protein and fat. But you do have some recommendations for everyone, including eating 10 servings of vegetables and 3 of fruit a day. We'll talk about those recommendations next."
+    },
+    {
+      "start": 126.69,
+      "end": 178.0,
+      "text": "But now we need to take a short break for a message from our sponsor. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What does the woman say about the man in her introduction? Question 6. What has motivated the man to write his books? Question 7. Who does the man say his last book was mainly written for? Question 8. What does the man recommend people do?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "124",
+      "sectionId": "cet6_2022_12_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

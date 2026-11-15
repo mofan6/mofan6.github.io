@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/ee1062f92d9d4de813f8.mp3",
+  "audioSHA256": "3cd0c17444175f9c480727af57169dce88312af60d3537afe0d5210ec0a51897",
+  "duration": 237.279,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:18.302934+00:00",
+  "wordCount": 407,
+  "sourcePreviewMatch": 0.889,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 36.18,
+      "text": "conversation to. Another cup of tea, Paul? No, thanks. Well, what's new, Lori? Nothing dramatic, but there's something you should know about. What's that? Well, our rivals are offering extended credit terms to some of the retailers in the area. Oh, which rival's this? We only have two. Barrett's Company. Oh, them."
+    },
+    {
+      "start": 36.94,
+      "end": 73.46,
+      "text": "Well, they're hardly a threat. I know they're smaller than us, but we can't afford to ignore them. Yes, you're right, Lori. But I don't like extended credit. It ties up cash we could put to better use elsewhere. But I'll look into it on Monday. Yes, and there's something else. Don't tell me. The letter from the tax revenue office? Right. How did you know?"
+    },
+    {
+      "start": 74.32,
+      "end": 110.32,
+      "text": "Tara told me. What's the problem? Well, Tom got this letter late yesterday and then went frantic trying to find copies of last year's accounts. Did he find them? No, and he was away before I could get hold of the letter. How about a drive down to the office now? And we'll see if everything's alright. There's another reason why I wanted to chat with you before Monday. I thought as much. Well,"
+    },
+    {
+      "start": 110.32,
+      "end": 146.45,
+      "text": "Go on, surprise me. How about selling that new motorcycle of yours in Indonesia? What? You mean export? Paul, I think you've been away too long. This is jail motors. We've never sold a bike abroad. Don't worry, Lori. I'm not crazy. I've been studying the possibility and I think we should give it a go. It's not as easy as that though, is it?"
+    },
+    {
+      "start": 147.22,
+      "end": 183.47,
+      "text": "We'd have to reorganize the whole company. Don't be silly. I don't intend starting next week. We'll have to plan it properly. And of course there'll be a few problems. A few problems? I can see hundreds. For one thing, transport. I have enough trouble delivering bikes to shops only 40 miles away, never mind 5,000 miles. That's what forwarding agents are for."
+    },
+    {
+      "start": 184.3,
+      "end": 229.3,
+      "text": "Questions five to eight are based on the conversation you have just heard. Question five, what does the woman think the man should know? Question six, what does the woman think of Barrett's company? Question seven, what did the woman say about the letter from the tax revenue office? Question eight, what is the man thinking of doing?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "101",
+      "sectionId": "cet6_2017_12_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

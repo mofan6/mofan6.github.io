@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/28af12f75fa1142fa3f8.mp3",
+  "audioSHA256": "2660a624d97f775ee68b51507081c5da1867e2149ce3260fb642a3d075b5c9a4",
+  "duration": 177.545,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:54.667455+00:00",
+  "wordCount": 329,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.81,
+      "text": "Passage 2. For many managers and people who work in leadership positions, dealing with emails is a dilemma. It's likely the unpredictable, uncontrollable, and ongoing nature of day-to-day email in terms of volume, importance, and urgency contributes to their levels of anxiety and to diminished leadership skills. That's because it's not unusual for many leaders to prioritize email management over people management."
+    },
+    {
+      "start": 30.0,
+      "end": 57.87,
+      "text": "An obsession with managing their inbox prevents them from dealing with their employees. As a result, they ignore the issues that might only be mild problems at first until, unfortunately, they inevitably transform into a major problem or crisis by virtue of neglect. As leaders, they are expected to motivate and inspire their team in pursuit of longer-term strategic goals and also"
+    },
+    {
+      "start": 57.87,
+      "end": 86.64,
+      "text": "less ambitiously but more practically, to monitor their daily output, to set clear expectations, and to give regular feedback. When presented with a choice between the appeal of their inbox and other more important activities, many sacrifice the latter. Daily email demands have a negative impact on their goal progress. This is because leaders must divert resources from other tasks to check, filter,"
+    },
+    {
+      "start": 86.64,
+      "end": 114.35,
+      "text": "and respond to emails. The solution is cultivating self-control, which is like a muscle. It can be strengthened or improved over time through exercise. Some suggestions include making space in your diary for the only periods during which you'll be checking emails, setting a timer for yourself so you don't become distracted by your inbox for too long, turning off email alerts so you're not interrupted by them."
+    },
+    {
+      "start": 114.58,
+      "end": 168.02,
+      "text": "Questions 12 to 15 are based on the passage you have just heard. Question 12, what does the speaker say is a common problem with managers? Question 13, what may happen when managers ignore minor problems? Question 14, what are leaders expected to do in pursuing their strategic goals? Question 15, how can a manager best avoid being distracted by email? From the four choices, mark A, B,"
+    },
+    {
+      "start": 168.02,
+      "end": 169.65,
+      "text": "C and D."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "124",
+      "sectionId": "cet6_2022_12_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

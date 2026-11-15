@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "audio": "./data/audio/102a6c995e87a6aece77.mp3",
+  "audioSHA256": "47ee5fbd8a848a375f2eeee0db500655680620fc6449426e33ae3a35335b6215",
+  "duration": 236.997,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:32.384483+00:00",
+  "wordCount": 480,
+  "sourcePreviewMatch": 0.933,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.03,
+      "text": "recording too. The thin, extremely sharp needles didn't hurt at all going in. DR. Gong pierced them into my left arm, around the elbow that had been bothering me. Other needles were slipped into my left wrist and, strangely, into my right arm and then into both my closed eyelids. There wasn't any discomfort, just a mild warming sensation. However, I did begin to wonder what had driven me here."
+    },
+    {
+      "start": 30.19,
+      "end": 59.44,
+      "text": "to the office of DR. James Gong in New York's Chinatown. Then I remembered the torturing pain in that left elbow. Several trips to a hospital and two expensive, uncomfortable medical tests had failed to produce even a diagnosis. Maybe you lean on your left arm too much, the doctor concluded, suggesting I see a bone doctor. During the hours spent waiting in vain to see a bone doctor."
+    },
+    {
+      "start": 59.44,
+      "end": 89.41,
+      "text": "I decided to take another track and try acupuncture. A Chinese-American friend recommended DR. Gong. I took the subway to Gong's second-floor office, marked with a hand-painted sign. DR. Gong speaks English, but not often. Most of my questions to him were greeted with a friendly laugh, but I managed to let him know where my arm hurt. He asked me to go into a room, had me lie down on a bed,"
+    },
+    {
+      "start": 89.41,
+      "end": 119.06,
+      "text": "and went to work. In the next room, I learned a woman dancer was also getting a treatment. As I lay there a while, I drifted into a dreamlike state and fantasized about what she looked like. Acupuncturists today are as likely to be found on Park Avenue as on Mott Street. In all, there are an estimated 10,000 acupuncturists in the country. Nowadays, a lot of medical doctors have learned acupuncture techniques."
+    },
+    {
+      "start": 119.22,
+      "end": 146.58,
+      "text": "so have a number of dentists. Reason? Patient demand. Few, though, can adequately explain how acupuncture works. Acupunctureists may say that the body has more than 800 acupuncture points. A life force called T circulates through the body. Points on the skin are energetically connected to specific organs, body structures, and systems."
+    },
+    {
+      "start": 146.67,
+      "end": 176.78,
+      "text": "Acupuncture points are stimulated to balance the circulation of tea. The truth is, though, acupuncture is at least 2,200 years old. Nobody really knows what's happening, says Paul Zmiewski, a PhD. In Chinese studies who practices acupuncture in Philadelphia. After five treatments, there has been dramatic improvement in my arm, and the pain is a fraction of what it was."
+    },
+    {
+      "start": 176.91,
+      "end": 222.83,
+      "text": "The mainly silent DR. Gong finally even offered a diagnosis for what troubled me. Pinched nerve, he said, there is a growing popularity of acupuncture in the United States, according to the speaker. Questions 19 to 22 are based on the lecture you have just heard. Question 19, what does the speaker find especially strange? Question 20, why did the speaker go see Dr. Gong? Question 21."
+    },
+    {
+      "start": 222.83,
+      "end": 229.04,
+      "text": "What accounts for the growing popularity of acupuncture in the United States, according to the speaker?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "103",
+      "sectionId": "cet6_2018_06_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "105",
+      "sectionId": "cet6_2018_06_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

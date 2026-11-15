@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/3e7a100d41096a675593.mp3",
+  "audioSHA256": "2f537c19fff8356536b6b96e063ee311dcbca8bf419ebbf1663357c01611fa43",
+  "duration": 215.635,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:23.218651+00:00",
+  "wordCount": 466,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.59,
+      "text": "Recording 2. Stereotype may sound like a bad word, but there's nothing bad about it. For one thing, stereotypes are often accurate. When you ask people about their concept of stereotypes, they get it pretty much right. Also, stereotypes are often positive, particularly of groups that we ourselves belong to. Some of the statistical generalizations may be positive, as some groups have reputations for being smart, for being loyal,"
+    },
+    {
+      "start": 30.59,
+      "end": 59.14,
+      "text": "for being brave, for all sorts of things that are not at all negative. And so there's nothing inherently wrong about stereotypes. But there are problems with stereotypes. For one thing, they are reliable insofar as they are based on unbiased samples. But a lot of the information we get about human groups is through biased sources, like how they are represented in the media. And if these sources don't give you an accurate depiction,"
+    },
+    {
+      "start": 59.14,
+      "end": 87.36,
+      "text": "your stereotype won't be accurate. For example, many Jews have been troubled by Shakespeare's depiction of Shylock. If the only Jew you know is Shakespeare's Shylock, it's going to be a very bad impression. So one problem with stereotypes is while we're good at drawing conclusions from them, often our information isn't reliable. A second problem is that stereotypes, regardless of whether or not they're accurate,"
+    },
+    {
+      "start": 87.36,
+      "end": 116.77,
+      "text": "can have a negative effect on the people that they apply to. And this is what psychologist Claude Steele described as stereotype threat. He has a vivid example of this. Here's how to make African Americans do worse on a math test. You have the test and you put on the test that they have to identify their race. The very act of acknowledging that they're African American when given a test ignites in them thoughts of their own stereotype."
+    },
+    {
+      "start": 116.77,
+      "end": 146.35,
+      "text": "which is negative regarding academics, and that makes them do worse. Want to know how to make a woman do worse on a math test? Same thing. Get her to write down her sex. One recent study found a sort of clever twist on this. When Asian American women are given a test and they're asked to mark down their race, they do better than they would otherwise do. They're reminded of a positive stereotype that boosts their morale."
+    },
+    {
+      "start": 146.51,
+      "end": 191.22,
+      "text": "You ask them, on the other hand, to mark down their sex, they do worse because they're reminded of a negative stereotype. That's an example of how stereotypes have a potentially damaging effect on people. Questions 19 to 22 are based on the lecture you have just heard. Question 19. What does the speaker say about stereotypes? Question 20. What leads to the bias of stereotypes? Question 21."
+    },
+    {
+      "start": 191.22,
+      "end": 207.7,
+      "text": "What does the speaker say is a problem with stereotypes? Question 22. What did one recent study find about stereotypes?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "101",
+      "sectionId": "cet6_2017_12_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21,
+        22
+      ]
+    }
+  ]
+}

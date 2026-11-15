@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/d9a399826652361f31ce.mp3",
+  "audioSHA256": "66a73a507bd756cc4af6370a576a28094848eee2309d032c35089d0269805d0a",
+  "duration": 195.274,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:15.925717+00:00",
+  "wordCount": 396,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 32.08,
+      "text": "Conversation 1. Today's special guest is Lord Blackwell, one of our country's most experienced and distinguished career diplomats. Welcome. It's my pleasure. Our audience will be most interested in learning about a career in the Foreign Service. However, before we talk about that, I'd like to ask you about the current developments hitting the news today regarding the Republic of Winopia. What can you tell us?"
+    },
+    {
+      "start": 32.88,
+      "end": 59.5,
+      "text": "I'm afraid I don't know much beyond what we've all seen on the news. It looks like the government of Winopia seems to be undergoing some sort of crisis of legitimacy, and an interim administration has been transitionally established until a head of state is agreed on. But my career work has mostly focused around the continental spheres of Europe and the Americas, and thus, I've never been involved with Winopian relations."
+    },
+    {
+      "start": 60.24,
+      "end": 93.07,
+      "text": "It's for this reason that I don't know anything on this matter beyond what we can all read in the newspapers. Oh, I see. Nevertheless, be rest assured that our export envoys at our consulate there will be closely monitoring the situation, and I expect our bilateral relations with that country will not be affected. So, how does one get a career in foreign relations? There are many different paths one can take. All diplomats have their own story."
+    },
+    {
+      "start": 93.07,
+      "end": 125.22,
+      "text": "But in my case, I got a degree in electrical engineering, followed by six years service in the Air Force. Then I went to law school, and upon obtaining a degree in international law, I joined the diplomatic corps, or I've been for 22 years. What would you say are the key skills one needs for the job? There are so many. Being a hard worker and good student is important. You never stop learning. In addition,"
+    },
+    {
+      "start": 125.22,
+      "end": 170.99,
+      "text": "A diplomat needs to be very articulate in their discourse and rhetoric. Whether it is diffusing attention or enacting policy, people and communication skills are vital. Questions one to four are based on the conversation you have just heard. Question one, what do we learn about the man from the conversation? Question two, what does the man say the government of Winopia is probably undergoing? Question three, according to the man,"
+    },
+    {
+      "start": 170.99,
+      "end": 187.34,
+      "text": "How does one get a career in foreign relations? Question 4. What are the speakers mainly discussed by the end of the conversation?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "142",
+      "sectionId": "cet6_2025_12_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "144",
+      "sectionId": "cet6_2025_12_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/7deb387e147698636523.mp3",
+  "audioSHA256": "f5f3db63d5078257b32888b67d0292af183fa23190e8f8d694b1e1413ac6e7c4",
+  "duration": 163.69,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:44.889341+00:00",
+  "wordCount": 304,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.51,
+      "text": "You may have seen advertisements trumpeting methods of changing a habit that require absolutely no willpower whatsoever. But can you really change a bad habit or create a good one without willpower? To answer this question we first have to ask, what is willpower? Most people sadly think of it only as the ability to clench their teeth and resist attractive temptations. In this view, willpower means self-denial and no fun."
+    },
+    {
+      "start": 30.64,
+      "end": 60.27,
+      "text": "No wonder people hope to make changes without it. I define willpower as using only the thought of your motivators to control your actions. Let's say your motivators are prevent diabetes and reach a healthy weight. So if you are at the all you can eat buffet, you think about your motivator, avoid diabetes through weight loss, and you take small portions and avoid the dessert table. So amazingly enough, willpower begins with a thought."
+    },
+    {
+      "start": 60.27,
+      "end": 90.35,
+      "text": "A bright idea, some way to improve your life or contribute to others. This bright idea is your motivator. Dr. Walter Mischel, an expert on willpower skills, uses the expressive term, a burning goal. Whether you call it a motivator, a burning goal, or a bright idea, this idea is the force behind your willpower. What sort of bright ideas motivators make for effective willpower? In fact,"
+    },
+    {
+      "start": 90.35,
+      "end": 126.98,
+      "text": "Any goal that you value strongly counts. The list may include good health, self-respect, a better future for your family, personal mission, and being a role model for your child. All these can certainly drive a positive change. Questions 12 to 15 are based on the passage you have just heard. Question 12. What methods do some advertisements trumpet about changing a habit? Question 13."
+    },
+    {
+      "start": 126.98,
+      "end": 155.73,
+      "text": "What does the speaker define willpower as? Question 14. What may sound amazing enough as regards willpower? Question 15. What does the speaker say may make for effective willpower?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "145",
+      "sectionId": "cet6_2026_06_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

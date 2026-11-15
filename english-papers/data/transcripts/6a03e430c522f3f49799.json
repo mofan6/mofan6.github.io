@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/6a03e430c522f3f49799.mp3",
+  "audioSHA256": "515752db70c7e49c6354f4cf01bc1d8cb4207b5f7a690736ffbc9c5c127886c6",
+  "duration": 216.435,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:51.609214+00:00",
+  "wordCount": 381,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.88,
+      "text": "Conversation 1. Welcome to Workplace. And in today's program, we're looking at the results of two recently published surveys, which both deal with the same topic, happiness at work. John, tell us about the first survey. Well, this was done by a human resources consultancy who interviewed more than 1,000 workers and established a top 10 of the factors which make people happy at work."
+    },
+    {
+      "start": 29.65,
+      "end": 61.04,
+      "text": "The most important factor for the majority of the people interviewed was having friendly, supportive colleagues. In fact, 73% of people interviewed put their relationship with colleagues as the key factor contributing to happiness at work, which is a very high percentage. The second most important factor was having work that is enjoyable. The two least important factors were having one's achievements recognized and, rather surprisingly,"
+    },
+    {
+      "start": 61.04,
+      "end": 94.83,
+      "text": "earning a competitive salary. So, were not mainly motivated by money? Apparently not. Any other interesting information in the survey? Yes. For example, 25% of the working people interviewed described themselves as very happy at work. However, 20% of employees described themselves as being unhappy. That's quite a lot of unhappy people at work every day."
+    },
+    {
+      "start": 95.6,
+      "end": 124.34,
+      "text": "It is, isn't it? And there were several more interesting conclusions revealed by the survey. First of all, small is beautiful. People definitely prefer working for smaller organizations or companies with less than 100 staff. We also find out that, generally speaking, women were happier in their work than men. Yes, we are, aren't we?"
+    },
+    {
+      "start": 125.17,
+      "end": 157.1,
+      "text": "And workers on part-time contracts, who only work four or five hours a day, are happier than those who work full-time. The researchers concluded that this is probably due to a better work-life balance. Are bosses happier than their employees? Yes, perhaps not surprisingly. The higher people go in a company, the happier they are. So senior managers enjoy their jobs more than people working under them."
+    },
+    {
+      "start": 157.9,
+      "end": 208.46,
+      "text": "Questions one to four are based on the conversation you have just heard. Question one, what is the number one factor that made employees happy according to the survey? Question two, what is the percentage of the people surveyed who felt unhappy at work? Question three, what kind of companies are popular with employees? Question four, what is the possible reason for people on part-time contracts to be happier?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "97",
+      "sectionId": "cet6_2017_06_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

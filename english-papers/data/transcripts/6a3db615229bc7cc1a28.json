@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/6a3db615229bc7cc1a28.mp3",
+  "audioSHA256": "5360d8957bf7eb66610b6320e77fa455848f8bf0f93a4f20957bf0d0db8834cf",
+  "duration": 209.804,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:27.362397+00:00",
+  "wordCount": 360,
+  "sourcePreviewMatch": 0.818,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 38.51,
+      "text": "Hello. I wish to buy a bottle of wine. Hi. Yes. What kind of wine would you like? I don't know. Sorry. I don't know much about wine. That's no problem at all. What's the occasion and how much would you like to spend? It's for my boss. It's his birthday. I know he likes wine, but I don't know what type."
+    },
+    {
+      "start": 39.31,
+      "end": 72.18,
+      "text": "I also do not want anything too expensive. Maybe mid-range. How much would you say is a mid-range bottle of wine, approximately? Well, it varies greatly. Our lowest prices are around $6 a bottle, but those are table wines. They are not very special, and I would not suggest them as a gift. On the other end, our most expensive bottles are over $150."
+    },
+    {
+      "start": 72.94,
+      "end": 108.08,
+      "text": "If you are looking for something priced in the middle, I would say anything between $30 and $60 would make a decent gift. How does that sound? Hmm. Yeah. I guess something in the vicinity of $30 or $40 would be good. Which type would you recommend? I would say the safest option is always a red wine. They are generally more popular than whites and can usually be paired with food more easily."
+    },
+    {
+      "start": 108.88,
+      "end": 139.78,
+      "text": "Our specialty here are Italian wines, and these tend to be fruity with medium acidity. This one here is a Chianti, which is perhaps Italy's most famous type of red wine. Alternatively, you may wish to try and surprise your boss with something less common, such as the Cinfandel. The grapes are originally native to Croatia, but this winery is in eastern Italy, and it has a more spicy and peppery flavor. So,"
+    },
+    {
+      "start": 139.78,
+      "end": 186.64,
+      "text": "To summarize, the Chianti is more classical and the Zinfandel more exciting. Both are similarly priced at just under $40. I will go with Chianti then. Thanks. Questions five to eight are based on the conversation you have just heard. Question five. What does the woman think of table wines? Question six. What is the price range of wine the man will consider? Question seven."
+    },
+    {
+      "start": 186.64,
+      "end": 201.84,
+      "text": "Why does the woman recommend red wines? Question 8. What do we learn about the wine the man finally bought?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "103",
+      "sectionId": "cet6_2018_06_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "105",
+      "sectionId": "cet6_2018_06_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

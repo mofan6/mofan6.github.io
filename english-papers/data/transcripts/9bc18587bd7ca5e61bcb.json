@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/9bc18587bd7ca5e61bcb.mp3",
+  "audioSHA256": "111ba1c180ffea4169551eef8eaf3f570f2ba5acc1724e3a33a47739f0138447",
+  "duration": 222.869,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:26.158254+00:00",
+  "wordCount": 374,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 38.32,
+      "text": "Conversation 1. What's all that? Are you going to make a salad? No, I'm going to make a gazpacho. What's that? Gazpacho is a cold soup from Spain. It's mostly vegetables. I guess you could call it a liquid salad. Cold soup? Sounds weird. It's delicious, trust me. I tried it for the first time during my summer vacation in Spain. You see."
+    },
+    {
+      "start": 38.32,
+      "end": 72.46,
+      "text": "In the south of Spain, it gets very hot in the summer, up to 40 degrees Celsius. So a cold gazpacho is very refreshing. The main ingredients are tomato, cucumber, bell peppers, olive oil and stale bread. Stale bread? Surely you mean bread for dipping into the soup? No, bread is crushed and blended in like everything else. It adds texture and thickness to the soup."
+    },
+    {
+      "start": 73.2,
+      "end": 112.08,
+      "text": "And is it healthy? Sure. As I said earlier, it's mostly vegetables. You can also add different things if you like, such as hard-boiled egg or cured ham. Cured ham? What's that? That's another Spanish delicacy. Have you never heard of it? It's quite famous. No. Is it good, too? Oh, yeah, definitely. It's amazing."
+    },
+    {
+      "start": 112.85,
+      "end": 144.18,
+      "text": "It's a little dry and salty and it's very expensive because it comes from a special type of pig that only eats a special type of food. The ham is covered in salt to dry and preserve it and left to hang for up to two years. It has a very distinct flavor. Hmm. Sounds interesting. Where can I find some? It used to be difficult to get Spanish produce here, but it's now a lot more common."
+    },
+    {
+      "start": 144.98,
+      "end": 178.74,
+      "text": "Most large supermarket chains have cured ham in little packets, but in Spain you can buy a whole leg. A whole pig leg? Why would anybody want so much ham? In Spain, many people buy a whole leg for special group events such as Christmas. They cut it themselves into very thin slices with a long flat knife. Questions 1 to 4 are based on the conversation you have just heard."
+    },
+    {
+      "start": 186.48,
+      "end": 214.93,
+      "text": "Question two, for what purpose is stale bread mixed into gazpacho? Question three, why does the woman think gazpacho is healthy? Question four, what does the woman say about cured ham?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "103",
+      "sectionId": "cet6_2018_06_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "105",
+      "sectionId": "cet6_2018_06_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

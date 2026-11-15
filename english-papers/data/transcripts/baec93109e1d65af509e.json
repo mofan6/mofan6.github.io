@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "audio": "./data/audio/baec93109e1d65af509e.mp3",
+  "audioSHA256": "fd88896dd92dbd1ca43a3ac6912a992e5b464e2cabc3e91390021f4f4ae18e62",
+  "duration": 223.267,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:03.176242+00:00",
+  "wordCount": 464,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.78,
+      "text": "Recording one. Recent studies show that self-control and persistence increase academic outcomes independent of IQ. Even our personal beliefs about effort can affect academic outcomes. Children who think effort leads to achievement outperform those who believe ability is a fixed trait. Given the link between persistence and academic success, decisions about effort are particularly important in childhood."
+    },
+    {
+      "start": 29.87,
+      "end": 59.44,
+      "text": "Yet, relatively little research has explored how young children learn what's worth the effort. We all know that infants are keen observers of the social world. But they're not just idly watching. They are tiny learning machines. They can generalize such abstract concepts as causal relationships and social roles from just a few examples. Even a 15-month-old infant can outperform a high-level computer in such tasks."
+    },
+    {
+      "start": 59.6,
+      "end": 88.26,
+      "text": "Could infants also make broad, generalizable inferences from a few examples when it comes to effort? If so, then maybe persistence isn't simply a character trait. Maybe it's flexible and adaptable based on social context. To explore this question, we showed 15-month-old babies one of two things. An experimenter working hard to achieve two different goals, or an experimenter"
+    },
+    {
+      "start": 88.26,
+      "end": 114.93,
+      "text": "who effortlessly reached each goal. Then we introduced the baby to a novel music toy that seemed as if it could be activated by pushing a big button on top. The button could be pressed down but didn't actually activate anything. Out of sight of babies, we turned on the music toy with a hidden button so that they heard the toy making music. We gave the babies the music toy and left the room."
+    },
+    {
+      "start": 115.02,
+      "end": 143.18,
+      "text": "Then analysts, who didn't know which condition each baby was in, watched videotapes of the experiment and counted how many times babies tried to activate the toy by pressing the button. Across one study and a pre-registered duplication, babies who had seen an adult persist and succeed pushed the button about twice as many times as those who saw an adult effortlessly succeed. In other words,"
+    },
+    {
+      "start": 143.18,
+      "end": 169.18,
+      "text": "Babies learned that effort was valuable after watching just two examples of an adult working hard and succeeding. Part of what's exciting about this finding is that the babies didn't just imitate the adult's actions. Instead, they generalized the value of effort to a novel task. The experimenter never demonstrated pushing a button or trying to make music. Instead,"
+    },
+    {
+      "start": 169.18,
+      "end": 213.57,
+      "text": "The babies learned from different examples of effortful actions that the new toy probably also required persistence. Question 16 to 18 are based on the lecture you have just heard. Question 16. What does the speaker say even our personal beliefs about effort can do? Question 17. How did the researchers turn on the music toy in their experiment? Question 18. What could the infants do in the experiment?"
+    },
+    {
+      "start": 213.57,
+      "end": 215.31,
+      "text": "according to the speaker."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "139",
+      "sectionId": "cet6_2025_06_1_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "141",
+      "sectionId": "cet6_2025_06_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

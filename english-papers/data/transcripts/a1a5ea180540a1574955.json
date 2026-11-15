@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "audio": "./data/audio/a1a5ea180540a1574955.mp3",
+  "audioSHA256": "4df6eb299ae7f7087ec94ce44cf3544b92304ddaf2b1ddc1dd3ee2dcf4277595",
+  "duration": 156.819,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:09.760461+00:00",
+  "wordCount": 314,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.06,
+      "text": "Passage one. Do you ever have the annoying feeling that you don't have time to really think anymore? You're not alone. A variety of factors have conspired to rob us of time for reflection about ourselves and our lives. Today, our preoccupied minds are rarely silent. The average person receives hundreds of texts and voice messages a day. And holidays for many of us."
+    },
+    {
+      "start": 27.06,
+      "end": 57.23,
+      "text": "are action-packed weeks more likely full of family activities than opportunities for tranquility and contemplation. Regular reflection, however, underlies all great professionals. It's a prerequisite for you to recharge your mental batteries, see things in a new light, and tap into your creativity. Almost all of the great advisors that I have studied have found ways to get away from it all and contemplate their life and work."
+    },
+    {
+      "start": 57.46,
+      "end": 87.47,
+      "text": "Some researchers in the field of creativity, in fact, believe that insight occurs during the reflection and relaxation that follows a period of intense activity. Schedule time for reflection about your work or a particular project you're engaged in. I usually block out half an hour. Don't answer the phone. Push your papers to the side. Sketch. Make lists. Draw mind maps of ideas that come to you."
+    },
+    {
+      "start": 87.6,
+      "end": 117.07,
+      "text": "At the end, write down any emerging ideas. When you're alone, stop worrying and think. A lot of our downtime is spent worrying about troublesome things in our lives or fantasizing about how we'd like our lives to be. Revisit things during moments of relaxation after a period of intense work. This is when we are the most creative. Questions 9 to 11 are based on the passage you have just heard."
+    },
+    {
+      "start": 117.23,
+      "end": 148.88,
+      "text": "Question 9. What do we learn about the feeling that one doesn't have time to think anymore? Question 10. What trait do all great professionals share? Question 11. What do some researchers believe is conducive to creative ideas?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "127",
+      "sectionId": "cet6_2023_06_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

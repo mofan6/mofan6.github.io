@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/717fc9ca609238d1d982.mp3",
+  "audioSHA256": "0c3038600322759b4e2c932206580ad419a58244ee1fba4563383e10901982df",
+  "duration": 198.315,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:18.556757+00:00",
+  "wordCount": 296,
+  "sourcePreviewMatch": 0.941,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 35.6,
+      "text": "conversation to. How did it go at the bank this morning? Not well. My proposal was rejected. Really? But why? Bunch of reasons. For starters, they said my credit history was not good enough. Did they say how you could improve that? Yes. They said that after five more years of paying my mortgage, then I would become a more viable candidate for a business loan."
+    },
+    {
+      "start": 36.37,
+      "end": 68.43,
+      "text": "But right now, it's too risky for them to lend me money. They fear I will default on any business loan I'm given. Well, that doesn't sound fair. Your business idea is amazing. Did you show them your business plan? What did they say? They didn't really articulate any position regarding the actual business plan. They simply looked at my credit history and determined it was not good enough."
+    },
+    {
+      "start": 69.23,
+      "end": 102.16,
+      "text": "They said the bank has strict guidelines and requirements as to who they can lend money to. And I simply don't meet their financial threshold. Why haven't you asked for a smaller amount? Maybe you could gather capital from other sources. Smaller loans for more lenders? You don't get it. It doesn't matter the size of the loan I ask for. Or the type of business I propose. That's all inconsequential."
+    },
+    {
+      "start": 102.96,
+      "end": 135.68,
+      "text": "I see now. Well,"
+    },
+    {
+      "start": 135.68,
+      "end": 190.38,
+      "text": "It's a huge pity that they rejected your request, but don't lose hope. I still think that your idea is great and that you would turn it into a phenomenal success. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What did the woman do this morning? Question 6. Why was the woman's proposal rejected? Question 7. What is the woman planning to do? Question 8. What does the man suggest the woman do?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "110",
+      "sectionId": "cet6_2019_12_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "111",
+      "sectionId": "cet6_2019_12_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

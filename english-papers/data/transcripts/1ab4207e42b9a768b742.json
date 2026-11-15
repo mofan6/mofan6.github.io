@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/1ab4207e42b9a768b742.mp3",
+  "audioSHA256": "81dfa122ab221ebc91c29db6e29ee5dbef4d7927b764f9ebdadc066f91053160",
+  "duration": 216.012,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:59.678316+00:00",
+  "wordCount": 382,
+  "sourcePreviewMatch": 0.895,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 32.4,
+      "text": "Have you given more thought to studying law? I've been thinking about it a lot, yes. In fact, this is why I wish to speak to you. I wanted to hear more about what it's like. A career in law is a beautiful thing in my opinion. Many people will say it's a boring field, but I disagree. The thing is, there are many different branches of law and many different jobs."
+    },
+    {
+      "start": 33.17,
+      "end": 68.66,
+      "text": "You are involved with buildings and construction, right? Correct. I'm a solicitor specializing in real estate. Most of my work involves mediating land disputes. Do you mind giving me an example? Sure. So, in many cases, I am employed to arbitrate between two clashing parties. Let's say, for example, there are two landowners who are in a thorny disagreement about something, like the borders of their adjacent plots."
+    },
+    {
+      "start": 69.52,
+      "end": 104.11,
+      "text": "Someone may employ me to break the deadlock and resolve the dispute. Often, my work involves negotiating agreements. Plain and simple. So, you are saying that a lot of what you do is fix people's legal issues. Like, you try to find a solution that benefits everyone, and that prevents a problem from escalating. Exactly. Well put. You need to remember that courts, like all bureaucracies really..."
+    },
+    {
+      "start": 104.11,
+      "end": 137.46,
+      "text": "can be very messy, frustrating and expensive. For this reason, it's usually better to resolve problems outside of court whenever possible. I see. So, besides knowing the law inside out, you need good people skills, right? Of course. Any job that involves people requires good interpersonal skills, and any law professional needs to be very eloquent at articulating their argument. Right."
+    },
+    {
+      "start": 138.35,
+      "end": 180.14,
+      "text": "So, I've been thinking about studying criminal law. I think it sounds very interesting. Yes. I'd say there's more money in property law, but the stakes are higher in criminal law. I can see how you would find it more interesting. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What will many people say about a career in law? Question 6. What does the man say most of his work involves?"
+    },
+    {
+      "start": 187.98,
+      "end": 208.05,
+      "text": "Question 7. Why does the man say it's usually better to resolve problems outside of court whenever possible? Question 8. What does the man think is required of any law professional?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "139",
+      "sectionId": "cet6_2025_06_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "141",
+      "sectionId": "cet6_2025_06_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

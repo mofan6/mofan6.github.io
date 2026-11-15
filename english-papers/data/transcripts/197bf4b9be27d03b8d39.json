@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/197bf4b9be27d03b8d39.mp3",
+  "audioSHA256": "a3eed5e87335e76dd129cdde3beda6dc477698742df94f229bcca980a4df63ee",
+  "duration": 214.732,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:44.145061+00:00",
+  "wordCount": 395,
+  "sourcePreviewMatch": 0.947,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 34.32,
+      "text": "conversation to. How do you feel about the future of artificial intelligence? Personally, I feel quite optimistic about it. A.I. I'm not so optimistic, actually. In fact, it's something we should be concerned about. Well, it will help us humans understand ourselves better. And when we have a better understanding of ourselves, we can improve the world. Well, one thing is for sure."
+    },
+    {
+      "start": 35.15,
+      "end": 69.07,
+      "text": "Technology is evolving faster than our ability to understand it. And in the future, AI will make jobs kind of pointless. I think artificial intelligence will actually help create new kinds of jobs, which would require less of our time, and allow us to be centered on creative tasks. I doubt that very much. Probably the last job that will remain will be writing AI software. And then eventually, AI will just write its own software."
+    },
+    {
+      "start": 69.9,
+      "end": 104.18,
+      "text": "At that time, we are going to have a lot of jobs which nobody will want to do. So we'll need artificial intelligence for the robots to take care of the old guys like us. I don't know. There's a risk that human civilization could be replaced by a superior type of digital life. AI will be able to completely simulate a person in every way possible. In fact, some people think we're in a simulation right now. That's impossible."
+    },
+    {
+      "start": 105.01,
+      "end": 137.55,
+      "text": "Humans can't even make a mosquito. Computers only have chips. People have brains, and that's where the wisdom comes from. Once it's fully developed, AI will become tired of trying to communicate with humans, as we would be much slower thinkers in comparison. I'm not so sure. A computer is a computer, and a computer is just a toy. Computers can easily communicate incredibly fast."
+    },
+    {
+      "start": 138.38,
+      "end": 179.25,
+      "text": "So the computer will just get impatient talking to humans. It'll be barely getting any information out. Well, I believe there's a benevolent future with AI. I also think you watch too many science fiction films. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What do we learn about the speakers from the conversation? Question 6. What will new kinds of jobs be like, according to the woman?"
+    },
+    {
+      "start": 187.12,
+      "end": 206.8,
+      "text": "Question 7. What is the risk the man anticipates? Question 8. What is the man's concern about AI technology? In this section, you'll hear two passages."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "112",
+      "sectionId": "cet6_2020_12_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "114",
+      "sectionId": "cet6_2020_12_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

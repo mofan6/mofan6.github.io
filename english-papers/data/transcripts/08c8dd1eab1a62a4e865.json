@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/08c8dd1eab1a62a4e865.mp3",
+  "audioSHA256": "4a4cfd3d32dd0e008a582e803f86c772b81d0a10a4868969fd5afe8f474c28db",
+  "duration": 205.658,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:04.569751+00:00",
+  "wordCount": 460,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.2,
+      "text": "Recording one. If you visit the Great Smoky Mountains National Park, chances are you will remember the roadside or campground bears above all else. Bears are the most popular animals in a number of our national parks. In these mountains, where the population of bears runs into the hundreds, opportunities to observe these large wild animals are plentiful during the summer."
+    },
+    {
+      "start": 25.42,
+      "end": 54.64,
+      "text": "Since national parks are wildlife sanctuaries where no disturbance of the native animals is allowed, years of protection have served to break down the wild bear's fear of humans. Now, instead of depending on their own resources for a living, many bears patrol park roads and campgrounds. They give the garbage cans a frequent going over, an occasional offer of food from a park visitor, and a legal and dangerous practice."
+    },
+    {
+      "start": 54.64,
+      "end": 84.21,
+      "text": "makes beggars of them. Bears are very often hungry, and since they will feed on almost any kind of plant or animal, garbage is quite acceptable. Feeding them, however, represents misguided kindness because the bears come to expect such generosity from everyone and, consequently, trouble could lie ahead. Park rules prohibit the feeding of bears. Violators are arrested. Every year"
+    },
+    {
+      "start": 84.21,
+      "end": 113.2,
+      "text": "Doctors who have offices near the park treat a number of cases of bear bites and bear scratches. Some of the accidents have come about in strange ways. One man was in the process of feeding two small cubs when the mother bear appeared and insisted upon having some of the food. Shoving the big bear aside with one hand, the man continued feeding the cubs when suddenly he was struck a fierce blow in the face. A bear"
+    },
+    {
+      "start": 113.2,
+      "end": 140.94,
+      "text": "prompted by the food that a lady kept offering to him, entered the car where the generous person was sitting. Her efforts to push the bear out of the car resulted in injuries. A man required medical attention after he applied a lighted cigarette to a bear's nose. Another man tried to boost a bear into the front seat of his car so that he might take a picture of a bear sitting beside his wife who was behind the wheel."
+    },
+    {
+      "start": 141.1,
+      "end": 178.26,
+      "text": "Because bears prefer roads and campgrounds, the possibility of a hiker meeting up with a bear along park trails is small. But there's always that chance, for a bear seems to know if you are carrying a lunch or a candy bar. He may even insist on taking it. Questions 16 to 18 are based on the lecture you have just heard. Question 16. What does the speaker say about the bears in national parks now? Question 17."
+    },
+    {
+      "start": 178.26,
+      "end": 197.71,
+      "text": "What does the speaker say about visitors feeding bears in national parks? Question 18. What is the speaker's advice to people who carry some food while hiking on a park trail?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "125",
+      "sectionId": "cet6_2022_12_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "126",
+      "sectionId": "cet6_2022_12_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

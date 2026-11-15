@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/c0013bd2dfb73002b9b1.mp3",
+  "audioSHA256": "c1ad64ced881f9f938d48a30219c37e7e12626476809b2dde55277b0126dcfdb",
+  "duration": 214.963,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:05.858430+00:00",
+  "wordCount": 450,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.29,
+      "text": "Recording 2. Why do we form opinions or attitudes about someone or something without really knowing much about them? Just hearing something good or bad about a person, a place or thing can influence our opinions positively or negatively. But letting the opinions of another person determine what our opinions will be is dangerous. Forming opinions about someone or something before really knowing them well is called prejudice."
+    },
+    {
+      "start": 30.29,
+      "end": 59.74,
+      "text": "means before and Judas refers to judgment. Hence, prejudice means to judge before having adequate knowledge. We can be prejudiced toward or against someone or something. In either case, we are only allowing ourselves to see half of the picture. Very few people or things in this world are all good or all bad. Prejudiced attitudes are usually based on myths, half-truths, or incorrect information."
+    },
+    {
+      "start": 59.74,
+      "end": 85.97,
+      "text": "and they are dangerous because they can keep us from learning the truth about someone or something. People form prejudices against others for many reasons. Differences in their race, religion, gender, or occupation. Prejudices keep people apart. They keep us from really knowing and understanding each other. We should feel proud of who we are and the group of people we represent."
+    },
+    {
+      "start": 86.1,
+      "end": 112.85,
+      "text": "If feelings of pride begin to turn to feelings of superiority when we think that our group or our beliefs are better than those around us, however, then we begin to develop prejudiced attitudes that can be harmful. For example, the prejudiced attitudes of one group may keep another group from attending certain schools, from living in any neighborhood they want, or from getting a job or a promotion."
+    },
+    {
+      "start": 112.94,
+      "end": 143.09,
+      "text": "Extreme feelings of prejudice have caused the deaths of innocent people. We are responsible for our own thoughts and opinions. When we let someone else tell us what to think about someone or something, we are giving up some control of our own lives. Before you form an attitude or opinion, find out for yourself about the person or the thing in question. Sometimes we don't realize that we hold prejudiced attitudes toward or against someone or something."
+    },
+    {
+      "start": 143.25,
+      "end": 170.8,
+      "text": "We need to carefully examine our lives and our fears and to ask ourselves whether our attitudes come from our personal knowledge and experience or from rumors and fear of the unknown. The good news about prejudice is that we are not born with it. Prejudiced attitudes and opinions develop over time. But with education and knowledge, we can replace our prejudices with cooperation and understanding."
+    },
+    {
+      "start": 170.99,
+      "end": 207.02,
+      "text": "Questions 19 to 22 are based on the lecture you have just heard. Question 19. What does the speaker say about prejudice? Question 20. Why does the speaker say prejudiced attitudes are dangerous? Question 21. When does the speaker say we begin to develop prejudiced attitudes?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "125",
+      "sectionId": "cet6_2022_12_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "126",
+      "sectionId": "cet6_2022_12_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

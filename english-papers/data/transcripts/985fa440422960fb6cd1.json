@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/985fa440422960fb6cd1.mp3",
+  "audioSHA256": "ef3fa04b803ca861b76278ef109e37f8aa2365a4dee84a341f4b5e69967df152",
+  "duration": 173.202,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:08.260321+00:00",
+  "wordCount": 343,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 32.86,
+      "text": "Conversation 1. And now, for the lighter side of the news, Europe is setting an example for the rest of the world when it comes to food waste. That's right, John. This week, the Italian government passed legislation that aimed to dramatically reduce the amount of food wasted in the country. New laws have been put into place that will make it easier for farms and supermarkets to donate unsold foods to those who are in need. Yes, and in addition to this,"
+    },
+    {
+      "start": 32.86,
+      "end": 54.96,
+      "text": "businesses will now be rewarded for successful efforts to cut food waste. Italy is not the only country to focus on reducing food waste. Just earlier this year, the European Parliament voted in favor of legislation that would stop grocery giants from unfair trading practices that result in overproduction, thus creating waste."
+    },
+    {
+      "start": 55.76,
+      "end": 85.49,
+      "text": "In France, the government has banned supermarkets from throwing away edible foods and imposed harsh penalties on businesses that fail to comply with the regulations. While there is still much progress to be made, other countries could learn a thing or two from the example set by France and Italy. In the United States, up to 40% of all food goes uneaten, despite the fact that one in seven American households lacks regular access to good food."
+    },
+    {
+      "start": 86.26,
+      "end": 117.42,
+      "text": "One major cause of this problem is the confusion over food expiration labels, which are currently not regulated by the government. All this could change soon. This wave of new laws in Europe will definitely put more pressure on lawmakers to reduce food waste here. We turn now to a spokesperson from Harvard University's Food Law and Policy Clinic for more on this story. And now, let's welcome Professor Edward Baker to speak to us."
+    },
+    {
+      "start": 118.19,
+      "end": 165.23,
+      "text": "Questions 1 to 4 are based on the conversation you have just heard. Question 1. What does the woman say about the new laws in Italy? Question 2. What did the European Parliament do to reduce food waste? Question 3. What has the French government done recently? Question 4. What is the major cause of food waste in the United States?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "100",
+      "sectionId": "cet6_2017_12_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "102",
+      "sectionId": "cet6_2017_12_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

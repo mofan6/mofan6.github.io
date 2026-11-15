@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/1f051a605dc3d971248a.mp3",
+  "audioSHA256": "788cc48411adc31bd69efba38108b703f4b964f6e986dc2801f4d1435bb30eda",
+  "duration": 207.611,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:21.904346+00:00",
+  "wordCount": 449,
+  "sourcePreviewMatch": 0.974,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.05,
+      "text": "recording one. When purchasing life insurance, there are many important factors to consider. One should buy the policies that give the most protection at the least cost, ensure the right family members, and consider the family's financial needs. It is important to buy the insurance from companies that are financially sound and that are represented by honest, well-trained agents. At various stages in a person's life,"
+    },
+    {
+      "start": 28.05,
+      "end": 56.75,
+      "text": "Different kinds of life insurance are needed for particular situations Jerry is single and has no dependents Probably the only life insurance he needs is enough to cover his debts and burial expenses Insurance can be purchased at a lower rate during the young years But by buying while young the premiums are paid in for a longer period of time In the end the amount paid for premiums is about the same"
+    },
+    {
+      "start": 56.88,
+      "end": 87.25,
+      "text": "A person shouldn't buy insurance protection that really isn't necessary. Suppose that Jerry marries Jeanette, who is a college graduate and is working. Perhaps enough insurance would be needed to cover their debts and burial expenses. Now, Jeanette has quit work and their first child is on the way. They have purchased a home with a small down payment and a 30-year mortgage. The situation regarding life insurance takes on a different look."
+    },
+    {
+      "start": 87.38,
+      "end": 113.04,
+      "text": "There are dependents who need financial protection. How much insurance is needed? As the family increases in size, it is essential to add more insurance on the breadwinner to protect the dependents. When the children are young and depend upon the family for financial needs, families with modest incomes have difficulty providing enough life insurance to protect the mother and the children."
+    },
+    {
+      "start": 113.23,
+      "end": 139.97,
+      "text": "Families with modest incomes should ensure the breadwinner or breadwinners first. When considering the amount of insurance for the mother with dependent children, substitute child care is a need that should be planned for until the children can care for themselves. The death of a small child would have no effect upon the income of the family. Perhaps a policy to meet funeral expenses would be sufficient for the young child."
+    },
+    {
+      "start": 139.97,
+      "end": 170.34,
+      "text": "although most people do not take out insurance on their young children. As the children become financially independent of the family, the emphasis on family financial security will shift from protection to saving for the retirement years. Every family situation is different, but it is important that each family give adequate thought to planning its financial future. Questions 16 to 18 are based on the lecture you have just heard."
+    },
+    {
+      "start": 170.34,
+      "end": 199.66,
+      "text": "What life insurance should a single person buy according to the speaker? Question 17. What should people do as their family increases in size? Question 18. When should one change their life insurance?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "101",
+      "sectionId": "cet6_2017_12_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

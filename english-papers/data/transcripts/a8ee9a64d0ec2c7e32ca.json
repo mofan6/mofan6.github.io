@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/a8ee9a64d0ec2c7e32ca.mp3",
+  "audioSHA256": "b1bdf52675c74ff555685fc7a29fbcb74257e6e4819cf5856bc60dcd64a7f3bb",
+  "duration": 224.002,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:31.801829+00:00",
+  "wordCount": 475,
+  "sourcePreviewMatch": 0.973,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.83,
+      "text": "recording too. Emotions are an essential and inseparable part of our consciousness. They are part of a built-in mechanism which allows us to cope with the ups and downs of our lives, both physically and mentally. When we hide our emotions and our true feelings, we stop being genuine, spontaneous, and authentic in our relationships. When we put on cultivated and polished faces in the company of others,"
+    },
+    {
+      "start": 28.83,
+      "end": 57.49,
+      "text": "we stop being true to ourselves. Socially, it may be a good tactic to hide our true emotions, but morally it is also a breach of faith and trust. Although humans are more advanced and intelligent, animals are more genuine and authentic in their behavior and responses than human beings. The more educated we are, the less transparent and reliable we become. We are drawn to our pets"
+    },
+    {
+      "start": 57.49,
+      "end": 88.08,
+      "text": "because pets do not lie. One of the first steps in dealing with emotions such as anger or fear is to acknowledge them as normal and human. There is nothing sinful or immoral about being emotional unless your emotions make you inhuman, insensitive and cruel to others. Feelings of guilt associated with emotions are more devastating and damaging than the experience of emotion itself. So when you deal with the problem of emotions,"
+    },
+    {
+      "start": 88.08,
+      "end": 115.22,
+      "text": "you should learn not only how to control them, but also how to accept them and manage the guilt and anguish arising from them. Our brains are made up of a primitive inner core and a more evolved and rational outer core. Most of the time, the rational part of the mind controls the information coming from the primitive core and makes its own decisions as to what to do and how to respond. However,"
+    },
+    {
+      "start": 115.22,
+      "end": 145.22,
+      "text": "During critical situations, especially when a threat is perceived, the outer core loses control and fails to regulate the impulses and instinctive responses coming from the primitive brain. As a result, we let disturbing thoughts and emotions arise in our consciousness and surrender to our primitive behavior. In times of emotional turmoil, remember that emotions arise because your senses are wired to the primitive part of your mind."
+    },
+    {
+      "start": 145.22,
+      "end": 175.68,
+      "text": "which is self-regulated, autonomous, and spontaneous. Your rational mind does not always deal with the messages coming from it effectively. These messages are part of your survival mechanism and should not be stifled simply because emotions are unhealthy and betray your weaknesses. When emotions arise, instead of stifling them, pay attention to them and try to understand the messages they are trying to deliver. This way,"
+    },
+    {
+      "start": 175.68,
+      "end": 216.05,
+      "text": "You make use of your emotions without losing your balance and inner stability. Questions 19 to 22 are based on the lecture you have just heard. Question 19. What does the speaker say about hiding one's emotions? Question 20. What should we do first in dealing with emotions? Question 21. What are we advised to do when emotions arise?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "118",
+      "sectionId": "cet6_2021_12_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

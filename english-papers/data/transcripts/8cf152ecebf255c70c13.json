@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/8cf152ecebf255c70c13.mp3",
+  "audioSHA256": "210a62333077879919e05a723248a05c0834e0c8a93018721f0a63189cf63b19",
+  "duration": 193.691,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:00.044196+00:00",
+  "wordCount": 383,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 32.5,
+      "text": "Conversation 1. Wow, I would give anything to be more like Audrey Hepburn. I never really understood why so many girls were such big fans of her. I mean, I've seen the famous films, Roman Holiday, Breakfast at Tiffany's, and a few others, but I still don't fully get it. Was she that great of an actress? Well, for me, my adoration goes beyond her movies. She had such a classic elegance about her."
+    },
+    {
+      "start": 33.36,
+      "end": 65.9,
+      "text": "She was always so poised, in part because she spent years training as a ballet dancer before becoming an actress. Why didn't she stick to dancing as a career? It seems it was fate. She suffered from inadequate nutrition during the war, and therefore a career as a professional dancer would have been too demanding on her body. So she focused on acting instead. Roman Holiday was her first big break which made her a star."
+    },
+    {
+      "start": 66.7,
+      "end": 99.58,
+      "text": "Was that the film that opened with her shopping for jewelry in New York City? You know, the scene she was wearing a black dress and dark sunglasses with a pearl necklace and long black gloves? I see the photo of her in that costume everywhere. No, that one is breakfast at Tiffany's. That costume is often referred to as the most famous little black dress of all time. Her character in that film is very outgoing and charming, even though in real life."
+    },
+    {
+      "start": 99.58,
+      "end": 133.33,
+      "text": "Audrey always described herself as shy and quiet. So what did she do after her acting career? She dedicated much of her life to helping children in need. Her family received international aid during the war when she was growing up. I think that left a big impression on her. That's where I got the idea to volunteer for children's charity next weekend. I'll join you. I may not be as charming as Audrey Hepburn."
+    },
+    {
+      "start": 133.33,
+      "end": 185.74,
+      "text": "But I'm all for supporting a good cause. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What does the band say he never really understood? Question 2. What prevented Audrey Hepburn from becoming a professional dancer? Question 3. What do we learn about Audrey Hepburn in real life? Question 4. Why did Audrey Hepburn devote much of her life to charity after her acting career?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "107",
+      "sectionId": "cet6_2019_06_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "108",
+      "sectionId": "cet6_2019_06_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

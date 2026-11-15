@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "audio": "./data/audio/5cf7830b8ae23b723b9c.mp3",
+  "audioSHA256": "d83e79d1382c7025f03b94b9200743d95782df822017dd48795fce9cc86fdd68",
+  "duration": 156.833,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:00.756649+00:00",
+  "wordCount": 299,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.26,
+      "text": "Passage 1. When a person tries to access a memory, their brains quickly examine everything stored in it to find the relevant information. But as we age, many of us have difficulty retrieving memories. In a review published in the journal Trends in Cognitive Sciences on February 11th, researchers propose an explanation for why this might be happening."
+    },
+    {
+      "start": 25.42,
+      "end": 52.02,
+      "text": "The brains of older adults allocate more space to accumulated knowledge and have more material to navigate when attempting to access memories. While this wealth of prior knowledge can make memory retrieval challenging, the researchers say it has its upsides. This life experience can aid with creativity and decision-making. Researchers Tarek AMR, Jordana Nguyen,"
+    },
+    {
+      "start": 52.02,
+      "end": 78.35,
+      "text": "and Lynn Hasher looked at several behavioral and brain imaging studies, which show that older adults have difficulty suppressing information that is no longer relevant, and that when searching for a specific memory, they often retrieve other irrelevant memories along with it. The studies also showed that when given a cognitive task, older adults rely more heavily on previous knowledge than younger adults do."
+    },
+    {
+      "start": 78.45,
+      "end": 101.23,
+      "text": "While the researchers focus primarily on the difficulties that these disorderly, crowded memories may pose, they also highlight a few situations in which these same memory patterns may be useful. Evidence suggests that older adults show preserved and at times enhanced creativity as a function of enriched memories. The researchers write,"
+    },
+    {
+      "start": 101.39,
+      "end": 145.47,
+      "text": "They further hypothesize that older adults may be well-served by their prior knowledge when it comes to decision-making, where they can pull on their accumulated wisdom. Questions 9 to 11 are based on the passage you have just heard. Question 9. What did the researchers do in their review in the journal Trends in Cognitive Sciences? Question 10. What do several behavioral and brain imaging studies show? Question 11."
+    },
+    {
+      "start": 145.47,
+      "end": 148.88,
+      "text": "What does evidence suggest regarding older adults?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "139",
+      "sectionId": "cet6_2025_06_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "141",
+      "sectionId": "cet6_2025_06_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

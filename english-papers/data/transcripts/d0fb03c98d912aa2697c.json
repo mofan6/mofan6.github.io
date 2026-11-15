@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "audio": "./data/audio/d0fb03c98d912aa2697c.mp3",
+  "audioSHA256": "b9e2422d1ec1cabae8814b9207e122d9d5d03af80d08373a504b768aaca2a9cd",
+  "duration": 235.243,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:14.421071+00:00",
+  "wordCount": 462,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 22.42,
+      "text": "Recording 2. With the use of driverless vehicles seemingly inevitable, mining companies in the vast Australian desert state of Western Australia are definitely taking the lead. Iron ore is a key ingredient in steelmaking. The mining companies here produce almost 300 million tons of iron ore a year."
+    },
+    {
+      "start": 22.58,
+      "end": 51.7,
+      "text": "The 240 giant autonomous trucks in use in the Western Australian mines can weigh 400 tons fully loaded and travel at speeds of up to 60 km per hour. They are a technological leap, transporting iron or along routes which run for hundreds of kilometers from mines to their destinations. Here, when the truck arrives at its destination, staff in the operations center direct it precisely where to unload."
+    },
+    {
+      "start": 51.86,
+      "end": 81.5,
+      "text": "Vast quantities of iron or then transported by autonomous trains to ocean ports. Advocates argue these automated vehicles will change mining forever. It may only be five years before the use of automation technology leads to a fully robotic mine. A range of factors has pushed Western Australia's desert region to the lead of this automation revolution. These include the huge size of the mines."
+    },
+    {
+      "start": 81.5,
+      "end": 111.01,
+      "text": "the scale of equipment, and the repetitive nature of some of the work. Then there's the area's remoteness. At 500, 2000 square kilometers, it can sometimes make recruiting staff a challenge. Another consideration is the risks when humans interact with large machinery. There are also the financial imperatives. The ongoing push by the mining corporations to be more productive and more efficient is another powerful driver"
+    },
+    {
+      "start": 111.01,
+      "end": 135.18,
+      "text": "in embracing automation technology. The concept of a fully autonomous mind is a bit of a misleading term, however. This is because the more technology is put into the field, the more people are needed to deploy, maintain, and improve it. The automation and digitization of the industry is creating a need for different jobs."
+    },
+    {
+      "start": 135.31,
+      "end": 162.43,
+      "text": "These include data scientists and engineers in automation and artificial intelligence The mining companies claim automation and robotics present opportunities to make mining more sustainable and safer Employees will be offered a career that is even more fulfilling and more rewarding Workers unions have accepted the inevitability of the introduction of new technology"
+    },
+    {
+      "start": 162.43,
+      "end": 192.75,
+      "text": "but they still have reservations about the rise of automation technology. Their main concern is the potential impact on remote communities. As automation spreads further, the question is how these remote communities will survive when the old jobs are eliminated. And this may well prove to be the most significant impact of robotic technology in many places around the world. Questions 19 to 22 are based on the lecture you have just heard."
+    },
+    {
+      "start": 192.91,
+      "end": 227.28,
+      "text": "Question 19, what does the passage say about the mining industry in Western Australia? Question 20, what is the impact of the digitization of the mining industry? Question 21, what is the attitude of workers unions towards the introduction of new technology?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "115",
+      "sectionId": "cet6_2021_06_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

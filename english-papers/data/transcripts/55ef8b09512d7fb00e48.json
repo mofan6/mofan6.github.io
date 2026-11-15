@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "audio": "./data/audio/55ef8b09512d7fb00e48.mp3",
+  "audioSHA256": "7e2272feb23d1deb17d9e78534fb60927ef446deb3f174d4c209c967adf00efa",
+  "duration": 233.73,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:33.706334+00:00",
+  "wordCount": 466,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.82,
+      "text": "Recording three. Ronald and Lois married for two decades. Consider themselves a happy couple, but in the early years of their marriage, both were disturbed by persistent arguments that seemed to fade away without ever being truly resolved. They uncovered clues to what was going wrong by researching a fascinating subject, how birth order affects not only your personality, but also how compatible you are with your mate."
+    },
+    {
+      "start": 29.04,
+      "end": 59.01,
+      "text": "Ronald and Lois are only children and onlys grow up accustomed to being the apple of their parents' eyes. Match two onlys, and you have partners who subconsciously expect each other to continue fulfilling this expectation, while neither has much experience in the giving end. Here's a list of common birth order characteristics and some thoughts on the best and worst marital matches for each. The oldest tends to be self-assured."
+    },
+    {
+      "start": 59.01,
+      "end": 88.78,
+      "text": "responsible, a high achiever, and relatively serious and reserved. He may be slow to make friends, perhaps content with only one companion. The best matches are with the youngest and only, or a mate raised in a large family. The worst match is with another oldest, since the two will be too sovereign to share a household comfortably. The youngest child of the family thrives on attention and tends to be outgoing."
+    },
+    {
+      "start": 88.78,
+      "end": 117.65,
+      "text": "adventurous, optimistic, creative, and less ambitious than others in the family. He may lack self-discipline and have difficulty making decisions on his own. A youngest brother of brothers, often unpredictable and romantic, will match best with an oldest sister of brothers. The youngest sister of brothers is best matched with an oldest brother of sisters who will happily indulge these traits."
+    },
+    {
+      "start": 117.78,
+      "end": 145.9,
+      "text": "The middle child is influenced by many variables. However, middles are less likely to take initiative and more anxious and self-critical than others. Middles often successfully marry other middles, since both are strong on tact, not so strong on aggressiveness, and tend to crave affection. The only child is often most comfortable when alone, but since an only tends to be a well-adjusted individual,"
+    },
+    {
+      "start": 145.9,
+      "end": 176.05,
+      "text": "she'll eventually learn to relate to any chosen spouse. The male-only child expects his wife to make life easier without getting much in return. He is sometimes best matched with a younger sister of brothers. The female-only child who tends to be slightly more flexible is well matched with an older man who will indulge her tendency to test his love. Her worst match? Another only, of course."
+    },
+    {
+      "start": 176.24,
+      "end": 225.78,
+      "text": "Questions 23 to 25 are based on the lecture you have just heard. Question 22, what is the most common birth order characteristic in marriage? Question 23, what do we learn about Ronald and Lois? Question 24, what does the speaker say about the oldest child in a family? Question 25, what does the speaker say about the only children?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "103",
+      "sectionId": "cet6_2018_06_1_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "105",
+      "sectionId": "cet6_2018_06_3_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

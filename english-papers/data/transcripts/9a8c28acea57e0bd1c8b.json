@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/9a8c28acea57e0bd1c8b.mp3",
+  "audioSHA256": "01b32b36f8397da690022b0132125e146f151da05de48c47489b8b55c7949375",
+  "duration": 214.258,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:55.851122+00:00",
+  "wordCount": 462,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.0,
+      "text": "It was a lazy, hazy, crazy day on the dwarf planet Pluto when New Horizons, a spacecraft from Earth, flew by at a speed of 31,000 miles per hour two years ago. The spacecraft took a bunch of photos, made some quick measurements of Pluto's atmosphere, and sent them all back here, giving planetary scientists their first up-close look of the distant dwarf planet. One of the more bizarre things they found"
+    },
+    {
+      "start": 28.0,
+      "end": 56.9,
+      "text": "was that the haze in Pluto's atmosphere was much thicker than previously thought. The planet also had an atmosphere much cooler than earlier estimates, topping out at minus 333.4 degrees Fahrenheit. Now a study published in Nature links those two atmospheric observations. A computer model developed by planetary scientist Xi Zhong and colleagues shows the haze of tiny droplets in the upper atmosphere"
+    },
+    {
+      "start": 56.9,
+      "end": 86.45,
+      "text": "is likely scattering light from the sun, preventing heat from reaching the planet below. We see hazy skies on Earth too from time to time. Whenever solid particles get suspended in the air, from water-based fogs to ash from fires to the toxic droplets that make up a thick smog. But on Earth, the overall temperature of the planet is dominated by the distribution of gases in our atmosphere. On Pluto, the authors suggest"
+    },
+    {
+      "start": 86.45,
+      "end": 114.03,
+      "text": "haze might be more influential. Particles can reflect light from the sun here on Earth. It happens after volcanoes erupt, emitting clouds of particles that reflect the sun's rays into the atmosphere. Some people even propose imitating this phenomenon to alleviate the effects of climate change. But our planet isn't dominated by that process, or at least it hasn't been for a few billion years."
+    },
+    {
+      "start": 114.16,
+      "end": 140.82,
+      "text": "If Pluto's atmosphere is very different from ours, and from that of other nearby planets, it could help scientists expand their understanding of planetary atmospheres. But right now this is just a good guess, based on data from New Horizons and a sophisticated computer model, not direct observations of the haze's composition. There are other theories floating around to explain Pluto's cool temperatures."
+    },
+    {
+      "start": 140.82,
+      "end": 169.26,
+      "text": "including blaming the cold air on gases in the atmosphere. Luckily, the authors will get a chance to test their notions when the James Webb Space Telescope launches later. That observatory can detect different spectrums of light, which the hazy Plutonian atmosphere would be positively glowing with as it scattered sunlight. The researchers just have to wait and see if the light from the telescope validates their bright idea."
+    },
+    {
+      "start": 169.42,
+      "end": 206.35,
+      "text": "Questions 19 to 21 are based on the lecture you have just heard. Question 19. What was one of the more bizarre findings about Pluto's atmosphere? Question 20. What is said to determine the overall temperature on Earth? Question 21. What does the speaker say the researchers have to wait and see?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "146",
+      "sectionId": "cet6_2026_06_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "147",
+      "sectionId": "cet6_2026_06_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/199ff6b6682ff1322134.mp3",
+  "audioSHA256": "7e47a7d00c7b6020603b6610bf4566775bdd3c411596f98c9ac7c4a89a9eaa61",
+  "duration": 232.979,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:42.098452+00:00",
+  "wordCount": 459,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.69,
+      "text": "Recording three. Shortly after he took over the Reader's Digest Association in 1984, George Gruen unlocked the company's boardroom and announced that the room was now open to the employees. It was a symbolic act indicating that under Gruen's leadership, Reader's Digest was going to be different. True to his word, Gruen has shaken up the culture here. To get an idea of the culture we're talking about,"
+    },
+    {
+      "start": 28.69,
+      "end": 57.39,
+      "text": "Consider the boardroom grew in, opened up. It has artworks that any museum in the world would want to collect, paintings by many world-famous artists like Monet and Picasso. Its headquarters houses some 3,000 works of art. The main building is topped with a Georgian tower with four sculptures of the mythical winged horse, the magazine's corporate logo. It sits on 127 acres of well-trimmed lawns."
+    },
+    {
+      "start": 57.52,
+      "end": 84.77,
+      "text": "The editor's office used to be occupied by founder DeWitt Wallace, who, along with his wife, Layla Acheson Wallace, launched Reader's Digest in 1922 with condensed articles from other publications. It has become the world's most widely read magazine, selling 28 million copies each month in 17 languages and 41 different editions. The Wallace's"
+    },
+    {
+      "start": 84.77,
+      "end": 115.44,
+      "text": "Both children of church ministers had a clearly defined formula for their little magazine as Reader's Digest was originally subtitled. Articles were to be short, readable, and uplifting. Subjects were picked to inspire or entertain. The Wallaces didn't accept advertising in the U. S. Addition until 1955, and even then they didn't allow any ads for cigarettes, liquor, or drugs."
+    },
+    {
+      "start": 115.57,
+      "end": 142.42,
+      "text": "The Wallace's also had a clear sense of the kind of workplace they wanted. It started as a mom-and-pop operation, and the childless Wallace's always considered employees to be part of their family. Employees still tell stories of how the Wallace's would take care of employees who had met with misfortunes, and they showered their employees with unusual benefits, like a turkey at Thanksgiving and Fridays off in May."
+    },
+    {
+      "start": 142.51,
+      "end": 172.66,
+      "text": "This cozy workplace no longer exists here. The Wallace's both died in their 90s in the early 1980s. George grew in. A former ad salesman who joined Reader's Digest in 1960 has his eye focused on the bottom line. In a few short years, he turned the magazine on its head. He laid off several hundred workers. A specially hard hit were the blue and pink collar departments, such as subscription fulfillment."
+    },
+    {
+      "start": 172.85,
+      "end": 224.91,
+      "text": "Questions 23 to 25 are based on the lecture you have just heard. Question 22. What did George Gruen do in 1984? Question 23. How did the Wallace's define the formula for Reader's Digest? Question 24. What do we learn about the founder of Reader's Digest, DeWitt Wallace? Question 25. What change took place in Reader's Digest after the Wallace's death?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "104",
+      "sectionId": "cet6_2018_06_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

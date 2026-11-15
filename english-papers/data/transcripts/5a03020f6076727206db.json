@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "audio": "./data/audio/5a03020f6076727206db.mp3",
+  "audioSHA256": "da3209460a501e8aed78f7a5496ce38dede81a409fceca4bf0db99ee150969b0",
+  "duration": 135.417,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:10.562644+00:00",
+  "wordCount": 256,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.32,
+      "text": "Passage 1. Readers felt less informed about science and less qualified to discuss science topics. It's noteworthy that it made no difference if the jargon terms were defined in the text. Even when the terms were defined, readers still felt the same lack of engagement as readers who read jargon that wasn't explained. The problem is that the mere presence of jargon sends a discouraging message to readers. Hillary Shulman."
+    },
+    {
+      "start": 30.32,
+      "end": 59.82,
+      "text": "The author of the study asserts that specialized words are a signal. Jargon tells people that the message isn't for them. There's an even darker side to how people react to jargon. In another study, researchers found that reading scientific articles containing jargon led people to doubt the actual science. They found the opposite when a text is easier to read. Then, people are more persuaded. Thus,"
+    },
+    {
+      "start": 59.82,
+      "end": 88.02,
+      "text": "It's important to communicate clearly when talking about complex science subjects. This is especially true with issues related to public health, like the safety of new medications and the benefits of vaccines. Shulman concedes that the use of jargon is appropriate with scientific audiences. But scientists who want to communicate with the general public need to modify their language. They need to eliminate jargon."
+    },
+    {
+      "start": 88.18,
+      "end": 127.44,
+      "text": "Questions 9 to 11 are based on the passage you have just heard. Question 9. What does the passage say about the use of jargon terms by experts? Question 10. What do researchers find about people reading scientific articles containing jargon terms? Question 11. What does Shulman suggest scientists do when communicating with the general public?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "115",
+      "sectionId": "cet6_2021_06_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "audio": "./data/audio/a875032a87f8efff4b96.mp3",
+  "audioSHA256": "34d20b1de7259c535ce999ab3db80b8c3eb3e5d54003144701577aa8205a9ff5",
+  "duration": 244.316,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:04.827329+00:00",
+  "wordCount": 442,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.72,
+      "text": "recording one. Good afternoon class. Today I want to discuss with you a new approach to empirical research. In the past, scientists often worked alone. They were confined to the university or research center where they worked. Today, though, we are seeing mergers of some of the greatest scientific minds, regardless of their location. There has never been a better time for collaborations with foreign scientists. In fact,"
+    },
+    {
+      "start": 30.72,
+      "end": 58.64,
+      "text": "The European Union is taking the lead. Spurred on by funding policies, half of European research articles had international co-authors in 2007. This is more than twice the level of two decades ago. The European Union's level of international co-authorship is about twice that of the United States, Japan, and India. Even so, the levels in these countries are also rising."
+    },
+    {
+      "start": 58.83,
+      "end": 88.14,
+      "text": "This is a sign of the continued allure of creating scientific coalitions across borders. Andres Schubert, a researcher at the Institute for Science Policy Research, says that the rise in collaboration is partly out of necessity. This necessity comes with the rise of big science. Many scientific endeavors have become more complicated. These new complications require the money and labor of many nations."
+    },
+    {
+      "start": 88.27,
+      "end": 114.03,
+      "text": "But, he says, collaborations have also emerged because of increased possibilities. The Internet allows like-minded scientists to find each other. Simultaneously, dramatic drops in communication costs ease long-distance interactions. And there's a reward. Studies of citation counts show that internationally co-authored papers have better visibility."
+    },
+    {
+      "start": 114.22,
+      "end": 143.7,
+      "text": "Schubert says international collaboration is a way to spread ideas in wider and wider circles. Caroline Wagner, a research scientist at George Washington University, notes that international collaborations offer additional flexibility. Whereas local collaborations sometimes persist past the point of usefulness because of social or academic obligations, international ones can be cultivated and dropped more freely."
+    },
+    {
+      "start": 143.76,
+      "end": 172.98,
+      "text": "The collaborative trend is true across scientific disciplines. Some fields, though, have a greater tendency for it. Particle physicists and astronomers collaborate often. This is because they must share expensive facilities. Mathematicians, by contrast, tend historically toward solitude. As a consequence, they lag behind other disciplines. However, Wagner says"
+    },
+    {
+      "start": 172.98,
+      "end": 199.06,
+      "text": "Partnerships are rising there, too. The level of collaboration also varies from country to country. There are historical and political reasons as to why collaborations emerge, says Wagner. This rise is also apparently boosted by policies embedded in European framework funding schemes. These policies underlie funding requirements that often require teamwork."
+    },
+    {
+      "start": 199.25,
+      "end": 236.37,
+      "text": "Question 16 to 18 are based on the lecture you have just heard. Question 16. What do we learn about the research funding policies in the European Union? Question 17. Why do researchers today favor international collaboration? Question 18. What do we learn about the field of mathematics?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "107",
+      "sectionId": "cet6_2019_06_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "108",
+      "sectionId": "cet6_2019_06_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

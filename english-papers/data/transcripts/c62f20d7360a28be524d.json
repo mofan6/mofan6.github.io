@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/c62f20d7360a28be524d.mp3",
+  "audioSHA256": "2cd3e4d2788a2621fd2452ca08b760b9b0e0d4fa9bf0205d2af193deef583596",
+  "duration": 162.25,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:03.393255+00:00",
+  "wordCount": 312,
+  "sourcePreviewMatch": 0.882,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.72,
+      "text": "Passage 2. Hello viewers. Today, I'm standing at a 2,000 year old Romanera site. Here, the brightly colored scenes that once decorated a mansion are being dug up. These scenes are turning up in the southern French city of Als, surprising the historians who have been working here since 2014. Patches of paint still cling to the stone walls of the bedroom and reception hall."
+    },
+    {
+      "start": 28.94,
+      "end": 58.7,
+      "text": "Some of these painted walls are preserved in places to a height of one meter. In addition, thousands of fragments that fell off the walls have been recovered. These pieces have been put back together with great care and display a variety of images. Some of these images include figures never seen before in France, such as a woman playing a stringed instrument, possibly a character from mythology. The paintings were done with such skill,"
+    },
+    {
+      "start": 58.7,
+      "end": 87.63,
+      "text": "and with such expensive dyes that experts believe the artists originally came from Italy. They were likely hired by one of the city's elite. Perhaps a Roman official wanted Pompeii-like interior to remind him of home. He was probably stationed in this provincial trading port founded in 46 BC as a colony for veterans of the Roman army. Or maybe a wealthy local wanted to show off his worldly sophistication."
+    },
+    {
+      "start": 87.76,
+      "end": 123.46,
+      "text": "The paintings may yield even more stunning surprises as additional sections are put together like pieces of a puzzle. Whoever it was that created such magnificent pieces of art, they surely had no idea that their work would still be around thousands of years later. Questions 12 to 15 are based on the passage you have just heard. Question 12. Where is the speaker standing? Question 13."
+    },
+    {
+      "start": 123.46,
+      "end": 154.32,
+      "text": "What do the thousands of fragments display when they are put back together? Question 14. What makes experts think the paintings were done by artists from Italy? Question 15. What do we learn from the passage about the owner of the mansion?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "107",
+      "sectionId": "cet6_2019_06_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "108",
+      "sectionId": "cet6_2019_06_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

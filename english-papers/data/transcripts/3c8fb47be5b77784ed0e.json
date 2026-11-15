@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "audio": "./data/audio/3c8fb47be5b77784ed0e.mp3",
+  "audioSHA256": "41846749124b671ca8a0b17318a9ef48550b74c4fcfdb3be35b05259ae184a84",
+  "duration": 149.619,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:38.138701+00:00",
+  "wordCount": 314,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.36,
+      "text": "Passage 2. How often do you say to people, I'm busy or I haven't got time for that? It's an inevitable truth that all of us live a life in the fast lane, even though we know that being busy is not always particularly healthy. Growing up in New Zealand, everything was always calm and slow. People enjoyed the tranquility of a slower pace of life. But after I moved to Tokyo and lived there for a number of years,"
+    },
+    {
+      "start": 29.36,
+      "end": 58.86,
+      "text": "I got used to having a pile of to-do lists and my calendar always looked like a mess with loads of things to do written across it. I found myself filling my time up with endless work meetings and social events, rushing along as busy as a bee. Then, one day, I came across a book called In Praise of Slowness and realized that being busy is not only detrimental, but also has the danger of turning life into an endless race."
+    },
+    {
+      "start": 59.02,
+      "end": 87.84,
+      "text": "So I started practicing the various practical steps mentioned by the author in the book and began to revolt against the very idea of being too busy. It doesn't mean that my to-do lists no longer exist, but I've become more aware of the importance of slowing down and making sure that I enjoy the daily activities as I carry them out. From now on, when someone asks you how your life is, try responding with words like exciting and fun."
+    },
+    {
+      "start": 87.84,
+      "end": 141.62,
+      "text": "instead of the cultural norm that says busy. See if you experience the tranquility that follows. Questions 12 to 15 are based on the passage you have just heard. Question 12. What does the speaker think is an inevitable truth? Question 13. What does the speaker say about her life in Tokyo? Question 14. What made the speaker change her lifestyle? Question 15. What happened after the speaker changed her lifestyle?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "104",
+      "sectionId": "cet6_2018_06_2_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

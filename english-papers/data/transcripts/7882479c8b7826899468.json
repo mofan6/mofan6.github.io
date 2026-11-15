@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "audio": "./data/audio/7882479c8b7826899468.mp3",
+  "audioSHA256": "a6459984c2aead9463749b93b122dad3e124534a9c16293f243cf2f76bfc13ed",
+  "duration": 190.418,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:57.258682+00:00",
+  "wordCount": 402,
+  "sourcePreviewMatch": 0.978,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.82,
+      "text": "recording too. The household cleaning products industry really began to take off in the 1950s. Prior to that, resourceful housewives who had grown up in a less prosperous era relied on substances that they used in their kitchens, such as vinegar used to clean windows. Today, the household cleaning products industry is worth billions of dollars a year and is dominated by large global companies. In recent years, however,"
+    },
+    {
+      "start": 29.82,
+      "end": 59.38,
+      "text": "Many countries have witnessed a surge in the number of small businesses and companies offering more environment-friendly cleaning products. And they're doing good business, too. One reason for this is that consumers are becoming more aware of environment and sustainability issues. They also want to make their home a safe place free from toxic chemicals. The third reason is people's awareness of and knowledge about technology has never been greater."
+    },
+    {
+      "start": 59.5,
+      "end": 87.71,
+      "text": "In the past, people might have been skeptical of a new product claimed to be able to achieve amazing cleaning results. But they now have faith in technology's ability to do what was once thought impossible. There is perhaps no better example of this than a patented cloth sold by one company which remarkably uses only water rather than traditional cleaning products. The company claims its cloth lifts, traps,"
+    },
+    {
+      "start": 87.71,
+      "end": 116.91,
+      "text": "and removes dirt and bacteria. And considering that people don't see these products in shops or advertised on TV or in the press, it has been a pretty steep rise. Many of the people behind these companies began testing the viability of their products by selling them at local markets. Then, in many cases, customers are doing the marketing for these products by leaving threads of comments on social media, praising their virtues."
+    },
+    {
+      "start": 117.07,
+      "end": 144.4,
+      "text": "There are also TV shows and books dedicated to maintaining home tidiness and cleanliness and the benefits of having a clean home. Having a safe and clean home might be one thing people feel they can control in an increasingly out of control world. And there are social media celebrities. One woman in Britain has become a social media sensation with more than 2 million followers for her cleaning tips page."
+    },
+    {
+      "start": 144.56,
+      "end": 182.45,
+      "text": "Questions 19 to 22 are based on the lecture you have just heard. Question 19, what does the speaker say about the cleaning products industry in recent years? Question 20, why are newly developed cleaning products selling well? Question 21, what are some customers doing to help promote non-traditional cleaning products?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "124",
+      "sectionId": "cet6_2022_12_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

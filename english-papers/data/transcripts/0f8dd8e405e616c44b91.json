@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "audio": "./data/audio/0f8dd8e405e616c44b91.mp3",
+  "audioSHA256": "62d76575e87849cf91ab7961173c612506c2a4b78e335b23aec5c268df67b10d",
+  "duration": 151.457,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:54.981112+00:00",
+  "wordCount": 315,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.92,
+      "text": "Passage 2. Most Americans don't eat enough fruits, vegetables, or whole grains. Research now says adding fiber to the teen diet may help lower the risk of breast cancer. Conversations about the benefits of fiber are probably more common in nursing homes than high schools. But along comes a new study that could change that. Christy King, a diet specialist at Texas Children's Hospital,"
+    },
+    {
+      "start": 27.92,
+      "end": 52.4,
+      "text": "finds it hard to get teenage patients' attention about healthy eating. But telling them that eating lots of high fiber foods could reduce the risk of breast cancer before middle age, that's a powerful message. The new finding is based on a study of 44,000 women. They were surveyed about their diets during high school, and their eating habits were tracked for two decades."
+    },
+    {
+      "start": 52.5,
+      "end": 80.62,
+      "text": "It turns out that those who consumed the highest levels of fiber during adolescence had a lower risk of developing breast cancer compared to the women who ate the least fiber. This important study demonstrates that the more fiber you eat during your high school years, the lower your risk is in developing breast cancer in later life. The finding points to long-standing evidence that fiber may reduce circulating female hormone levels."
+    },
+    {
+      "start": 80.62,
+      "end": 110.61,
+      "text": "which could explain the reduced risk. The bottom line here is the more fiber you eat, perhaps a lower level of hormone in your body, and therefore a lower lifetime risk of developing breast cancer. High fiber diets are also linked to a reduced risk of heart disease and diabetes. That's why women are told to eat 25 grams of fiber a day, men even more. Questions 13 to 15 are based on the passage you have just heard."
+    },
+    {
+      "start": 110.8,
+      "end": 143.47,
+      "text": "Question 13, what does the new study tell about adding fiber to the teen diet? Question 14, what do we learn about the survey of the 44,000 women? Question 15, what explanation does the speaker offer for the research finding?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "97",
+      "sectionId": "cet6_2017_06_1_listening_4",
+      "questions": [
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/467bba7d84304f86b34c.mp3",
+  "audioSHA256": "b73b55e44834fdd27c60757f177ec3c235e49640d2869b230fd722c245e3fdd2",
+  "duration": 203.712,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:38.895512+00:00",
+  "wordCount": 459,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.81,
+      "text": "Recording one. Now, it's become something of a ritual to debate the value of a college degree. But as current population survey data show, there has been a sharp decline in employment among men without college degrees compared with those who have them. This decline began in the 1960s and has become more serious over time. What has actually caused this decline? Well, economists have been working to ascertain the roots of the decline for decades."
+    },
+    {
+      "start": 29.81,
+      "end": 57.55,
+      "text": "and have come up with several theories. One popular theory is that it's a case of too low wages for jobs that don't require a degree. An alternate theory is that there were more jobs not requiring a college degree in the past than now. A recent working paper from the National Bureau of Economic Research reviewed those theories and put forward additional hypotheses about the causes of the problem. Let's look at that paper now. First,"
+    },
+    {
+      "start": 57.55,
+      "end": 87.28,
+      "text": "the researchers considered the issue of wages. As the wage gap has grown between those with college degrees and those without, economists have suggested that men aren't as interested in taking some of the less lucrative jobs. While the authors of the paper found truth in this explanation, they assert that low wages can't be the only factor, as wages for men without college degrees, adjusting for inflation, haven't changed much since the 1960s."
+    },
+    {
+      "start": 87.28,
+      "end": 114.53,
+      "text": "making it hard to see why fewer men seem willing to accept those wages. This leads to the second theory that more jobs require a college degree today than in the past. Indeed, that theory seems valid because in America today, two-thirds of jobs are filled by workers with at least some college education. However, the authors of the paper argue that there are other factors amplifying the problem."
+    },
+    {
+      "start": 114.53,
+      "end": 141.78,
+      "text": "They identified two new potential explanations. The first being the tremendous decline in marriage among men without college degrees since the 1960s. And the second being the increase in women participating in the workforce that was concurrent with the decline in marriage. These two changes mean that men might not have families to support or if they do, their wives might be doing more of the providing."
+    },
+    {
+      "start": 141.78,
+      "end": 179.15,
+      "text": "both of which might remove the financial incentive to work. The authors of the paper concede that research on the subject isn't complete, but they argue that their work supports the value of a college education. Questions 16 to 18 are based on the recording you have just heard. Question 16. What is the speaker mainly trying to do in this talk? Question 17. What did the researchers of a recent working paper consider first?"
+    },
+    {
+      "start": 187.15,
+      "end": 195.76,
+      "text": "Question 18. What did the recent paper identify as a new potential explanation of the problem concerning men's employment?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "131",
+      "sectionId": "cet6_2023_12_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "132",
+      "sectionId": "cet6_2023_12_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

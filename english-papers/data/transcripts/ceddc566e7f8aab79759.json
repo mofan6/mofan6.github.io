@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "audio": "./data/audio/ceddc566e7f8aab79759.mp3",
+  "audioSHA256": "7cd4eaff4e566eb2fbfd0d11545b44bff21ac6480fafbc02545a10070748ae12",
+  "duration": 220.715,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:41.732585+00:00",
+  "wordCount": 481,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.86,
+      "text": "Recording three. It's not hard to mess up an interview. Most people feel nervous sitting across from a hiring manager, answering questions that effectively open themselves up for judgment. And your chances of being more carefully considered for the job can quickly go downhill just by saying the wrong thing at the wrong time. The most obvious thing not to do is complain. Employers want to hire positive people."
+    },
+    {
+      "start": 28.02,
+      "end": 58.51,
+      "text": "Talking about a previous job negatively raises concerns that you might be difficult to manage or you might be someone that blames management for your own poor performance. Don't say that you've moved around in jobs because you haven't found the right fit or feel that you were not challenged enough. Statements like these will make you sound aimless and lost. An interviewer may well think, why would this role be any different for you? You will probably leave here in six months."
+    },
+    {
+      "start": 58.64,
+      "end": 85.95,
+      "text": "It also begs the question of what type of relationship you had with your manager. It doesn't sound like you had open communication with him or her. Managers usually love people who can self-sustain and enable growth through taking initiative, who are strong at following through their work, and who bring ideas and solutions to the table. If you were in a management or leadership position when discussing your current role,"
+    },
+    {
+      "start": 85.95,
+      "end": 111.38,
+      "text": "Never take all the credit for accomplishments or achievements. Emphasize your team and how through their talents, your vision was realized. Most successful leaders know that they are only as good as their team. And acknowledging this in an interview will go a long way towards suggesting that you might be the right person for the position you are applying for. Lastly,"
+    },
+    {
+      "start": 111.38,
+      "end": 139.92,
+      "text": "Have a good idea of what your role will be and try and convey the idea that you're flexible. Asking what your role will be suggests you will limit yourself purely to what is expected of you. In reality, your role is whatever you make of it. This is especially true in small companies where the ability to adapt and take on new responsibilities is highly valued. And this is equally important if you're just starting out."
+    },
+    {
+      "start": 140.11,
+      "end": 168.51,
+      "text": "Entry-level interviewees would do well to demonstrate a broad set of skills in most interviews. It's important to have a wide skill set. As many startups and small companies are moving really fast, employers are looking for candidates that are intelligent and can quickly adapt and excel in a growing company. Questions 23 to 25 are based on the lecture you have just heard. Question 22."
+    },
+    {
+      "start": 168.51,
+      "end": 212.78,
+      "text": "What does the speaker say can easily prevent an interviewee from getting a job? Question 23 What should the interviewee avoid doing in an interview? Question 24 What kind of employees do companies like to recruit? Question 25 What is especially important for those working in a small company?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "119",
+      "sectionId": "cet6_2021_12_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "120",
+      "sectionId": "cet6_2021_12_3_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/66f16630253163e906a2.mp3",
+  "audioSHA256": "d3909d7634b7153b66a0cdafa47ea0c70edea1ab284bc42d05216410e821e459",
+  "duration": 199.107,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:34.581733+00:00",
+  "wordCount": 368,
+  "sourcePreviewMatch": 0.944,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 34.64,
+      "text": "conversation to. Next, we have a special science-related news story. Paula Hancock is at the Denver Observatory. Paula, what is the big story over there? Hi, John. Yes, all the astronomers on site here are very excited. In fact, space enthusiasts all across North America and the rest of the northern hemisphere will be congregating on mountaintops tonight to watch the night sky. Why?"
+    },
+    {
+      "start": 35.41,
+      "end": 69.07,
+      "text": "What's the big event? Is there an eclipse happening soon? Tonight, the Earth will come into close proximity with the Oppenheimer comet. It is the closest our planet has been to such a phenomenon in over 100 years. For this reason, it is expected that thousands of people will gaze up at the sky tonight in order to see this formidable object. How far away is this comet? Will people be able to see it with the naked eye?"
+    },
+    {
+      "start": 69.84,
+      "end": 101.17,
+      "text": "The Oppenheimer Comet will still be millions of miles away, on the edge of our galaxy. But, nevertheless, this is a relatively close distance, close enough for people to observe in good detail through a telescope. People will only see a blur without one. However, that does not mean one needs professional equipment. Even the most ordinary of telescopes should be conducive for people to observe and wonder at this flying object."
+    },
+    {
+      "start": 102.1,
+      "end": 135.63,
+      "text": "Many of our viewers will be wondering how they too can take part in this once in a lifetime event. Where will this comet be in the sky? How can people find it? The comet will be almost exactly due north, at 60 degrees above the equator. However, finding the comet is indeed very tricky, and scientists here have told me there are plenty of phone apps that will facilitate this. How fantastic! Thank you, Paula!"
+    },
+    {
+      "start": 135.63,
+      "end": 188.66,
+      "text": "for the information. Questions five to eight are based on the conversation you have just heard. Question five, what does the woman say about all the astronomers at the Denver Observatory? Question six, what do we learn from the conversation about the Oppenheimer Comet? Question seven, what does the woman say people will only see in the sky without a telescope? Question eight, what do scientists at the Denver Observatory advise amateurs"
+    },
+    {
+      "start": 188.66,
+      "end": 191.15,
+      "text": "due to facilitate their observation."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "133",
+      "sectionId": "cet6_2024_06_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/e13d1f287a4c99a07251.mp3",
+  "audioSHA256": "94a4f5a525b27d0011d811b010e549d74f84c1612342c1ecae4233393b18768b",
+  "duration": 186.395,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:43.261301+00:00",
+  "wordCount": 351,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 32.43,
+      "text": "Conversation 1. Do you mind taking my photo with the statue over there? I think it will make a great shot. Sure, no worries. You're always taking photos. What do you do with all the photos you take? Well, don't laugh. My dream is to become an online celebrity of sorts. You're not serious, are you? I am completely."
+    },
+    {
+      "start": 33.3,
+      "end": 65.62,
+      "text": "I just got the idea a few months ago after posting some holiday photos on my social media accounts. A lot of people liked my photos and started asking me for travel tips. So I figured I'd give it a go. I post a lot on social media anyway, so I've got nothing to lose. I guess that's true. So what do you have to do to become internet famous? Surprisingly, a lot more than I did as a hobby."
+    },
+    {
+      "start": 66.42,
+      "end": 101.81,
+      "text": "Recently, I've been spending a lot more time editing photos, posting online, and clearing storage on my phone. It's always full now. That doesn't sound like too much work. Well, there's more to it. I spent all last weekend researching what topics are popular, what words to use in captions, and similar accounts to follow. It really was a lot to take in. And I was up well past midnight. I'd say it's paying off though."
+    },
+    {
+      "start": 102.61,
+      "end": 134.7,
+      "text": "I increased the number of people following my accounts by 15% already. That is impressive. I guess I never thought much about all the effort behind the scene. Now that I think about it, there's always something wrong with my photos as it is. Half smiles, closed eyes, messy hair. I hope you have better luck than I do. Then again, I think the only person interested in my photos is my mum."
+    },
+    {
+      "start": 135.54,
+      "end": 178.45,
+      "text": "Questions one to four are based on the conversation you have just heard. Question one, what does the man ask the woman to do? Question two, what does the man dream of? Question three, what has the man been busy doing recently? Question four, what does the woman say about her photos?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "106",
+      "sectionId": "cet6_2018_12_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

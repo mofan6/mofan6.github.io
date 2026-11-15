@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/713e6df573a09c37ad6e.mp3",
+  "audioSHA256": "0c6a7ec7d0442521880180af6d79fb33de13e40a2c21dc565462ef0fe400a2ff",
+  "duration": 197.377,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:25.474969+00:00",
+  "wordCount": 398,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 33.84,
+      "text": "Conversation 1. Hello, Doctor. Hello, please take a seat. I have your test results here, and it's good news. The blood test came back clear. There is no indication of any digestive issues. So then, why do I feel so poorly all the time? It's probably due to overwork and stress. No, it can't be. I've always been working hard, but I've never felt stress."
+    },
+    {
+      "start": 34.13,
+      "end": 67.15,
+      "text": "Other people suffer and complain about that, but I don't. It must be something else. What you have just described is a common sentiment. Many people who suffer from stress fail to recognize it. You told me you often work long into the night, right? Yes, most days in fact. But I've been doing that for about 20 years now. That doesn't matter. You could have been suffering from stress for 20 years without knowing it."
+    },
+    {
+      "start": 67.15,
+      "end": 97.71,
+      "text": "and now it's catching up to you. But what about my feeling tired all the time and not being able to sleep well at night? Those are common consequences of stress. And if you don't sleep well, then of course you will feel fatigued. I'm going to prescribe some special sleeping pills for you. They have a soft, gentle effect and are made from natural ingredients, so your stomach should tolerate them fine, and there shouldn't be any negative side effects."
+    },
+    {
+      "start": 98.06,
+      "end": 129.07,
+      "text": "Take one with your dinner and come see me after a month. If there is no improvement, I'll give you something stronger. Thank you, doctor. That's not all. You should try and work less. Is there any way you can decrease your workload? I'd have to think about it. I'm a restaurant manager and this industry is very competitive. There are many things to keep track of and stay on top of."
+    },
+    {
+      "start": 129.87,
+      "end": 176.72,
+      "text": "I recommend you think about delegating some responsibilities to someone else. I'm not asking you to retire, just to slow down a bit. It's for your own health. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What do we learn about the man from his test results? Question 2. What does the woman think is a common phenomenon among many people? Question 3. What does the woman say she will do for the man?"
+    },
+    {
+      "start": 184.62,
+      "end": 189.42,
+      "text": "Question 4. What does the man say about the industry he is engaged in?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "130",
+      "sectionId": "cet6_2023_12_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

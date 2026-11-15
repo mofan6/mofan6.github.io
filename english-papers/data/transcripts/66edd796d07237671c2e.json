@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "audio": "./data/audio/66edd796d07237671c2e.mp3",
+  "audioSHA256": "b9289fe6714e53690365e35e453affb554767b2c2f275e110b3773fe0216eb95",
+  "duration": 200.442,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:47.371207+00:00",
+  "wordCount": 451,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.66,
+      "text": "I know you're busy with work, but you also need to take some time off to recharge those batteries. So, should you plan one big vacation for the year? Or should you take multiple short vacations throughout? Quantity can sometimes beat quality. First and foremost, regardless of how you use your vacation days, you need to be using them, and soon. The longer you put off your time off, the worse you're making things for yourself."
+    },
+    {
+      "start": 28.91,
+      "end": 58.06,
+      "text": "One nine year long study published in psychosomatic medicine suggests not taking at least one vacation a year may increase your risk of mortality due to heart disease. So, not only are you killing your joy, you're possibly killing yourself. Give yourself a break, folks. When you should take those breaks, however, depends on a few factors. How many days you have available to use? What activities bring you joy?"
+    },
+    {
+      "start": 58.06,
+      "end": 87.73,
+      "text": "whether you have a family or not, and other variables come into play. Because of that, there's no perfect formula that works for everyone, but there are still a few things everyone can try to shoot for. We know that, in terms of maximizing relaxation, you should aim for vacations that range somewhere between 7 and 11 days long. That gives you enough time to let go of your stress at work, completely loosen up, and achieve full-on calm."
+    },
+    {
+      "start": 87.89,
+      "end": 116.88,
+      "text": "That above-mentioned study also recommends you space out your vacations evenly instead of using up all of your days at once. Eight days might sound like a lot for someone who only gets 10 days of vacation a year, but if you frame them with weekends, you can manage two evenly spaced eight-day vacations a year. If you have 14 days of paid leave, that's almost three separate eight-day vacations you can use to split your year into thirds."
+    },
+    {
+      "start": 117.01,
+      "end": 147.04,
+      "text": "As tempting as it might be to use all your days to take one long summer break, your overall goal should be to achieve the perfect balance between length plus joy and frequency. Vacation frequency is important because planning multiple breaks throughout the year means you always have something to look forward to. Planning things and the anticipation that comes with it tends to make us happier. If you only take one long vacation every year,"
+    },
+    {
+      "start": 147.04,
+      "end": 192.5,
+      "text": "The excitement builds much more slowly and seems so far off that it can actually lead to feelings of despair. Questions 19 to 21 are based on the lecture you have just heard. Question 19. What does the speaker say about people not taking any vacation? Question 20. What does the nine-year study recommend people do when planning vacations? Question 21. Why is vacation frequency important, according to the speaker?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "145",
+      "sectionId": "cet6_2026_06_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

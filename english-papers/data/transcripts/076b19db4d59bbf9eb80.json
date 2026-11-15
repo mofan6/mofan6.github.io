@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "audio": "./data/audio/076b19db4d59bbf9eb80.mp3",
+  "audioSHA256": "c46b54334c4d4ef5034c663ae6314d52368babfc0fd8e7632da184f2b862b6f8",
+  "duration": 165.45,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:44.999797+00:00",
+  "wordCount": 298,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 24.34,
+      "text": "Passage 1. Researchers have identified a potent new antibiotic compound using artificial intelligence. The antibiotic can kill very dangerous bacteria. According to a study published in the journal Cell, the compound successfully removed deadly strains of bacteria and mice, which are resistant to all known antibiotics."
+    },
+    {
+      "start": 24.46,
+      "end": 55.12,
+      "text": "The researchers say this is the first time that artificial intelligence has been used to find a powerful new antibiotic molecule. Why does this matter? The answer is antibiotic resistance. This happens when bacteria develop the ability to survive the medications designed to kill them. Antibiotic resistance is a serious threat to health and the problem is growing. This makes finding new antibiotics very important."
+    },
+    {
+      "start": 55.31,
+      "end": 85.58,
+      "text": "However, in recent decades, very few have been developed. And those that have tend to be very similar to drugs already available. These searches also tend to only focus on a narrow spectrum of chemical compounds. But this is where artificial intelligence comes in. Why? To find new drugs, scientists screen molecules to predict how effective they might be. Typically, such screening is done by humans in the lab"
+    },
+    {
+      "start": 85.58,
+      "end": 116.08,
+      "text": "which is both costly and slow. Artificial intelligence is different. It's fast and it can process a high volume. It can screen hundreds of millions of compounds to identify a few interesting candidates that require experimental testing. Artificial intelligence is also able to predict if compounds are likely to be toxic. Some experts assert that this work signifies a paradigm shift in antibiotic discovery."
+    },
+    {
+      "start": 116.14,
+      "end": 157.49,
+      "text": "It could change drug discovery more generally. Questions 9 to 11 are based on the passage you have just heard. Question 9. What have researchers done for the first time in history? Question 10. What makes it important to find new antibiotic drugs? Question 11. What does the passage say artificial intelligence is able to do in antibiotic research?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "121",
+      "sectionId": "cet6_2022_06_1_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "122",
+      "sectionId": "cet6_2022_06_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "123",
+      "sectionId": "cet6_2022_06_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

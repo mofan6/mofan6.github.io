@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/0f8422e7e18aef58b248.mp3",
+  "audioSHA256": "76421d5658bfc543de5e43a13eb87eaa62cc3cafe6db8981d94cd7e174b0ab05",
+  "duration": 197.515,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:51.787860+00:00",
+  "wordCount": 395,
+  "sourcePreviewMatch": 0.95,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 31.79,
+      "text": "conversation to. So tell me, why do you wish to study medicine? I've always wanted to be a doctor. I come from a small town where healthcare was never the best, and I think that had a profound effect on me. As a child, I remember thinking how great it would be to serve the community and cure people. What other people or events in your life have shaped your interest in becoming a doctor? Well, that's hard to say."
+    },
+    {
+      "start": 32.62,
+      "end": 65.49,
+      "text": "I would certainly say my parents have been a key factor. They always pushed me to study hard, and I certainly wouldn't be here without their support. I guess I was also immensely fortunate to have good teachers and friends around me. At the end of the day, I've always been surrounded by a positive environment, conducive to my working hard and pursuing my dreams. Is there any medical branch that you would like to specialize in? I haven't decided yet."
+    },
+    {
+      "start": 66.26,
+      "end": 99.89,
+      "text": "It's still early days. However, if I had to say, internal medicine. Why internal medicine? I know it's no picnic, but I find it the most intriguing because it covers so much and ties together so many other specialties. Thank you. Now I'd like to address your academic history and projected grades. We like to think of ourselves as a prestigious institution with a highly competitive and promising student body."
+    },
+    {
+      "start": 100.69,
+      "end": 134.54,
+      "text": "As you know, to get into our programs, you need at least an 85% score in the entrance exam. Do you think you can attain this? I think so, yes. I'm looking at your school grades now, and I'll be honest. It's a bit of a mixed bag. You do get top grades here and there, but you are not very, shall we say, consistent. I see no problem in making you a conditional offer, but consider yourself warned."
+    },
+    {
+      "start": 135.31,
+      "end": 189.55,
+      "text": "Our entrance exam is, to use your own words, no picnic. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What does the woman say she has always wanted to do since childhood? Question 6. What do we learn about the woman's parents from the conversation? Question 7. Why does the woman say she wants to choose internal medicine as her specialty? Question 8. How does the man describe the woman's school grades?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "136",
+      "sectionId": "cet6_2024_12_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

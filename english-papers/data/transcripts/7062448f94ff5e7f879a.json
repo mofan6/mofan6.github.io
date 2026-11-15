@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/7062448f94ff5e7f879a.mp3",
+  "audioSHA256": "c5cca355fce4239bd9d5075d43aa15f4500c396456d6bcac3b6d893f4f6c16d3",
+  "duration": 187.53,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:08.348156+00:00",
+  "wordCount": 395,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 34.32,
+      "text": "Conversation 1. It's my last day at work tomorrow. I start my new job in two weeks. My human resources manager wants to conduct an interview with me before I leave. Ah, an exit interview. Are you looking forward to it? I'm not sure how I feel about it. I resigned because I've been unhappy at that company for a long time, but I'm not sure if I should tell them how I really feel. To my way of thinking."
+    },
+    {
+      "start": 34.32,
+      "end": 65.3,
+      "text": "There are two main potential benefits that come from unleashing an agitated stream of truth during an exit interview. The first is release. Unburdening yourself of frustration and perhaps even anger to someone who isn't a friend or close colleague can be wonderfully freeing. And let me guess, the second is that the criticism will theoretically help the organization I'm leaving to improve, making sure employees of the future are less likely to encounter what I did."
+    },
+    {
+      "start": 66.06,
+      "end": 94.58,
+      "text": "That's right, but the problem with the company improvement part is that very often it doesn't happen. An exit interview is supposed to be private, but often isn't. In my company, the information gained from these interviews is often not confidential and the information is used as dirt against another manager or it can be traded among senior managers. Now you've got me rethinking what I'll disclose in the interview."
+    },
+    {
+      "start": 95.34,
+      "end": 127.25,
+      "text": "There is always the chance that it could affect my reputation and my ability to network in the industry. It is a pretty small industry after all. Anything you initially gain from the instant satisfaction of telling it like it is, you might lose down the track by injuring your future career prospects. Right, perhaps I would be better getting things off my chest by going to one of those rate your employer websites. You could, and don't do the interview at all."
+    },
+    {
+      "start": 128.08,
+      "end": 179.63,
+      "text": "Exit interviews are not mandatory. Questions one to four are based on the conversation you have just heard. Question one, what do we learn about the man from the conversation? Question two, what does the woman think about the information gained from an exit interview? Question three, why does the man want to rethink what he will say in the coming exit interview? Question four, what does the man think he had better do?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "115",
+      "sectionId": "cet6_2021_06_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

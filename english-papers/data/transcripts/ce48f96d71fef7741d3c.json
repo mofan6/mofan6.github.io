@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "audio": "./data/audio/ce48f96d71fef7741d3c.mp3",
+  "audioSHA256": "dc6738fd3bb445eb9a46f341b5bbc077efaa5f92961f519d473afb42b2a01c51",
+  "duration": 146.955,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:02.328526+00:00",
+  "wordCount": 288,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.46,
+      "text": "Passage 1. Airline passengers have to deal with a lot these days, getting bumped from flights and losing luggage on top of the general anxiety that nervous passengers always feel. At the Cincinnati Northern Kentucky International Airport, miniature horses deliver a calming force two times a month. Denver and Ruby are two of the 34 therapy horses brought in from a local farm. They can usually be found in the ticket counter area,"
+    },
+    {
+      "start": 30.46,
+      "end": 61.04,
+      "text": "interacting with travelers. More than 30 airports across the country now have therapy dogs. San Francisco has a therapy pig. San Jose, California began a dog program after the terrorist attacks of September 11th. Since its beginning, the program has now grown and has 21 therapy dogs and a therapy cat. The animals don't get startled. They have had hundreds of hours of airport training."
+    },
+    {
+      "start": 61.04,
+      "end": 91.73,
+      "text": "so they are used to having luggage and people crowding around them. These professional animals are probably better at finding their way in the airports than the most frequent of travelers. The passengers often say that seeing animals makes them feel much better and helps them to calm down before a flight. This little bit of support can sometimes make a big difference. Some passengers enjoy the animals so much that they call the airport to schedule flights around their visits."
+    },
+    {
+      "start": 91.86,
+      "end": 136.74,
+      "text": "Visits to nursing homes and schools are also a regular part of the horse's schedule. Their owner is already working on a new idea for a therapy animal, donkeys. Questions 9 to 11 are based on the passage you have just heard. Question 9. What is special about the Cincinnati Northern Kentucky International Airport? Question 10. What are the trained animals probably capable of doing in an airport? Question 11."
+    },
+    {
+      "start": 136.74,
+      "end": 139.06,
+      "text": "What do some passengers try to do?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "107",
+      "sectionId": "cet6_2019_06_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "108",
+      "sectionId": "cet6_2019_06_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

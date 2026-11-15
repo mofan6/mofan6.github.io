@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/4902d3ce2bf9f19dc60a.mp3",
+  "audioSHA256": "691460d14138eca0d42e35231ce7384df1c1958f9e68b89ce059d337741b07ec",
+  "duration": 181.611,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:53.915969+00:00",
+  "wordCount": 322,
+  "sourcePreviewMatch": 0.952,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.96,
+      "text": "Passage 2. For years ago, Jenny Weiner was in a fitness slump. She wanted to improve her physical and mental health. However, her workouts lacked intensity without a proper training program to follow. When she went to the gym, her daily ritual predominantly involved easy exercise options like jogging. She avoided more formidable exercises like lifting weights. A personal trainer who might push her was out of the question."
+    },
+    {
+      "start": 31.06,
+      "end": 60.21,
+      "text": "The extravagant cost was just unaffordable. She then discovered the fitness phone app, Slimoretix. To use the app, you first input your profile about your previous training experiences and preferences, as well as your desired goals. A virtual coach then uses that information to suggest a personalized training regime. After the workout, the app's artificial intelligence software system uses feedback from MS."
+    },
+    {
+      "start": 60.34,
+      "end": 89.92,
+      "text": "Wiener and its other 53 million users around the world to adjust future training sessions. Now, MS. Wiener finds the workouts exciting. This is because no two are ever the same. As a result, the app has helped her to lose more than 25 kilograms. The app's mathematical approach can arrange a more meticulous workout schedule. This has led to optimal results. However,"
+    },
+    {
+      "start": 89.92,
+      "end": 119.7,
+      "text": "Some experts think that apps cannot replace human personal trainers. An app cannot understand human behavior. It will not comprehend that there are competing interests outside of health and fitness. Additionally, a human trainer can add compassion to the workout. He can also make exercise fun and sustainable. Trainers can monitor whether a person is doing exercises correctly. This can safeguard against injuries."
+    },
+    {
+      "start": 119.79,
+      "end": 170.06,
+      "text": "An app cannot perceive such subtleties. Questions 12 to 15 are based on the passage you have just heard. Question 12. What was the problem Jenny Wiener encountered four years ago? Question 13. What can the fitness phone app Slimmeredix do according to the passage? Question 14. Why does the passage say Jenny Wiener now finds the workouts exciting? Question 15."
+    },
+    {
+      "start": 170.06,
+      "end": 173.65,
+      "text": "What do some experts think of fitness apps like slumber edX?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "136",
+      "sectionId": "cet6_2024_12_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

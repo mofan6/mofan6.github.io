@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/28b5dd15e32994337946.mp3",
+  "audioSHA256": "3e9059db93bd67ae01ad67695410eee412b86e4bba941bbe469f3c568f0f8878",
+  "duration": 163.602,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:29.344518+00:00",
+  "wordCount": 307,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.9,
+      "text": "Passage 2. A study has found that educational TV shows come with an added lesson that influences a child's behavior. Children spending more time watching educational programs increase their emotional aggression toward other children. This shows that children can learn the educational lesson that was intended. However, they're also learning other things along the way."
+    },
+    {
+      "start": 25.97,
+      "end": 50.62,
+      "text": "This unintended impact has to do with the portrayal of conflict in media and how preschool age children comprehend that conflict. TV and movie producers often incorporate an element of bad behavior. This is to teach children a lesson at the end of the program. Educational shows have pro-education and pro-social goals. However,"
+    },
+    {
+      "start": 50.62,
+      "end": 80.03,
+      "text": "Conflict between characters is often depicted with characters being unkind to each other, or they may use emotionally aggressive tactics with each other. Preschool children really don't get the moral of the story. That's because it requires that they understand how all the parts of the show fit together. You need pretty complicated cognitive skills and memory skills to be able to do that. These are still developing in young children. However,"
+    },
+    {
+      "start": 80.03,
+      "end": 110.06,
+      "text": "Parents shouldn't completely constrain children's viewing. Parents should instead watch with their kids and help them to understand the plot. Parents can comment along the way and then explain the message at the end. This should explain how certain types of behavior were not appropriate. This will help children interpret and get the message and help them learn to watch the show for those messages. Questions 12 to 15 are based on the passage you have just heard."
+    },
+    {
+      "start": 110.19,
+      "end": 155.63,
+      "text": "Question 12, what does the passage say about children watching educational programs? Question 13, why can't preschool children get the moral conveyed in the TV programs? Question 14, what does the passage suggest parents do? Question 15, what should parents do right after watching the TV program?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "118",
+      "sectionId": "cet6_2021_12_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

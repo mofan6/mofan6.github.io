@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "audio": "./data/audio/6a476be1dc59d63dc524.mp3",
+  "audioSHA256": "26e6f60037bd200ab11040d3e5f4d313cb85069228d42fee96bc7a69eaf82273",
+  "duration": 206.258,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:48.784229+00:00",
+  "wordCount": 468,
+  "sourcePreviewMatch": 0.97,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.11,
+      "text": "recording too. There are probably teams you've worked with that you never want to work with again. But there must have also been other teams that you would prize reuniting with professionally. In other words, your team had vitality. Vitality comes about when the ties people form with their fellow team members are such that they stay connected even after the team breaks up. What characteristics of a team"
+    },
+    {
+      "start": 26.11,
+      "end": 55.15,
+      "text": "make its members more likely to stay in contact despite no longer working together. This question has been answered recently in a study published in a business journal. One of the two key factors the research team discovered is sameness, specifically sharing the same gender or ethnic origin. The more members of a team share similar demographics, the more inclined they'll be to remain associates long after the team has served its purpose."
+    },
+    {
+      "start": 55.28,
+      "end": 83.63,
+      "text": "After ties are established, similarity strengthens them. As a result, they regard these individuals with greater trust and mutual understanding, which motivates them to seek further opportunities for collaboration. In effect, people tend to create stronger and longer-lasting connections with similar others. Someone who looks and sounds different from us may have the resources we need to be more successful"
+    },
+    {
+      "start": 83.63,
+      "end": 110.16,
+      "text": "yet we find them to be significantly less credible simply because they are different. If you are a fierce advocate of workplace diversity, you'll no doubt be horrified by such a revelation. The second factor identified by the researchers is the quality of the relationships among the team members. The more they trust one another, share the same goals and depend on each other for the achievement of those goals."
+    },
+    {
+      "start": 110.16,
+      "end": 140.1,
+      "text": "the stronger their chances of maintaining their connections despite no longer working as one team. Teams with quality relationships have a shared belief that it's safe to take risks with each other and that members are obliged to share the workload and help out. From personal experience, I can see both the truth and the inconsistency of such studies. The truth is some of my closest friendships were formed as a result of having worked together on Teams"
+    },
+    {
+      "start": 140.1,
+      "end": 168.77,
+      "text": "and I actively seek opportunities to work with them again. The inconsistency, though, is that I've never worked for a team more successful and cohesive than the one of which I'm a member right now, and yet the four of us have very little in common and are completely different demographically, so I'm unlikely to question the value of a diverse workforce. Questions 19 to 22 are based on the lecture you have just heard. Question 19."
+    },
+    {
+      "start": 168.77,
+      "end": 198.32,
+      "text": "What does the speaker say about a team with vitality? Question 20. What do the researchers find out about members of a team? Question 21. What do we learn about the team the speaker is currently working in?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "121",
+      "sectionId": "cet6_2022_06_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "122",
+      "sectionId": "cet6_2022_06_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "123",
+      "sectionId": "cet6_2022_06_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/3149922c5439640e6c42.mp3",
+  "audioSHA256": "b66108ebaf7cfa0e015eeec96a6fdc6d9905263bd25a12f8042057e96744eed5",
+  "duration": 172.77,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:42.851499+00:00",
+  "wordCount": 352,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 34.74,
+      "text": "Conversation 1. Good morning, safe house insurance. My name is Paul. How can I help you today? Morning. I wouldn't say that is good from where I am standing. This is Miss Wilson, and this is the third time I've called this week. Since receiving your letter about our insurance claim, I'm getting a little fed up with my calls about my claim being completely disregarded. Miss Wilson, thank you for calling back."
+    },
+    {
+      "start": 35.57,
+      "end": 66.54,
+      "text": "Can I take some details to help me look at your claim? It's Miss Mae Wilson of 15 South Sea Road in Cornwall, and the details are that our village was extensively flooded two months ago. The entire ground floor of our cottage was submerged in water. And five of us have been living in a caravan ever since. You people are still withholding the money we are entitled to over a bizarre technical detail, and it's not acceptable, Paul."
+    },
+    {
+      "start": 67.38,
+      "end": 98.0,
+      "text": "Miss Wilson, according to the notes on your account, the bizarre technical detail that you mentioned refers to the fact that you hadn't paid house insurance the month before the incident. That money left our account, and now that you should be paying out, you are suddenly saying that you didn't receive it on time. I'm really skeptical about this claim. The contract does say that any missed payment in a year will affect the terms and conditions of the insurance contract and may affect claims."
+    },
+    {
+      "start": 98.77,
+      "end": 147.01,
+      "text": "Of course, I can pass you on to my manager to talk to you more about this. I've already spoken to him, and you can tell him I'm furious now and that your company has a lawsuit on its hands. You will be hearing from my lawyer. Goodbye. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What is the woman complaining about? Question 2. What is the problem the woman's family encountered? Question 3."
+    },
+    {
+      "start": 147.01,
+      "end": 164.82,
+      "text": "What has caused the so-called bizarre technical detail according to the man? Question 4. What does the woman say she will do at the end of the conversation?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "112",
+      "sectionId": "cet6_2020_12_1_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "114",
+      "sectionId": "cet6_2020_12_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

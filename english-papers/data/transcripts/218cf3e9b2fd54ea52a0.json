@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/218cf3e9b2fd54ea52a0.mp3",
+  "audioSHA256": "845dd3080ce39b7498f9c38b525a94d1e29e782cd90c7d61b8b6fa732de79047",
+  "duration": 211.282,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:20.873658+00:00",
+  "wordCount": 463,
+  "sourcePreviewMatch": 0.9,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.62,
+      "text": "Recording one. Every year, of the more than two. Five billion bags checked on a flight's worldwide. 26 million go missing. And of that 26 million, one million never make it back to their original owner. Bad weather and flight delays, miscoded destination tags, and some people simply forgetting to pick up one of their bags are a few of the reasons. But the number one reason a bag ends up lost is that it has no ID tag"
+    },
+    {
+      "start": 30.62,
+      "end": 60.11,
+      "text": "and airlines don't know to whom it belongs. Transferring baggage from check-in to departure gates to arrival gates to baggage claim is a delicate piece of timing. If the system moves too slowly, the bags won't make connecting flights. If it's too fast, the bags may make the connection, but the passengers might miss the flight. Each airport has its own way of allotting how much time a bag needs to move in transit."
+    },
+    {
+      "start": 60.3,
+      "end": 90.13,
+      "text": "Some airports have sophisticated automated systems, including scanners that read baggage labels, destination coded vehicles that load and unload the bags without stopping, and sorting machines that route baggage to the appropriate gate. Even so, all that technology may not save your baggage tag from being torn off on the conveyor belt, making you the owner of a bag with no name. Once a bag goes missing and the passenger files a claim,"
+    },
+    {
+      "start": 90.13,
+      "end": 119.79,
+      "text": "The bag is declared mishandled by the carrier. Mishandled refers to bags that have been delayed, lost, stolen, or damaged. Most delayed bags are only one flight behind their owners and can be delivered within 24 hours. The other bags are examined by airline employees for clues to their ownership and destination. If the mystery is solved, those bags are returned to their owners within four or five days."
+    },
+    {
+      "start": 119.92,
+      "end": 149.65,
+      "text": "Bags with no destination code or identification tag are shipped to a central warehouse and undergo a comprehensive baggage tracing process over the next 90 days. Airlines inventory their mishandled baggage and many use a database to match the contents with owners descriptions. It takes about three months to go from missing in action to irretrievably lost. Once that happens, the bags are donated to charity"
+    },
+    {
+      "start": 149.65,
+      "end": 185.28,
+      "text": "sold at auction, or purchased by a company which sells them to the public. So, never pack anything of real value in your checked baggage and make sure your name is on the bag along with your phone number so an agent can contact you. Questions 16 to 18 are based on the lecture you have just heard. Question 16. What is the number one reason a bag ends up lost, according to this talk? Question 17."
+    },
+    {
+      "start": 185.28,
+      "end": 203.34,
+      "text": "What may happen to your baggage even when there are sophisticated automated systems? Question 18. What does the speaker advise us to do at the end of the talk?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "142",
+      "sectionId": "cet6_2025_12_1_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "144",
+      "sectionId": "cet6_2025_12_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

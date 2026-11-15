@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/48ca7293cfd9002fc965.mp3",
+  "audioSHA256": "85a8d06979e091a18e7e73bfaa7d76dc405f33af425b6d4b2ea13f5756bdbfc7",
+  "duration": 180.746,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:49.916221+00:00",
+  "wordCount": 377,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 32.59,
+      "text": "Hi Frank, are you working through your lunch hour again? No, not at all. It's my 10th wedding anniversary next week and I promised Jane that I would book a city break for us as I have annual leave to take and it would be nice to celebrate somewhere warm, so I'm trying to book something in Barcelona. That sounds so romantic. I adore Barcelona. It's such a fabulous cosmopolitan city. There's so much to do there."
+    },
+    {
+      "start": 33.39,
+      "end": 60.74,
+      "text": "Excellent food and that cathedral that they are still building after about 150 years. Very cool. I know, but the anniversary is looming and I'm still scrambling to find accommodation. Everything is either wildly expensive or already fully booked. I'm starting to feel a bit frantic. Well, if you are going for a whole week."
+    },
+    {
+      "start": 60.74,
+      "end": 90.64,
+      "text": "Why don't you do a couple of nights in somewhere really glamorous and then do the rest of the week a bit further up the coast where the accommodation is cheaper and that will offset the cost of the expensive place? That might be a good plan. It's not too expensive to rent a car, so we could still drive into the city. Yes, there are lots of places outside the city that have pools and are all inclusive, so we wouldn't even need to pay for food or drinks."
+    },
+    {
+      "start": 91.47,
+      "end": 124.56,
+      "text": "I'll send a query now about the dates we're interested in. That sounds perfect. I'm sure that Jane will be absolutely thrilled to bits. I really do recommend visiting that cathedral. You can go all the way up to the top of it, but you need to go up a really steep spiral staircase to get there. Considering Jane is terrified of heights, I think if I tried to make her do that, I would come back divorced. Thanks for the help, though."
+    },
+    {
+      "start": 125.3,
+      "end": 172.82,
+      "text": "It was turning into a logistical nightmare. Questions one to four are based on the conversation you have just heard. Question one, what is the man planning to do? Question two, why is the man starting to feel a bit frantic? Question three, what does the woman suggest the man do? Question four, what does the man say about his wife Jane?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "146",
+      "sectionId": "cet6_2026_06_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "147",
+      "sectionId": "cet6_2026_06_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

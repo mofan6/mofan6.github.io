@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "audio": "./data/audio/950ed41bd752226c4ad0.mp3",
+  "audioSHA256": "adf6c78856a6dbb7ac88cac709d0a95092b7a3f35087995350fffa2a181abacc",
+  "duration": 215.69,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:46.096289+00:00",
+  "wordCount": 458,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.44,
+      "text": "For many pregnant women, understanding what seafood is safe and healthy and what should be avoided because of mercury concerns comes with a lot of worrying. In part, that's because the federal government's advice on the matter, first issued in 2004, has long been criticized as vague. That guidance has included advice on how much seafood to eat and which species pregnant"
+    },
+    {
+      "start": 25.44,
+      "end": 48.88,
+      "text": "and breastfeeding women should avoid over concerns about mercury contamination. But critics say the government advisory has done more harm than good, scaring many pregnant and breastfeeding women away from eating seafood altogether. The problem is real. According to a spokesman for the Food and Drug Administration, or FDA for short,"
+    },
+    {
+      "start": 48.88,
+      "end": 78.5,
+      "text": "The agency analyzed fish consumption data from more than 1,000 pregnant women in the U.S. and found that 21% of them ate no fish whatsoever in the previous month. And those who did eat fish consumed far less than recommended by the dietary guidelines. Some 50% ate less than 2 ounces a week and 75% ate less than 4 ounces. This week, the FDA issued an update to the advice."
+    },
+    {
+      "start": 78.5,
+      "end": 107.28,
+      "text": "listing more than 60 species in a chart that ranks fish as a best choice, good choice, and choices to avoid. The goal is to make it easier for mothers to be to feel confident about the type of seafood they include in their diets. The new advice recommends consumers choose a variety of fish to eat, and it comes with an easy to understand illustration of what an appropriate portion size should be. For ounces for an adult,"
+    },
+    {
+      "start": 107.28,
+      "end": 133.2,
+      "text": "and two ounces for children aged four to seven. And while expectant mothers have long been warned to stay away from shark and four other particular types of fish from the Gulf of Mexico, now there are three new species on the list of what to avoid. But not everyone is thrilled with the new advice. Critics say the new advice doesn't always agree with the agency's own scientific findings."
+    },
+    {
+      "start": 133.36,
+      "end": 160.34,
+      "text": "While mercury is of great concern when people are talking about pregnant women and seafood, it's not the only factor contributing to anxiety. The FDA maintains that its final consumption recommendations were based on thorough scientific analysis. Agency spokesman Castle says the FDA believes the recommendations will increase confidence, not uncertainty. But critics disagree."
+    },
+    {
+      "start": 160.43,
+      "end": 203.62,
+      "text": "They think the FDA's advice is not based on the evidence in its own detailed report, and so it confuses everyone. Question 16 to 18 are based on the lecture you have just heard. Question 16, what does the speaker say about the federal government's advice on seafood safety? Question 17, what did the Food and Drug Administration do this week? Question 18, according to the speaker,"
+    },
+    {
+      "start": 203.62,
+      "end": 207.76,
+      "text": "What are people concerned about regarding pregnant women and seafood?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "145",
+      "sectionId": "cet6_2026_06_1_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

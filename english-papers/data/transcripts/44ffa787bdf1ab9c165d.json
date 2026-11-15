@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/44ffa787bdf1ab9c165d.mp3",
+  "audioSHA256": "5288b27e99c333f191a69c110dd0ef1ba40225e7ad6837afc9e33a8e386fe90e",
+  "duration": 221.955,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:13.048205+00:00",
+  "wordCount": 465,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.33,
+      "text": "recording one. Most people dislike their jobs. It's an astonishing but statistical fact. A primary cause of employee dissatisfaction, according to fresh research, is that many believe they have terrible managers. Few describe their managers as malicious or manipulative, though. While those types certainly exist, they're a minority. The majority of managers seemingly just don't know any better."
+    },
+    {
+      "start": 29.49,
+      "end": 55.86,
+      "text": "They're often emulating bad managers they've had in the past. It's likely they've never read a management book or attended a management course. They might not have even reflected on what good management looks like and how it would influence their own management style. The researchers interviewed employees about their managers, beginning with a question about the worst manager they had ever had. From this."
+    },
+    {
+      "start": 55.86,
+      "end": 81.09,
+      "text": "The researchers came up with four main causes of why some managers are perceived as being simply awful at their jobs. The first cause was company culture, which was seen by employees as enabling poor management practices. It was specifically stressful work environments, minimal training, and a lack of accountability that were found to be the most blameworthy. Often,"
+    },
+    {
+      "start": 81.09,
+      "end": 110.96,
+      "text": "A manager's superiors can effectively encourage a manager's distasteful behavior when they fail to discipline the person's wrongdoings. Such workplaces are sometimes described as toxic. The second cause was attributed to the manager's characteristics. Those deemed to be most destructive were odd people, those without drive, those who allow personal problems into the workplace, and those with an unpleasant temperament or personality in general."
+    },
+    {
+      "start": 111.12,
+      "end": 139.57,
+      "text": "The third cause of poor management was associated with a deficiency of qualifications. Not so much the formal variety one obtains from a university, but the informal variety that comes from credible work experience and professional accomplishments. The fourth cause concerned managers who've been promoted for reasons other than potential. One reason in particular why these people had been promoted was that they had been around the longest."
+    },
+    {
+      "start": 139.79,
+      "end": 170.53,
+      "text": "It wasn't their skill set or other merits that got them the job. It was their tenure. A point worth making is that the study was based only on the perspective of employees. The researchers didn't ask senior leaders what they thought of their frontline managers. It's quite possible their content with how the individuals they promoted are now performing, merely ignorant of the damage they're actually causing, which might explain why, as the researchers conclude,"
+    },
+    {
+      "start": 170.53,
+      "end": 214.0,
+      "text": "Those same middle managers are usually unaware that they are a bad manager. Question 16 to 18 are based on the lecture you have just heard. Question 16, what is a primary cause of employee dissatisfaction, according to recent research? Question 17, what is one of the causes for poor management practices? Question 18, what do we learn about the study on job dissatisfaction?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "115",
+      "sectionId": "cet6_2021_06_1_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

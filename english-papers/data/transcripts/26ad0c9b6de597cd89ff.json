@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "audio": "./data/audio/26ad0c9b6de597cd89ff.mp3",
+  "audioSHA256": "2e274430466005c79ae71b6b354d2c993ba290e837325ec2f1f57a312486d886",
+  "duration": 241.282,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:24.899683+00:00",
+  "wordCount": 461,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.36,
+      "text": "Recording three. Today I'm going to talk about Germany's dream airport in Berlin. The airport looks exactly like every other major modern airport in Europe, except for one big problem. More than seven years after it was originally supposed to open, it still stands empty. Germany is known for its efficiency and refined engineering, but when it comes to its new ghost airport, this reputation could not be further from the truth."
+    },
+    {
+      "start": 29.65,
+      "end": 58.9,
+      "text": "Plagued by long delays, perpetual mismanagement, and ever soaring costs, the airport has become something of a joke among Germans and a source of frustration for local politicians, business leaders, and residents alike. Planning for the new airport began in 1989. At the time, it became clear that the newly reunified Berlin would need a modern airport with far greater capacity than its existing airports."
+    },
+    {
+      "start": 59.02,
+      "end": 85.76,
+      "text": "The city broke ground on the new airport in 2006. The first major sign of problems came in summer 2010, when the construction corporation pushed the opening from October 2011 to June 2012. In 2012, the city planned an opening ceremony, but less than a month beforehand. Inspectors found significant problems with the fire safety system"
+    },
+    {
+      "start": 85.76,
+      "end": 116.27,
+      "text": "and pushed the opening back again to 2013. It wasn't just the smoke system. Many other major problems subsequently emerged. More than 90 kilometers of cable were incorrectly installed. 4,000 doors were wrongly numbered. Escalators were too short, and there was a shortage of check-in desks. So why, with so many problems discovered, didn't the airport corporation decide to give up on the project and start over?"
+    },
+    {
+      "start": 116.37,
+      "end": 146.43,
+      "text": "The reason is simple. People are often hesitant to terminate a project when they've already invested time or resources into it, even if it might make logical sense to do so. The longer the delays continued, the more problems inspectors found. Leadership of the planning corporation has changed hands nearly as many times as the opening date has been pushed back. Initially, rather than appointing a general contractor to run the project,"
+    },
+    {
+      "start": 146.43,
+      "end": 175.39,
+      "text": "the corporation decided to manage it themselves, despite lack of experience with an undertaking of that scale. To compound the delays, the unused airport is resulting in massive costs. Every month it remains unopened costs between 9 and 10 million euros. Assuming all goes well, the airport should open in October 2020. But the still empty airport stands as the biggest embarrassment"
+    },
+    {
+      "start": 175.39,
+      "end": 220.43,
+      "text": "to Germany's reputation for efficiency and a continuing drain on city and state resources. Questions 22 to 25 are based on the recording you have just heard. Question 22. What does the speaker say about the dream airport in Berlin? Question 23. Why was there a need for a new airport in Berlin? Question 24. Why did Berlin postpone the opening of its dream airport again and again?"
+    },
+    {
+      "start": 228.24,
+      "end": 233.33,
+      "text": "Question 25. What happens while the airport remains in use?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "110",
+      "sectionId": "cet6_2019_12_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "111",
+      "sectionId": "cet6_2019_12_3_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

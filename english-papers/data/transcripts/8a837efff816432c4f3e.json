@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/8a837efff816432c4f3e.mp3",
+  "audioSHA256": "9b2626d7de290b6b202decfb228441a894c00d78282122f3ed76ca3e3fb5e8a5",
+  "duration": 189.227,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:44.162792+00:00",
+  "wordCount": 385,
+  "sourcePreviewMatch": 0.96,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 31.44,
+      "text": "conversation to. You say your shop has been doing well. Could you give me some idea of what doing well means in facts and figures? Well, doing well means averaging 1,200 pounds or more a week for about seven years, making almost a quarter of a million pounds. And doing well means your earnings are rising. Last year we did slightly over 50,000 and this year we hope to do more than 60,000."
+    },
+    {
+      "start": 32.27,
+      "end": 66.74,
+      "text": "So that's good if we continue to rise. Now, that's gross earnings, I assume. What about your expenses? Yes, that's gross. The expenses, of course, go up steadily. And since we've moved to this new shop, the expenses have increased greatly because it's a much bigger shop. So I couldn't say exactly what our expenses are. There's something in the region of six or seven thousand pounds a year."
+    },
+    {
+      "start": 66.74,
+      "end": 97.3,
+      "text": "which is not high. Commercially speaking, it's fairly low and we try to keep our expenses as low as we can. And your prices are much lower than the same goods in shops round about. How do the local shopkeepers feel about having a shop doing so well in their midst? Perhaps a lot of them don't realize how well we're doing because we don't make a point of publicizing. That was a lesson we learned very early on."
+    },
+    {
+      "start": 98.06,
+      "end": 129.58,
+      "text": "We were very friendly with all local shopkeepers and we happen to mention to a local shopkeeper how much we had made that week. He was very unhappy and never as friendly again. So we make a point of never publicizing the amount of money we make. But we're on very good terms with all the shops. None of them have ever complained that we're putting them out of business or anything like that. I think it's a nice friendly relationship."
+    },
+    {
+      "start": 130.32,
+      "end": 181.2,
+      "text": "Maybe if they did know what we made, perhaps they wouldn't be so friendly. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What are the speakers mainly talking about? Question 6. What does the woman say her shop tries to do? Question 7. What do we learn about the goods sold at the woman's shop? Question 8. Why doesn't the woman want to make known their earnings anymore?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "95",
+      "sectionId": "cet6_2016_12_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "96",
+      "sectionId": "cet6_2016_12_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

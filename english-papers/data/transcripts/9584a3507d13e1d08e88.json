@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/9584a3507d13e1d08e88.mp3",
+  "audioSHA256": "50f6765fc6f8d3f6d71a54ab53ad7198afcb506389f6d0640c2d7729e5a9577d",
+  "duration": 203.866,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:30.899253+00:00",
+  "wordCount": 448,
+  "sourcePreviewMatch": 0.974,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.0,
+      "text": "Recording one. American researchers have discovered the world's oldest paved road, a 4,600-year-old highway. It linked a stone pit in the Egyptian desert to waterways that carry blocks to monument sites along the Nile. The eight-mile road is at least 500 years older than any previously discovered road. It is the only paved road discovered in ancient Egypt."
+    },
+    {
+      "start": 28.0,
+      "end": 54.13,
+      "text": "said geologist Thomas Bowne of the United States Geological Survey. He reported the discovery on Friday. The road probably doesn't rank with the pyramids as a construction feat, but it is a major engineering achievement, said his colleague, geologist James Harrell of the University of Toledo. Not only is the road earlier than we thought possible, we didn't even think they built roads."
+    },
+    {
+      "start": 54.29,
+      "end": 83.39,
+      "text": "The researchers also made a discovery in the stone pit at the northern end of the road, the first evidence that the Egyptians used rock saws. This is the oldest example of saws being used for cutting stone, said Bounds colleague James Hoffmeyer of Wheaton College in Illinois. That's two technologies we didn't know they had, Harrell said. And we don't know why they were both abandoned. The road was discovered in the Fium Depression"
+    },
+    {
+      "start": 83.39,
+      "end": 111.38,
+      "text": "about 45 miles southwest of Cairo. Short segments of the road had been observed by earlier explorers, Bowne said, but they failed to realize its significance or follow up on their observations. Bowne and his colleagues stumbled across it while they were doing geological mapping in the region. The road was clearly built to provide services for the newly discovered stone pit. Bowne and Harrell"
+    },
+    {
+      "start": 111.38,
+      "end": 140.93,
+      "text": "have found the camp that housed workers at the stone pit. The road appears today to go nowhere, ending in the middle of the desert. When it was built, its terminal was a dock on the shore of Lake Muares, which had an elevation of about 66 feet above sea level, the same as the dock. Lake Muares received its water from the annual floods of the Nile. At the time of the floods, the river and lake were at the same level"
+    },
+    {
+      "start": 140.93,
+      "end": 171.22,
+      "text": "and connected through a gap in the hills, near the modern villages of El Lajuan and Hira. Harrell and Baum believed that blocks were loaded onto barges during the dry season, then floated over to the Nile during the floods to be shipped off to the monument sites at Giza and Saqqara. Question 16 to 18 are based on the lecture you have just heard. Question 16. What do we learn from the lecture about the world's oldest paved road in Egypt?"
+    },
+    {
+      "start": 179.02,
+      "end": 195.92,
+      "text": "Question 17. What did the researchers discover in the stone pit? Question 18. For what purpose was the paved road built?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "103",
+      "sectionId": "cet6_2018_06_1_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "105",
+      "sectionId": "cet6_2018_06_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/21904c0836038b648a2e.mp3",
+  "audioSHA256": "7a04dc51993906fadad0e1ea2e5898c2070d22cec0ea3d1f5cdf07593d69261e",
+  "duration": 209.426,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:48.966256+00:00",
+  "wordCount": 456,
+  "sourcePreviewMatch": 0.976,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.36,
+      "text": "recording too. Now, believe it or not, people sometimes lie in order to maintain a good, honest reputation, even if it hurts them to do so. At least, this is what a team of scientists is suggesting with evidence to prove it. Picture this scenario. You often drive for work and can be compensated for up to 400 miles per month. Most people at your company drive about 300 miles each month."
+    },
+    {
+      "start": 29.36,
+      "end": 58.94,
+      "text": "But this month you drove 400 miles. How many miles do you think you'd claim in your expense report? The scientists asked this exact question as part of the study we're discussing today with surprising results. They found that 12% of respondents reported the distance they drove as less than the actual figure, giving an average answer of 384 miles. In other words, they lied about the number of miles."
+    },
+    {
+      "start": 58.94,
+      "end": 83.62,
+      "text": "even though they would forfeit money they were owed. The researchers believed this was to seem honest, with the assumption being that others would be suspicious of a high expense claim. But why would people fabricate numbers to their own detriment? The researchers explained that many people care a great deal about their reputation and how they'll be judged by others. If they care enough,"
+    },
+    {
+      "start": 83.62,
+      "end": 111.49,
+      "text": "Their concern about appearing honest and not losing the respect of others may be greater than their desire to actually be honest. The researchers assert that the findings suggest that when people obtain very favorable outcomes, they anticipate other people's suspicious reactions and prefer lying and appearing honest to telling the truth and appearing as selfish liars. So why is this research important? Well,"
+    },
+    {
+      "start": 111.49,
+      "end": 140.42,
+      "text": "Experts generally agree there are two main types of lie, selfish lies and lies that are meant to benefit others. The first, as you may predict, is for selfish gain, such as submitting a fraudulent claim to an insurance company, while the second involves lying to help others or not offend others. For example, telling a friend whose outfit you don't like that they look great. But the researchers are suggesting a third type of lying."
+    },
+    {
+      "start": 140.42,
+      "end": 170.75,
+      "text": "lying to maintain a good reputation. Now, this hypothesis is new, and some skeptics argue that this isn't a whole new category of lie, but the findings seem intuitive to me. After all, one of the main motivations for lying is to increase our worth in the eyes of others. So it seems highly likely that people will lie to seem honest. Questions 19 to 22 are based on the lecture you have just heard."
+    },
+    {
+      "start": 170.75,
+      "end": 201.49,
+      "text": "What did a team of scientists find in their study? Question 20. Why would people fabricate numbers to their own detriment, according to the researchers? Question 21. What does the speaker think of the researcher's findings?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "112",
+      "sectionId": "cet6_2020_12_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "114",
+      "sectionId": "cet6_2020_12_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

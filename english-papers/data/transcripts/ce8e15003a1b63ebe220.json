@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "audio": "./data/audio/ce8e15003a1b63ebe220.mp3",
+  "audioSHA256": "6ae75b77a5cfc1219ce1793facee9ac874da467f2a4b5dd39cba9ffbc8fb1a74",
+  "duration": 153.45,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:19.409385+00:00",
+  "wordCount": 305,
+  "sourcePreviewMatch": 0.917,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.64,
+      "text": "Passage 1. A report on sleep and nutrition released this month found that people who consistently went to bed earlier than 11p. M. Took in fewer calories and ate more healthy food. In contrast, night owls who go to bed between 11p. M. And 3a. M. Tend to consume more coffee, alcohol, refined sugars and processed meats than early risers."
+    },
+    {
+      "start": 30.77,
+      "end": 60.45,
+      "text": "This report corresponds with the existing scientific literature on bedtime and wellness. The relationship between getting more sleep and making better food choices is well documented. A study published last year in the American Journal of Clinical Nutrition found that people who sleep more tend to eat less unhealthy food than their peers who don't get as much rest. And a 2015 study from the University of California, Berkeley,"
+    },
+    {
+      "start": 60.45,
+      "end": 89.58,
+      "text": "found that teens who go to bed late are more likely to gain weight over a five-year period. As a group, night owl types tend to eat less healthy food and take in more calories overall than early risers. The later one goes to bed, the more calories one records the next day. It is as yet a challenge to explain the cause and effect relationship between sleep and nutrition. There may be a third factor that impacts both of them."
+    },
+    {
+      "start": 89.58,
+      "end": 128.18,
+      "text": "or the relationship could be reversed, that is, people who eat less fall asleep earlier. Still, if late sleepers want to lose a few pounds, they can go to bed earlier than they usually do, thereby reducing their chances of taking snacks before bedtime. Questions 9 to 11 are based on the passage you have just heard. Question 9. What do we learn about the report released this month? Question 10. What is the study from the University of California"
+    },
+    {
+      "start": 128.18,
+      "end": 145.52,
+      "text": "Berkeley find about teens who go to bed late Question 11. What should night owls do to reduce their consumption of unhealthy food?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "101",
+      "sectionId": "cet6_2017_12_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

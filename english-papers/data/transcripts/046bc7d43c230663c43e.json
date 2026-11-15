@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/046bc7d43c230663c43e.mp3",
+  "audioSHA256": "2916ad43165ffde2cdf4d518ee107effe814578f16d7508118ad497dd23bbe38",
+  "duration": 208.668,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:16.996358+00:00",
+  "wordCount": 390,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 37.02,
+      "text": "Conversation 1. You're going to give a short speech of thanks for the speaker this evening, aren't you, Bill? Yes. You don't sound very enthusiastic. It's not that bad, is it? No, I don't mind really, but I can never forget the first speech of thanks I did. Why, what happened? Well, I was in my early twenties. I had joined the local history society. Yes. Anyway,"
+    },
+    {
+      "start": 37.02,
+      "end": 69.81,
+      "text": "I went along to a lecture by a Miss Bly. Oh, do go on. She was going to talk, with slides, about our town in the 18th century. She had just published a book on the subject, which was reckoned to be quite good. So, I went along. When I arrived, the secretary asked me if I could give the speech of thanks. Rather stupidly, I said yes. We've all done it."
+    },
+    {
+      "start": 70.54,
+      "end": 105.52,
+      "text": "Anyway, from that point on, I was scared. What should I say? I decided to make notes during the lecture and refer to interesting parts and thank her on behalf of the society. In fact, by the time Ms. Bly stood up to talk, I was feeling much better. But she was so nervous that she kept forgetting what to say. And she spoke almost in a whisper. People at the back kept calling out, we can't hear. It was embarrassing."
+    },
+    {
+      "start": 106.29,
+      "end": 140.05,
+      "text": "I can imagine it. At least the slides were good. That is, until the bulb and the projector blew, and she had to finish the talk with no illustrations. So what did you say in your speech of thanks? What can you say? You have to be polite. I mentioned the interesting facts, referred to the excellent slides, and then finished up by saying, we'd all like to thank Ms. Bly for blowing us her slides. Oh no."
+    },
+    {
+      "start": 140.82,
+      "end": 196.7,
+      "text": "I felt terrible. I tried to apologize, not very successfully. And the speech of thanks this evening? I'll write down exactly what I'm going to say, and read it carefully. Questions 1 to 4 are based on the conversation you have just heard. Question 1. What is the man asked to do this evening? Question 2. What do we learn about the man? Question 3. What does the man say about Miss Bly? Question 4."
+    },
+    {
+      "start": 196.7,
+      "end": 200.69,
+      "text": "What does the man say about the first time he gave a speech of thanks?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "101",
+      "sectionId": "cet6_2017_12_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

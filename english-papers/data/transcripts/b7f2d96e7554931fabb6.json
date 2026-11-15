@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "audio": "./data/audio/b7f2d96e7554931fabb6.mp3",
+  "audioSHA256": "3bdfee45b2d8130503626aaf149971a64744b3bc0973d447ba323d7c9a2ee2fb",
+  "duration": 191.578,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:04.479024+00:00",
+  "wordCount": 458,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.88,
+      "text": "Recording 2. If chronic lateness has taken over your life and turned into a defining trait of who you are, it's likely that you're losing out on job offers, recreational opportunities, friendships, and more. If you're showing up late to your own life, get organized, prioritize punctuality, and address any underlying causes. When you have to be somewhere, try to arrive 15 to 30 minutes before you need to."
+    },
+    {
+      "start": 28.94,
+      "end": 59.5,
+      "text": "If you always run late, that means you must be failing to account for something you always do. Anticipate that by giving yourself extra time to arrive. Keep track of whether or not you actually do arrive early. You might find that leaving early gets you to places exactly on time. Set two alarms. Set one alarm that lets you know it's time to drop what you're doing and a second alarm that means you need to walk out the door. Obey the alarms."
+    },
+    {
+      "start": 59.6,
+      "end": 89.17,
+      "text": "As soon as the first alarm goes off, stop what you're doing. If it's something you'll be coming back to, like a project for work, make a note to remind yourself where you left off. Grab everything you need and make sure you know how to get where you're going. Aim to be out the door and on your way before the second alarm rings. This will only work if you take the alarm seriously, so make sure you react as soon as you hear them. Prepare for the day ahead."
+    },
+    {
+      "start": 89.33,
+      "end": 118.34,
+      "text": "Have all of your notes and materials organized well in advance of each event so that all you have to do is grab them and go when it's the actual day. If mornings are a struggle for you, do as much as you can to ready yourself the night before. Before you go to bed, lay out your clothes and pack your bag for the next day. Learn to leave time in between tasks and meetings. It soon becomes unbearable to shift between one meeting"
+    },
+    {
+      "start": 118.34,
+      "end": 147.28,
+      "text": "and another without space in between. If you overschedule yourself, however, you'll arrive late as soon as you hit a bump. As well as giving you space, this time also acts as a buffer between events, which can be borrowed from should you be held up in a prior meeting, allowing you to still get to the next one on time. Calculate transit time between activities and then add 10 to 30 minutes for unexpected delays."
+    },
+    {
+      "start": 147.44,
+      "end": 183.63,
+      "text": "Questions 19 to 22 are based on the lecture you have just heard. Question 19, what is the speaker's purpose of giving this talk? Question 20, what should you do if mornings are a struggle for you? Question 21, according to the speaker, what can we do to combat unexpected delays?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "139",
+      "sectionId": "cet6_2025_06_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "paperId": "141",
+      "sectionId": "cet6_2025_06_3_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

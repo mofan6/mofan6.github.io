@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/9aab5d7788daee5237e6.mp3",
+  "audioSHA256": "5aebb72eaadb3399d9d6cbe81f39a8a6a5b4c7c751e34d331b6f3dd8931d0449",
+  "duration": 169.114,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:34.399884+00:00",
+  "wordCount": 382,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 31.5,
+      "text": "Hi David, I haven't seen you in class for almost two weeks. We thought you had disappeared on holiday early or something. Hi Sarah, well it's a bit of a long story I'm afraid. I got a throat infection last week and had to go to the hospital to get some antibiotics as I really wasn't getting any better. Oh yeah, there have been so many viruses going around this winter. The weather's been so awful for the last few weeks."
+    },
+    {
+      "start": 32.3,
+      "end": 63.57,
+      "text": "And on the way back from the hospital I slipped on some ice and fell and then had to go to the hospital to get an x-ray because I'd basically thought I'd broken my wrist. Although thankfully it's not broken, but I need to be careful with it for the next few weeks. Oh that's too bad, how unfortunate. To make things worse, I managed to fall right in front of four girls from the ninth grade, so I was utterly humiliated. Plus the laptop in my bag was broken too."
+    },
+    {
+      "start": 64.34,
+      "end": 93.65,
+      "text": "Now what a complete catastrophe. Is the laptop still under warranty? If it is, then you can easily send it back to the manufacturer and they'll send you a brand new one for free, surely. The warranty ran out three days before I broke it and all my essays are in there and I need to hand them in before we break for the Christmas holidays. Listen, I have a number of a really good affordable computer repair shop at home."
+    },
+    {
+      "start": 94.45,
+      "end": 133.92,
+      "text": "My dad has used this guy before and he can work miracles Let's go back to my house and we can call the repair shop and you can have some tea and cookies, too Wow, thanks Sarah. That would be great Let me just call my mom and let her know I'll be home a little bit later Questions 1 to 4 are based on the conversation you have just heard Question 1. What did Sarah think David was doing for the last two weeks? Question 2"
+    },
+    {
+      "start": 133.92,
+      "end": 161.17,
+      "text": "What happened to David on his way back from the hospital? Question 3. What does Sarah say they should do with the damaged computer? Question 4. What does Sarah say she is going to do?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "119",
+      "sectionId": "cet6_2021_12_2_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "paperId": "120",
+      "sectionId": "cet6_2021_12_3_listening_1",
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

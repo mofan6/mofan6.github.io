@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "audio": "./data/audio/34572f26533400f41912.mp3",
+  "audioSHA256": "0517d34fffefb050f0d47a7bb6b557282e14ea5857d6a5c01d23a6b9a68f7782",
+  "duration": 201.867,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:47.467858+00:00",
+  "wordCount": 436,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.2,
+      "text": "Recording one. Appear to be submissive, humble, grateful, and undemanding. Show great pleasure when a doctor comes into your room, even if the visit is brief and useless. Don't challenge anyone with authority unless you're famous or very rich. Those are a few strategies for dealing with today's American medical establishment. What patients want is to be treated with respect and consideration."
+    },
+    {
+      "start": 29.33,
+      "end": 58.35,
+      "text": "But in my experience, too few hospitals and doctors are ready to do that. In his book, A Whole New Life, novelist Reynolds Price recalls that his doctors chose a crowded hallway as the place to tell him he might have a tumor on his spinal cord. It did not occur to the two physicians that a hallway was not the most appropriate place for that particular piece of news. My surgeon, who is in his mid-30s, looks tired."
+    },
+    {
+      "start": 58.48,
+      "end": 88.13,
+      "text": "He has been overwhelmed with patients who have fallen on the winter ice. He is a witty man, but sometimes his wit is unwelcome. The health insurance company Blue Cross wants me to put you out in the snow tomorrow afternoon. He tells me, after I have been in the hospital for more than a week, I'm terrified because I have no idea where to go. I cannot walk or even lift my leg a few inches. The hospital social worker strikes me as an idiot."
+    },
+    {
+      "start": 88.13,
+      "end": 118.72,
+      "text": "but my complaints about her only annoy my surgeon. I have to work with these people,\" he tells my friend, DR. Karen Brudney, when she mercifully intervenes on my behalf and arranges for me to be transferred to another hospital. If you say one negative thing, they get defensive, she tells me later. They have this kind of institutional loyalty. Always bring an advocate, that is, any other person, with you to the hospital,"
+    },
+    {
+      "start": 118.72,
+      "end": 146.61,
+      "text": "and write down every single question and the answer, the name of every doctor and nurse. When people know you have their names, they behave better. And, Brudney adds, if you, as a patient, suggest that you might like to control even part of the situation or be consulted or informed, then you are considered difficult. They want you to be totally passive. The entire healthcare system"
+    },
+    {
+      "start": 146.61,
+      "end": 192.16,
+      "text": "particularly hospitals and nursing homes, exist for reasons that have nothing to do with taking care of patients. Patients are incidental. Questions 16 to 18 are based on the lecture you have just heard. Question 16. What does the speaker say about most American hospitals? Question 17. What does Karen Brudney suggest patients do? Question 18. What do American doctors expect their patients to be?"
+    },
+    {
+      "start": 192.16,
+      "end": 193.97,
+      "text": "According to Karen Brudney."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "121",
+      "sectionId": "cet6_2022_06_1_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "122",
+      "sectionId": "cet6_2022_06_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "123",
+      "sectionId": "cet6_2022_06_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

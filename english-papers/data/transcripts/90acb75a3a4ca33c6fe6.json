@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "audio": "./data/audio/90acb75a3a4ca33c6fe6.mp3",
+  "audioSHA256": "3827e4c2c51e4d1243495522ebe646e99937267c3c564bde3f8a6b5ba0f1d894",
+  "duration": 191.451,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:43.948582+00:00",
+  "wordCount": 380,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 32.02,
+      "text": "Conversation 2. In this episode of Money Talks, our guest is Molly Sanders, a university student and a successful young entrepreneur. Molly, tell us about your business. Well, I sell specialty clothes through a website, mainly for women who have trouble finding suitable clothes in main street shops because of their height or weight. But I do some men's clothes too. How did you get started in this business at such a young age?"
+    },
+    {
+      "start": 32.78,
+      "end": 66.59,
+      "text": "Are you studying fashion design? Actually, I'm majoring in finance but I've always loved clothes and I started making my own at 14. Did you have any sort of training in design or sewing or was it a natural ability? I'd have to say no to both. No one taught me to make clothes and most of the things I made at first were disasters. Why did you persevere? I think most people would give up if they kept failing."
+    },
+    {
+      "start": 66.59,
+      "end": 99.44,
+      "text": "especially at that age. I kept on out of necessity. As you can see, I'm very tall and I couldn't find clothes that fit me in ordinary shops, so I kept trying and developed my skills over time. Well, my notes say you earned $50,000 in profits last year, an extraordinary amount for a 20-year-old student. How did that happen? Did you see a gap in the market and decide to fill it? No."
+    },
+    {
+      "start": 100.24,
+      "end": 131.68,
+      "text": "When I started university, some classmates complimented my clothes, and when I said I made them myself, other tall women started asking if I would make theirs. And I did, and before I knew it, I was an entrepreneur. So what are your plans for the future? Do you intend to open a physical store? No, I'll keep things online to keep costs down, but I will add more clothes for children, both girls and boys."
+    },
+    {
+      "start": 131.68,
+      "end": 183.5,
+      "text": "and possibly even for infants, and I hope to add to my range of designs for men. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What do we learn about the woman? Question 6. What does the woman say about the clothes she made at first? Question 7. Why did the woman persevere in making clothes for herself? Question 8. What does the woman plan to do in the future?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "121",
+      "sectionId": "cet6_2022_06_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "122",
+      "sectionId": "cet6_2022_06_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "123",
+      "sectionId": "cet6_2022_06_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

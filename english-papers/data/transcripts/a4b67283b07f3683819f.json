@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "audio": "./data/audio/a4b67283b07f3683819f.mp3",
+  "audioSHA256": "1be2277b3fe2485ddc5df31ba8fb9358ff2de76ad80acc261a612de6ca533a15",
+  "duration": 195.794,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:53:08.685091+00:00",
+  "wordCount": 388,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 33.36,
+      "text": "Conversation 2. Welcome to our program, Book Talk. Our guest today is Frank Jones, a critic of our education system and the author of a new book, How to Reform Our Universities. Hello, Susan. Frank, you support radically changing universities in America. Yes. I believe that the purpose of higher education is to prepare young people to enter the workforce, and that our current system fails to do this."
+    },
+    {
+      "start": 34.13,
+      "end": 66.61,
+      "text": "We're allocating too many resources to disciplines that don't match the needs of employers. I think your attitude to education is a bit cynical, Frank. Surely the purpose of university is to prepare young people to participate fully in civic life, rather than just to find well-paid jobs. Susan, many young graduates struggle to find any job, let alone a good one. The job market is grim, particularly for students who study the arts."
+    },
+    {
+      "start": 67.41,
+      "end": 102.86,
+      "text": "I agree that it isn't easy for young people to find work. But you propose closing down all departments that aren't directly related to science and technology. Is that really the solution? You're overstating my point. My argument is that we need to use more of our budget on areas like science and engineering. To do that, we need to take money from subjects like literature and music. But the arts have value. They're an important part of our culture."
+    },
+    {
+      "start": 103.79,
+      "end": 134.51,
+      "text": "Studying literature or music or sculpture might not result in a job in that area, but it helps young people to think about the world in a deeper way, which makes them better citizens and makes for a better society. I agree that the arts are valuable to society. But it's naive to think that not only the most talented, but all students should study them at university level. The arts are very competitive and most graduates will end up with a great deal of debt."
+    },
+    {
+      "start": 134.51,
+      "end": 187.89,
+      "text": "obtaining a degree that has little value on the job market. Questions 5 to 8 are based on the conversation you have just heard. Question 5. What do we learn from the conversation about the man? Question 6. What does the man believe is the problem with the current American system of higher education? Question 7. How should the education budget be allocated according to the man? Question 8. What does the woman say the arts can do?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "127",
+      "sectionId": "cet6_2023_06_1_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "audio": "./data/audio/8aad841be52d616d83b0.mp3",
+  "audioSHA256": "8af63173ae3a1259daab605083b6f962831bf579ed0caccefcfbd63663ec6b84",
+  "duration": 205.959,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:36.134341+00:00",
+  "wordCount": 368,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 35.82,
+      "text": "Conversation 2. Hey there, how are you? Oh, hi. I'm great, thanks. And you look great too. Thank you. It's good to see you shopping at the organic section. I see you've got lots of healthy stuff. I wish I could buy more organic produce from here, but I find the kids don't like it. I don't know about yours, but mine are all about junk food. Oh, trust me."
+    },
+    {
+      "start": 35.82,
+      "end": 67.22,
+      "text": "I know exactly how you feel. My children are the same. What is it with kids these days and all that junk food they eat? I think it's all that advertising on TV. That's where they get it. Yes, it must be. My children see something on TV and they immediately want it. It's like they don't realize it's just an advertisement. Right."
+    },
+    {
+      "start": 67.98,
+      "end": 101.65,
+      "text": "And practically everything that's advertised for children is unhealthy processed foods. No surprise then, it becomes a battle for us parents to feed our children ordinary fruit and vegetables. That's just the thing. One never sees ordinary ingredients being advertised on TV. It's never a carrot or a peach. It's always some garbage like chocolate covered sweets. So unhealthy. Exactly."
+    },
+    {
+      "start": 102.42,
+      "end": 135.15,
+      "text": "And these big food corporations have so much money to spend on clever tactics designed to make young children want to buy their products. Children never stand a chance. It's really not fair. You are so right. When we were children, we barely had any junk food available and we turned out just fine. Yes, my parents don't understand any of it. Both the TD commercials and the supermarkets are alien to them."
+    },
+    {
+      "start": 135.92,
+      "end": 182.24,
+      "text": "Their world was so different back when they were young. I don't know what will happen to the next generation The world is going crazy You bet Questions 5 to 8 are based on the conversation you have just heard Question 5. What do the speakers say about the food their children like? Question 6 according to the speakers what affects children's choice of food most? question 7"
+    },
+    {
+      "start": 182.24,
+      "end": 198.0,
+      "text": "What do the speakers believe big food corporations are doing? Question 8. What do we know about the speakers when they were children?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "104",
+      "sectionId": "cet6_2018_06_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/7ee4c0359594f4fd4c2b.mp3",
+  "audioSHA256": "692ff2346aae371a2700813ab500026cfe4d25a2a260031a3ee6e412edfd9f8a",
+  "duration": 198.763,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:51:51.193967+00:00",
+  "wordCount": 352,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 36.02,
+      "text": "How about you? Same here. Although I did have an interesting case come in this morning. A patient came in, inquiring about a medication that had a potential interaction with another medication she was already taking. Oh, that's always tricky. What did you do? I explained the issue to her as best I could, and recommended she double check with her doctor. And you know what? She actually followed my advice."
+    },
+    {
+      "start": 36.02,
+      "end": 70.1,
+      "text": "and the doctor ended up switching the patient's medication. Ah, that's great. You must feel quite accomplished. Totally. These moments are the highlights of my routine work, employing my pharmaceutical expertise to the benefit of people's health and well-being. I fully agree. Unfortunately, the opposite is true when the patient is too stubborn, and they refuse to listen to us. So true."
+    },
+    {
+      "start": 70.86,
+      "end": 102.0,
+      "text": "In other developments, we've had a lot of people coming in to get their flu shots, which is always good to see. Good, good. I've been working on a new medication therapy management program for our patients with chronic conditions. It helps patients manage their medications more effectively. That sounds interesting. We review all of their medications, and make sure that they're taking them as prescribed."
+    },
+    {
+      "start": 102.77,
+      "end": 135.57,
+      "text": "We also look for any potential drug interactions. Patient response has so far been very positive. Some have reported seeing improvements in their health, which is really rewarding to see. That's great to hear. Do you use text message reminders? Yes, absolutely. It's a great idea. Medication non-adherence is a big problem, especially for older patients."
+    },
+    {
+      "start": 136.37,
+      "end": 190.8,
+      "text": "We're still in the early stages of the program, but I'm hopeful that it will make a real difference for our patients. Questions five to eight are based on the conversation you have just heard. Question five, what do we learn about the speakers? Question six, what does the woman say about an interesting case she had? Question seven, what does the man say he has been working on? Question eight, what is a big problem, especially for older patients, according to the woman?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "146",
+      "sectionId": "cet6_2026_06_2_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "paperId": "147",
+      "sectionId": "cet6_2026_06_3_listening_2",
+      "questions": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

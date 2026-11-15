@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "audio": "./data/audio/69268f6531ef479527da.mp3",
+  "audioSHA256": "cb9af9a4abb696a26a044c48800475e6bd5c416b7ca4917fadb401c62b47795e",
+  "duration": 153.53,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:19.597563+00:00",
+  "wordCount": 295,
+  "sourcePreviewMatch": 0.97,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 21.42,
+      "text": "Passage 1. There's a lot about Leo Sanchez and his farm in Salinas, California that seems unusual. The national average farm size is around 440 acres, but is his only one acre. The average age of farmers hovers around 58 years old, but he is just 26."
+    },
+    {
+      "start": 21.52,
+      "end": 47.79,
+      "text": "And Sanchez constantly attempts to improve everything from seeding techniques out in the field to the promotion and sale of his produce online. This is evidence of an experimental approach. It's an approach not dictated by the confines of conventional, large-scale agriculture led by international corporations. While farming is often difficult for both the body and mind."
+    },
+    {
+      "start": 47.79,
+      "end": 76.16,
+      "text": "Sanchez says he and many of his fellow young farmers are motivated by a desire to set a new standard for agriculture. Many of them are employing a multitude of technologies, some new and some not so new. Recently, Sanchez bought a hand operated tool which pulls out weeds and loosens soil. It actually dates back to at least 1701. It stands in sharp contrast to Sanchez's other gadget."
+    },
+    {
+      "start": 76.16,
+      "end": 104.4,
+      "text": "a gas-powered flame weed killer invented in 1997. He simply doesn't discriminate when it comes to the newness of tools. If it works, it works. Farmers have a long history of invention and it's no different today. Young farmers are guided by their love for agriculture and aided by their knowledge of technology. To find inexpensive and appropriately sized tools, they collaborate and innovate."
+    },
+    {
+      "start": 104.66,
+      "end": 145.58,
+      "text": "Sometimes the old stuff just works better or more efficiently. Questions 9 to 11 are based on the passage you have just heard. Question 9. What do we learn about Leo Sanchez's farm? Question 10. What has motivated Leo Sanchez and his fellow young farmers to engage in farming? Question 11. Why did Leo Sanchez buy a hand operated weeding tool?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "110",
+      "sectionId": "cet6_2019_12_2_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "paperId": "111",
+      "sectionId": "cet6_2019_12_3_listening_3",
+      "questions": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

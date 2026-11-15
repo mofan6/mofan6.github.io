@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "audio": "./data/audio/641cd3677e05a57f9877.mp3",
+  "audioSHA256": "4e92d4734b81a1d4a2a4ea762568234808eb3122208917e2c4c78f81bd6921ca",
+  "duration": 170.025,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:56:11.655035+00:00",
+  "wordCount": 302,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.51,
+      "text": "passage 2 The earliest printed book we know today appeared in China in the year 868 and metal type was in use in Korea at the beginning of the 15th century But it was in Germany around the year 1450 that a printing press using movable metal type was invented Capitalism turned printing from an invention into an industry right from the start"
+    },
+    {
+      "start": 26.51,
+      "end": 53.33,
+      "text": "Book printing and publishing were organized on capitalist lines. The biggest 16th century printer, Plantin of Antwerp, had 24 printing presses and employed more than 100 workers. Only a small fraction of the population was literate, but the production of books grew at an extraordinary speed. By 1500, some 20 million volumes had already been printed."
+    },
+    {
+      "start": 53.42,
+      "end": 83.63,
+      "text": "The immediate effect of printing was to increase the circulation of works that were already popular in a handwritten form, while less popular works went out of circulation. Publishers were interested only in books that would sell fairly quickly in sufficient numbers to cover the costs of production and make a profit. Thus, while printing enormously increased access to books by making cheap, high volume production possible, it also reduced choice."
+    },
+    {
+      "start": 83.76,
+      "end": 111.66,
+      "text": "The great cultural impact of printing was that it facilitated the growth of national languages. Most early books were printed in Latin, but the market for Latin was limited and in its pursuit of larger markets. The book trade soon produced translations into the national languages emerging at the time. Printing indeed played a key role in standardizing and stabilizing these languages by fixing them in print"
+    },
+    {
+      "start": 111.66,
+      "end": 162.06,
+      "text": "and producing dictionaries and grammar books. Questions 12 to 15 are based on the passage you have just heard. Question 12. What happened in Germany around the year 1450? Question 13. What does the speaker say about the printer planet of Antwerp? Question 14. What was the immediate effect of printing? Question 15. What was the great cultural impact of printing?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "100",
+      "sectionId": "cet6_2017_12_1_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "paperId": "102",
+      "sectionId": "cet6_2017_12_3_listening_4",
+      "questions": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

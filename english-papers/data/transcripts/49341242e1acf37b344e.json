@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "audio": "./data/audio/49341242e1acf37b344e.mp3",
+  "audioSHA256": "ec48208e31cc18f6f166dd908403aed303074103a1f428713beaa06248c67c55",
+  "duration": 218.323,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:47.673705+00:00",
+  "wordCount": 452,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.74,
+      "text": "recording one. Did you know that Americans have approximately three times the amount of space we had 50 years ago? Therefore, you'd think we'd have sufficient room for all of our possessions. On the contrary, the personal storage business is now a growing industry. We've got triple the space, but we've become such enthusiastic consumers that we require even more. This phenomenon has resulted in significant credit card debt"
+    },
+    {
+      "start": 29.74,
+      "end": 58.03,
+      "text": "enormous environmental footprints, and perhaps not coincidentally, our happiness levels have failed to increase over the same half century. I'm here to suggest an alternative that having less might actually be a preferable decision. Many of us have experienced at some stage the pleasure of possessing less. I propose that less stuff and less space can not only help you economize, but also simplify your life."
+    },
+    {
+      "start": 58.32,
+      "end": 87.62,
+      "text": "I recently started an innovative project to discover some creative solutions that offered me everything I required. By purchasing an apartment that was 40 square meters instead of 60, I immediately saved $200,000. Smaller space leads to reduced utility bills and also a smaller carbon footprint. Because it's designed around an edited collection of possessions, limited to my favorite stuff."
+    },
+    {
+      "start": 87.62,
+      "end": 115.44,
+      "text": "I'm really excited to live there. How can we live more basically? Firstly, we must ruthlessly cut the unnecessary objects out of our lives. To stem consumption, we should think before we buy and ask ourselves, will it truly make me happier? Obviously, we should possess some great stuff, but we want belongings that we're going to love for years. Secondly, we require space efficiency."
+    },
+    {
+      "start": 115.54,
+      "end": 145.73,
+      "text": "We want appliances that are designed for use most of the time, not for occasional use. Why own a six burner stove when you rarely use even three burners? Finally, we need multifunctional spaces and housewares. I combined a movable wall with transforming furniture to get more out of my limited space. Consider my coffee table. It increases in size to accommodate 10. My office is tucked away."
+    },
+    {
+      "start": 145.73,
+      "end": 174.58,
+      "text": "easily hidden. My bed simply pops out of the wall. For guests, I can relocate the movable wall and utilize the foldable guest beds I installed. I'm not saying we should all live in tiny apartments, but consider the benefits of an edited life. When you return home and walk through your front door, take a moment to ask yourselves, could I do with a little live editing? Would that give me more freedom and more time?"
+    },
+    {
+      "start": 174.74,
+      "end": 210.38,
+      "text": "Question 16 to 18 are based on the lecture you have just heard. Question 16, what has prevented Americans' happiness levels from increasing? Question 17, what things should we possess, according to the speaker? Question 18, what do we learn about the items in the speaker's home?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "112",
+      "sectionId": "cet6_2020_12_1_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "paperId": "114",
+      "sectionId": "cet6_2020_12_3_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

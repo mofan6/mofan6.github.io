@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "audio": "./data/audio/7db4ae17d6c8b41af3db.mp3",
+  "audioSHA256": "10d637f3c7af71f20c25d04fbf3237a0df3efc46cc03a0941067c84a6e62ef2b",
+  "duration": 241.643,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:56.272903+00:00",
+  "wordCount": 465,
+  "sourcePreviewMatch": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.1,
+      "text": "recording one. Psychology research has tended to portray solitude as a negative experience. Studies conducted in the 1970s and 1990s suggested that people felt less happy when alone as compared to being with others. However, a new paper shows an alternative view of solitude, one in which solitude can be positive. Let's start by looking at the earlier research. It had a couple of shortcomings."
+    },
+    {
+      "start": 30.32,
+      "end": 59.01,
+      "text": "First, it measured emotion on a scale from positive to negative, overlooking the possibility that our positive and negative emotions can fluctuate independently. Also, it categorized emotions as simply positive or negative. It didn't consider that emotions arouse us to different degrees and that both positive and negative emotions can arouse us a lot or a little. That is, whether positive or negative."
+    },
+    {
+      "start": 59.01,
+      "end": 83.31,
+      "text": "Emotions can be either high arousal or low arousal. High arousal emotions include excitement on the positive side or anger on the negative side, while low arousal ones include feeling calm on the positive side or lonely on the negative. This new research attempted to overcome these shortcomings. Researchers began with a simple study."
+    },
+    {
+      "start": 83.41,
+      "end": 112.53,
+      "text": "They asked participants to spend 15 minutes sitting alone without engaging in any activity and measured how this solitude influenced their emotional state. This experiment specifically aimed to determine the effect of solitude on high arousal emotions. It looked at positive emotions such as being excited or interested in negative emotions, including being scared or distressed. The results were clear."
+    },
+    {
+      "start": 112.66,
+      "end": 140.03,
+      "text": "After 15 minutes of solitude, the participants showed reductions in both types of emotion. A second study measured the effects of solitude on low arousal emotions. These included both positive and negative emotions, such as feeling calm, relaxed, sad, or lonely. That experiment found that all of these emotions were increased by time alone. Thus,"
+    },
+    {
+      "start": 140.03,
+      "end": 169.97,
+      "text": "It seems past depictions of solitude were wrong. It doesn't have a simple emotional effect that can be characterized as good or bad. Rather, it changes the intensity of our inner experience. It amplifies quieter emotions, but it diminishes the intensity of stronger feelings. It's worth clarifying that these findings relate to relatively brief periods of solitude. This is distinct from prolonged loneliness."
+    },
+    {
+      "start": 170.1,
+      "end": 200.66,
+      "text": "Research has demonstrated that the latter is correlated with an assortment of negative physical and psychological effects. How can people benefit from being alone? The findings here suggest that people can use solitude to regulate their emotions. Solitude can help us become quiet after excitement, calm after an angry episode, or simply feel at peace. Questions 16 to 18 are based on the lecture you have just heard."
+    },
+    {
+      "start": 200.82,
+      "end": 233.68,
+      "text": "Question 16, what is one of the criticisms directed at the early research on solitude? Question 17, what do we learn about the results of the new research? Question 18, what did the second experiment in the new research find about solitude?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "113",
+      "sectionId": "cet6_2020_12_2_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/aa9631f6583f69280dc4.mp3",
+  "audioSHA256": "d68f9f36dc2e749cf41bf33548ef6e7f2392caf372907573484a2e2c11291345",
+  "duration": 192.777,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:55:56.210871+00:00",
+  "wordCount": 458,
+  "sourcePreviewMatch": 0.978,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.94,
+      "text": "recording one. Well, my current research is really about consumer behavior. So recently I've looked at young people's drinking and it's obviously a major concern to government at the moment. I've also looked at how older people are represented in the media. Again, it's of major current interest with older people becoming a much larger proportion of UK and indeed world society. I'm also interested in how consumers operate online"
+    },
+    {
+      "start": 28.94,
+      "end": 55.3,
+      "text": "and how that online behavior might be different from how they operate offline when they go to the shops. Well, I think that the important thing here is to actually understand what's happening from the consumer's perspective. One of the things that businesses and indeed government organizations often fail to do is to really see what is happening from the consumer's perspective. For example, in the case of young people's drinking,"
+    },
+    {
+      "start": 55.3,
+      "end": 82.74,
+      "text": "One of the things that I've identified is that drinking for people say between the ages of 18 and 24 is all about the social activity. A lot of the government advertising has been about individual responsibility, but actually understanding that drinking is very much about the social activity and finding ways to help young people get home safely and not end up in hospital is one of the things that we've tried to present there."
+    },
+    {
+      "start": 82.9,
+      "end": 106.93,
+      "text": "The key thing about consumer behavior is that it's very much about how consumers change. Markets always change faster than marketing, so we have to look at what consumers are doing. Currently, I teach consumer behavior to undergraduates in their second year, and we look at all kinds of things in consumer behavior and particularly how consumers are presented in advertising."
+    },
+    {
+      "start": 107.09,
+      "end": 133.07,
+      "text": "So they get involved by looking at advertising and really critically assessing the consumer behavior aspects of it and getting involved sometimes doing primary research. For example, last year my students spent a week looking at their own purchasing and analyzed it in detail from shopping to the relationship that they have with their retail banks and their mobile phone providers. I think they found it very useful"
+    },
+    {
+      "start": 133.07,
+      "end": 168.78,
+      "text": "And it also helped them identify just what kind of budgets they had too. The fact of the matter is that there's a whole range of interesting research out there. And I think as the years go on, there's going to be much more for us to consider and certainly much more for students to become involved in. Question 16 to 18 are based on the recording you have just heard. Question 16, what is the speaker currently doing? Question 17."
+    },
+    {
+      "start": 168.78,
+      "end": 184.85,
+      "text": "What has the speaker found about young people's drinking? Question 18 What does the speaker say that his students did last year?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "97",
+      "sectionId": "cet6_2017_06_1_listening_5",
+      "questions": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

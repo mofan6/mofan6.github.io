@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "audio": "./data/audio/722a3f8e9f13f508ce34.mp3",
+  "audioSHA256": "52b377e0b11c1dfc404fd520ed3125102a8880a0004497a55b069c4621beeef2",
+  "duration": 209.483,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:54:07.191015+00:00",
+  "wordCount": 477,
+  "sourcePreviewMatch": 0.968,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.45,
+      "text": "Recording three. When I started high school, it was a shock. I had spent eight years fighting my way to be the most popular kid in the Catholic school student body. I had been a big, tough eighth grader, and suddenly I was a lowly ninth grader bullied by the big, tough 12th grade seniors who ran the high school. I realized then that it's nice to strive for something, but that you also have to enjoy the moment you're in and be happy where you are."
+    },
+    {
+      "start": 30.64,
+      "end": 59.92,
+      "text": "Rock and roll had always been an important part of my life. I remember my friends and I used to drive around until the late hours of the nights listening to the music of rock and roll legends. During those teenage years, I built friendships that I thought would last a lifetime. Most people that age think the same thing, but people drift apart. Jobs, families, and tragedies separate people from those lasting friendships."
+    },
+    {
+      "start": 60.05,
+      "end": 88.66,
+      "text": "The tragedy that separated me from my friends forever was the Vietnam War. A year after I graduated from high school, I left for Vietnam. I came back burned out and tired, as though I had lived 10 lifetimes in the short span of 14 months. The 14 months I was in the war, I couldn't relate to the friends I had had in high school. They still seemed childish, concerned with childish things that weren't important to me."
+    },
+    {
+      "start": 88.75,
+      "end": 119.26,
+      "text": "I was still trying to cope with the death, destruction and evil I had seen in Vietnam. I felt like we had done terrible things to innocent people there, and in turn, I had seen terrible things done to my friends. I withdrew from my friends and started college. Then I quit college and took many different jobs. I spent a lot of my time and money on alcohol and other drugs. Finally, in an effort to get my life going in the right direction again,"
+    },
+    {
+      "start": 119.26,
+      "end": 149.39,
+      "text": "I sold everything and took what little money I had and bought myself an airplane ticket to Israel. I went there to study history. While studying at Haifa University, I met my wife who was also an American student. I now teach in a high school back in America. I look at my students and see them struggling with many of the very things I struggled with many years ago. As a teacher, I try to help them over the rough spots as best I can."
+    },
+    {
+      "start": 149.58,
+      "end": 201.55,
+      "text": "Questions 23 to 25 are based on the lecture you have just heard. Question 22. How did the speaker feel when he started high school? Question 23. What did the speaker once think of teenage friendships? Question 24. What do we learn about the speaker when he returned from the Vietnam War? Question 25. What does the speaker try to do as a teacher? That's the end of listening comprehension."
+    }
+  ],
+  "references": [
+    {
+      "paperId": "125",
+      "sectionId": "cet6_2022_12_2_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "paperId": "126",
+      "sectionId": "cet6_2022_12_3_listening_7",
+      "questions": [
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

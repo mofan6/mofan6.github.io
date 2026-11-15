@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/203ba1bd1ee3f2565c06.mp3",
+  "audioSHA256": "2cd7fe5edf92258c25c50d984182ee2339beda0a7c798909d1f466d63676aa4c",
+  "duration": 214.836,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:13.339668+00:00",
+  "wordCount": 473,
+  "sourcePreviewMatch": 0.933,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.88,
+      "text": "According to Americans are obsessed with celebrity chefs. We talk about them and try to eat like them. But could we learn something more from them than recipes and techniques? According to market data enterprises, Americans spend nearly $10 billion a year on self-help and personal organization products. The market is huge, partly because most colleges and graduate schools don't teach basic organization."
+    },
+    {
+      "start": 28.88,
+      "end": 58.83,
+      "text": "But cooking schools and professional kitchens do. Perhaps the principles of cooking organization can be extended to help even those of us who aren't top chefs. The system that makes kitchens function is called mise en place, or literally put in place. It's a French phrase that means to gather and arrange the ingredients and tools needed for cooking. But for many professional cooks, the phrase means something deeper. Some cooks call it their religion."
+    },
+    {
+      "start": 58.96,
+      "end": 89.39,
+      "text": "It helps them coordinate vast amounts of labor and material and transforms the lives of its practitioners through focus and self-discipline. Students at the Culinary Institute of America view it as a way of life. It's a way of concentrating their mind to only focus on the aspects that they need to be working on at the moment to kind of rid themselves of distractions. And it's a habit that some students carry with them even when they're not in the kitchen."
+    },
+    {
+      "start": 89.49,
+      "end": 120.78,
+      "text": "They mise en place their life. They set up their books for class. They set up their chef whites. They shine their shoes. They know everything that they need every step of the day. Then how does one attain this level of organization? The key to high-level organization is the mindset. Cooks can easily do six hours of preparation for a three-hour dinner shift. Maison Place forces cooks to account for every minute of their time"
+    },
+    {
+      "start": 120.78,
+      "end": 150.99,
+      "text": "and every movement. Every component of one single dish is in one single corner. So their hand literally moves inches, explains Duane Limpuma, an instructor at the Culinary Institute of America. Once students set up their station, I should be able to cover up their eyes and they should know that their knives are always here. Their oil is always right here. Their salt and pepper is always right here. But practiced at its highest level."
+    },
+    {
+      "start": 150.99,
+      "end": 187.95,
+      "text": "Maison Pla says that time is precious. Resources are precious. Space is precious. Your self-respect and the respect of others are precious. Use them wisely. Isn't that a philosophy for our time? Questions 19 to 22 are based on the lecture you have just heard. Question 19. What does the speaker say about most colleges and graduate schools in America? Question 20."
+    },
+    {
+      "start": 187.95,
+      "end": 206.86,
+      "text": "How do students at the Culinary Institute of America view mise en place or put in place? Question 21. What does the speaker advise us to do at the end of the talk?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "140",
+      "sectionId": "cet6_2025_06_2_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

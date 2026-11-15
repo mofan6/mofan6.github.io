@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "audio": "./data/audio/bea569fcec11c7e5ed26.mp3",
+  "audioSHA256": "ae753c6b21e8e591d759599c8cbbd6e0f5d3fb37741b27546afd99e9c445e21c",
+  "duration": 199.722,
+  "kind": "audio-transcription",
+  "engine": "faster-whisper-small.en",
+  "createdAt": "2026-11-14T08:52:56.476992+00:00",
+  "wordCount": 441,
+  "sourcePreviewMatch": 0.969,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.85,
+      "text": "recording too. When it comes to food, color is money. Food companies know that better color gives better prices, so they ensure that their products are attractive in color to bolster earnings. Oranges, for example, have to meet specific color standards, and oranges are just the beginning. There are color standards for foods including french fries, tomatoes, pumpkins, olives, honey, and cherries."
+    },
+    {
+      "start": 28.98,
+      "end": 57.78,
+      "text": "The attention to color is for good reason. For all the talk of the tongue, our eyes really might be the most important part of the eating experience. A great number of our brain functions are dedicated to processing vision, while only a percent or two is given over to taste faculties, and the result is that color actually changes how we taste food. Scientists have demonstrated many times the importance of color to taste."
+    },
+    {
+      "start": 57.9,
+      "end": 83.89,
+      "text": "In a 1980 study, for example, test participants were asked to name the flavor of the beverage they were drinking without being able to see that beverage. Only one in five was able to identify it as orange. But when they were allowed to see what they were drinking, which was orange in color, each of them identified the orange flavor. And when a drink that was lime flavor was colored orange,"
+    },
+    {
+      "start": 83.89,
+      "end": 111.15,
+      "text": "Nearly half of respondents identified the flavor of the beverage as orange. None made that mistake when the beverage was green in color. What's happening when someone fails to identify the flavor of a beverage they can't see or that has an abnormal color? Is it that participants can't discern what the flavor is and so rely on visual cues? Or does color actually change the experience of taste?"
+    },
+    {
+      "start": 111.28,
+      "end": 141.2,
+      "text": "The key to these questions is the effect of color on expectation. The brain makes predictions using color. These predictions rely on expectations that come from experience. Research shows that we're all born liking sweet things and desire to eat them. But we aren't born knowing what the sweet things we crave look like, so we need to learn this over time. The brain gets information from the environment, and we learn, for example,"
+    },
+    {
+      "start": 141.2,
+      "end": 178.24,
+      "text": "that fruits go from green and sour to red and ripe and sweet. Thus, if we see a green berry, we equate its color with a sour taste, and just looking at a red fruit will activate our expectations that it will taste sweet and delicious. Questions 19 to 22 are based on the lecture you have just heard. Question 19. What does the speaker say about our eyes? Question 20. What does color actually do?"
+    },
+    {
+      "start": 178.24,
+      "end": 191.82,
+      "text": "according to this lecture. Question 21. What does the brain use color to do?"
+    }
+  ],
+  "references": [
+    {
+      "paperId": "136",
+      "sectionId": "cet6_2024_12_1_listening_6",
+      "questions": [
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}
