@@ -1,7 +1,7 @@
 import {rememberedDevice,rememberDevice,forgetDevice} from './device.js';
 const form=document.querySelector('#access-form'),field=document.querySelector('#access-password'),button=document.querySelector('#unlock-button'),status=document.querySelector('#access-status');
 const decode=value=>Uint8Array.from(atob(value),c=>c.charCodeAt(0));
-const GATE_BUILD='a0dbcfbd1f2191e4';
+const GATE_BUILD='60866684ac454b1f';
 clearTimeout(globalThis.__GATE_LOADING_TIMER__);delete globalThis.__GATE_LOADING_TIMER__;
 field.disabled=true;button.disabled=true;document.querySelector('#show-password').disabled=true;
 button.textContent='正在识别此设备…';status.textContent='';
