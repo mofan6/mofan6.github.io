@@ -4,16 +4,16 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#0a0a0e" />
-    <title>Moect · 把日常，好好留下来</title>
+    <title>Moect · 导出聊天记录</title>
     <meta
       name="description"
-      content="Moect 是 Windows 微信聊天记录归档工具。把会话、朋友圈与表情包留在自己的电脑里，支持离线阅读、七种导出格式与八种主题色。"
+      content="Moect 是 Windows 上的开源聊天记录导出工具，支持保存会话、朋友圈和表情包，导出的 HTML 可离线阅读。"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Moect · 把日常，好好留下来" />
+    <meta property="og:title" content="Moect · 导出聊天记录" />
     <meta
       property="og:description"
-      content="会话、朋友圈与表情包，本地珍藏。开源的 Windows 微信聊天记录归档工具。"
+      content="用 Moect 导出会话、朋友圈和表情包，在电脑上离线查看。"
     />
     <meta property="og:url" content="https://mofan6.github.io/moect/" />
     <meta
@@ -30,8 +30,8 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="styles.css?v=20261115-130" />
-    <script src="app.js?v=20261130-133" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261130-copy" />
+    <script src="app.js?v=20261130-copy" defer></script>
     <script src="visuals.js?v=20261107-8" defer></script>
     <script src="convergence.js?v=20261107-8" defer></script>
   </head>
@@ -190,15 +190,8 @@
           ></a>
           <h1 id="hero-title">
             <span class="hero-name">Moect</span
-            ><span data-i18n="heroTitle">把日常，好好留下来</span>
+            ><span data-i18n="heroTitle">导出聊天记录</span>
           </h1>
-          <p class="hero-description">
-            <span data-i18n="heroDescription1"
-              >从一句问候，到一整个朋友圈。</span
-            ><br /><span data-i18n="heroDescription2"
-              >把会话、影像与那些舍不得的瞬间，珍藏在自己的电脑里。</span
-            >
-          </p>
           <div class="hero-actions">
             <div class="download-wrap">
               <div class="download-split">
@@ -242,7 +235,7 @@
             </div>
           </div>
           <p class="system-note" data-i18n="systemNote">
-            Windows 10 1809+ / 11 · x64 · 面向微信 4.x
+            Windows 10 1809+ / 11 · x64
           </p>
           <a class="text-link demo-jump" href="#demo"
             ><span data-i18n="tryDemo">先体验一下</span
@@ -381,7 +374,7 @@
         <div class="section-heading reveal">
           <span class="eyebrow" data-i18n="featuresEyebrow">功能概览</span>
           <h2 id="features-title" data-i18n="featuresTitle">
-            保存微信里的重要记录
+            能导出什么
           </h2>
           <p data-i18n="featuresDescription">
             支持会话、朋友圈和表情包归档，提供多种导出格式。
@@ -1014,15 +1007,14 @@
       >
         <div class="section-heading reveal">
           <span class="eyebrow" data-i18n="startEyebrow">快速上手</span>
-          <h2 id="start-title" data-i18n="startTitle">三步完成微信记录归档</h2>
+          <h2 id="start-title" data-i18n="startTitle">从安装到导出</h2>
         </div>
         <div class="steps reveal">
           <article>
             <span class="step-number">01</span>
-            <h3 data-i18n="step1Title">安装并连接微信</h3>
+            <h3 data-i18n="step1Title">安装并连接账号</h3>
             <p data-i18n="step1Description">
-              安装
-              Moect，登录电脑微信，点击「连接微信」。也可以先打开软件内的演示数据。
+              安装 Moect，先在电脑上登录聊天客户端，再回到 Moect 点右上角的连接按钮。也可以先试用演示数据。
             </p>
           </article>
           <article>
@@ -1099,7 +1091,7 @@
             <span class="release-card-badge">v1.3.3</span>
             <h3 data-i18n="releaseTitle">1.3.3 版本更新</h3>
             <p data-i18n="releaseDescription">
-              这版修复了批量导出时可能闪退的问题。连接微信时，账号列表可以滚动。常用弹窗开合更顺畅，朋友圈的时间筛选也移到了第一行。
+              这版修复了批量导出时可能闪退的问题。连接窗口里的账号列表可以滚动。常用弹窗开合更顺畅，朋友圈的时间筛选也移到了第一行。
             </p>
             <a
               class="text-link"
@@ -1155,13 +1147,11 @@
         <div class="faq-list reveal">
           <details>
             <summary>
-              <span data-i18n="faq1q">支持哪些系统与微信版本？</span
+              <span data-i18n="faq1q">支持哪些 Windows 版本？</span
               ><svg class="icon"><use href="#i-chevron" /></svg>
             </summary>
             <p data-i18n="faq1a">
-              适用于 Windows 10 1809 或更新版本、Windows 11 x64，需要 Microsoft
-              Edge WebView2。面向 Windows 微信
-              4.x，微信更新可能影响适配，具体支持情况请查看项目说明。
+              支持 Windows 10 1809 及以上和 Windows 11，均为 64 位，需要 Microsoft Edge WebView2。数据兼容范围见项目说明。
             </p>
           </details>
           <details>
@@ -1170,9 +1160,7 @@
               ><svg class="icon"><use href="#i-chevron" /></svg>
             </summary>
             <p data-i18n="faq2a">
-              取决于本地缓存、可用凭据与原始文件。朋友圈需要先在微信中手动浏览目标内容，再回到
-              Moect
-              刷新快照。没有取得的附件会显示具体状态，已失效的远端内容可能无法恢复。
+              取决于本机缓存、可用凭据和原文件。先在原客户端打开要保存的朋友圈，再回 Moect 刷新资源快照。缺失的附件会显示原因。
             </p>
           </details>
           <details>
@@ -1329,7 +1317,7 @@
         src="assets/support-donation.webp"
         width="900"
         height="900"
-        alt="Moect 项目作者提供的微信与支付宝支持二维码"
+        alt="用于支持 Moect 的支付二维码"
         loading="lazy"
       /><a
         class="text-link"

@@ -340,12 +340,6 @@ h1 > span {
   line-height: 1.4;
   margin-bottom: 2px;
 }
-.hero-description {
-  color: #acabba;
-  font-size: 14px;
-  line-height: 1.95;
-  font-weight: 400;
-}
 .hero-actions {
   display: flex;
   align-items: center;
@@ -1996,20 +1990,6 @@ dialog::backdrop {
     font-size: 43px;
     margin-bottom: 6px;
   }
-  .hero-description {
-    font-size: 12px;
-    line-height: 1.95;
-    padding-inline: 15px;
-  }
-  .hero-description br {
-    display: none;
-  }
-  .hero-description > span {
-    display: block;
-  }
-  .hero-description > span {
-    text-wrap: balance;
-  }
   .hero-actions {
     gap: 20px;
     margin-top: 28px;
@@ -2410,9 +2390,6 @@ dialog::backdrop {
   .header-github {
     display: none;
   }
-  .hero-description {
-    padding-inline: 4px;
-  }
   .feature-copy {
     padding-inline: 20px;
   }
@@ -2479,20 +2456,6 @@ h1 {
   margin-bottom: 0;
   font-weight: 400;
   letter-spacing: -1.2px;
-}
-.hero-description {
-  font-size: 16px;
-  line-height: 1.65;
-  color: #bbc1ca;
-  max-width: 600px;
-  margin-inline: auto;
-  text-wrap: balance;
-}
-.hero-description > span {
-  display: inline;
-}
-.hero-description br {
-  display: none;
 }
 .hero-actions {
   margin-top: 24px;
@@ -2638,9 +2601,6 @@ h1 {
 .hero-copy h1 {
   animation: hero-resolve 0.9s ease-out backwards;
 }
-.hero-description {
-  animation: hero-resolve 0.8s 0.15s ease-out backwards;
-}
 .hero-actions,
 .system-note,
 .hero-copy > .demo-jump {
@@ -2715,10 +2675,6 @@ h1 {
   }
 }
 @media (max-width: 760px) {
-  .hero-description {
-    font-size: 13px;
-    line-height: 1.85;
-  }
   .hero-name {
     font-size: 40px;
   }
