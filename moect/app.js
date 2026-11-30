@@ -24,14 +24,15 @@ const english = {
   navFeatures: "Features",
   navStart: "Get started",
   navOpen: "Open source",
-  releaseBadge: "Version 1.3.3 · Open source",
-  heroTitle: "Export chat history",
+  releaseBadge: "Version 1.3.3",
+  heroTitle: "Save chats to your computer",
+  heroSummary: "Export chats, Moments and stickers to browse offline.",
   downloadWindows: "Download for Windows",
   installer: "Windows installer",
   installerDetail: "1.3.3 · x64 · 68.2 MB",
   portable: "Windows portable",
   portableDetail: "Extract the complete folder · 81.7 MB",
-  tryDemo: "Explore the demo",
+  tryDemo: "View demo",
   systemNote: "Windows 10 1809+ / 11 · x64",
   sessions: "Chats",
   moments: "Moments",
@@ -706,8 +707,8 @@ function setLanguage(language) {
   });
   document.title =
     language === "en"
-      ? "Moect · Export chat history"
-      : "Moect · 导出聊天记录";
+      ? "Moect · Save chats to your computer"
+      : "Moect · 把聊天记录存到电脑里";
   const labels =
     language === "en"
       ? {
