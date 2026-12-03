@@ -103,7 +103,7 @@ const english = {
   buildGuide: "Build guide",
   releaseTitle: "What’s new in version 1.4.0",
   releaseDescription:
-    "Date ranges carry over from chat previews to exports. Open Moments photos at full size when the original is cached locally. Exports do less repeat work, and update downloads are easier to follow.",
+    "Date ranges carry over from chat previews to exports. Open Moments photos at full size when the original is cached locally. Exports do less repeat work, and startup component errors now show steps to try.",
   releaseLink: "What’s new in this release",
   releaseDate: "Released December 3, 2026",
   viewGithub: "View on GitHub",
