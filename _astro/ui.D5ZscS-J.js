@@ -1,0 +1,1 @@
+var e;function t(t){if(!e)try{e=JSON.parse(document.getElementById(`ui-copy`)?.textContent??`{}`)}catch{e={}}return e[t]??t}export{t};
