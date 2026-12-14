@@ -2505,6 +2505,12 @@ h1 {
 .demo-wrap {
   margin-top: 32px;
 }
+.mac-download {
+  color: #e1d8f9;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
 .hero-copy > .demo-jump {
   margin-top: 10px;
 }
@@ -3824,7 +3830,7 @@ h1 {
 }
 @keyframes file-conveyor {
   to {
-    transform: translateY(-490px);
+    transform: translateY(-560px);
   }
 }
 @keyframes inspector-enter {
