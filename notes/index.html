@@ -4,9 +4,102 @@
     header{height:66px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 5vw}header>a{font-weight:820;text-decoration:none;letter-spacing:-.06em}nav{display:flex;gap:clamp(12px,3vw,34px);font-size:.9rem}main{width:min(calc(100% - 36px),1180px);margin:auto;padding:clamp(36px,8vw,120px) 0 100px}h1,h2,p,figure{margin:0}h1{font:680 clamp(46px,9vw,116px)/1.03 system-ui,"Microsoft YaHei",sans-serif;letter-spacing:-.095em;margin-bottom:.35em}h2{font-size:clamp(20px,3vw,30px);line-height:1.28}header a:hover,.notes summary:hover{color:var(--accent)}.intro{color:var(--muted);margin:0 0 clamp(24px,5vw,62px);max-width:38rem}
     .photos{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(8px,1.5vw,24px);align-items:start}.photos figure{grid-column:span 4}.photos figure:nth-child(6n+1),.photos figure:nth-child(6n+2){grid-column:span 6}.photos figure:nth-child(6n+3){grid-column:span 5}.photos figure:nth-child(6n+4){grid-column:span 3}.photos figure a{display:block;overflow:hidden;background:var(--panel)}.photos img{width:100%;aspect-ratio:1.34;object-fit:cover;transition:transform .65s cubic-bezier(.2,.8,.2,1)}.photos figure:nth-child(6n+4) img{aspect-ratio:.82}.photos a:hover img{transform:scale(1.045)}figcaption{font-size:.85rem;padding:.5rem 0 1rem;color:var(--muted)}.notes details{border-top:1px solid var(--line);padding:18px 0 24px}.notes details:last-child{border-bottom:1px solid var(--line)}.notes summary{cursor:pointer;display:list-item}.notes summary h2{display:inline}.notes summary p{margin:8px 0 0;color:var(--muted)}.notes section,.bio{max-width:50em;padding:1.25em 0}.notes section h3{margin:1.5em 0 .35em}.bio p{margin:1em 0}
     dialog{width:min(94vw,1120px);max-width:100%;overflow:auto;padding:15px;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px}dialog::backdrop{background:#070707e5}dialog img{width:100%;height:min(70dvh,750px);object-fit:contain}dialog div{display:flex;align-items:center;gap:8px;justify-content:space-between}dialog button{cursor:pointer;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:.4em .8em}dialog p{text-align:center;font-size:.9rem}dialog .close{display:block;margin:0 0 .75em auto}@media(max-width:620px){.photos{grid-template-columns:1fr 1fr}.photos figure{grid-column:auto!important}.photos figure:nth-child(6n+1){grid-column:span 2!important}.photos img,.photos figure:nth-child(6n+4) img{aspect-ratio:1.1}}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-    </style></head>
+    </style><style>
+  .notes details { scroll-margin-top: 1rem; }
+  .notes details[open] summary h2 { color:#97430e; }
+  .notes details[open] h3 { font-size:1.14rem; margin-bottom:.45em; }
+  .notes details[open] p { line-height:1.9; }
+  .device-note .byline { display:block; margin:0 0 .5em; color:#824012; font-size:.79rem; letter-spacing:.08em; }
+  .notes .device-note summary h2 { letter-spacing:-.03em; }
+  .notes .device-note section { max-width:48rem; }
+  .device-note a { color:#8e3904; }
+  .device-note .further { padding-top:1em; margin-top:1.6em; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:1rem; }
+  .litho { margin:1.6rem 0; background:#faf5e9; border:1px solid #28221a; padding:clamp(.75rem,2vw,1.5rem); box-shadow:4px 4px 0 #30291c; }
+  .litho fieldset { min-width:0; padding:0; margin:0; border:0; }
+  .litho legend { font-weight:700; font-size:.95rem; padding:0; margin-bottom:.65rem; }
+  .litho .switches { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border:1px solid currentColor; overflow:hidden; }
+  .litho label { position:relative; display:flex; align-items:center; justify-content:center; text-align:center; min-height:44px; cursor:pointer; font-size:clamp(.8rem,2.7vw,1rem); }
+  .litho label + label { border-left:1px solid var(--ink); }
+  .litho input { position:absolute; width:1px; height:1px; opacity:0; }
+  .litho label:has(:checked) { background:var(--ink); color:#fff9ed; }
+  .litho label:has(:focus-visible) { outline:3px solid #f78222; outline-offset:-4px; }
+  .litho svg { width:100%; display:block; margin:.85em 0 0; }
+  .litho .feature, .litho .gauge { transform-box:fill-box; transform-origin:center; transition:transform .38s cubic-bezier(.22,1,.36,1); }
+  .litho:has(#width:checked) .feature { transform:scaleX(1.5); }
+  .litho:has(#shift:checked) .gauge { transform:translateX(35px); }
+  .litho .explain { font-size:clamp(.85rem,1.9vw,.98rem); color:var(--ink); border-top:1px solid var(--line); padding:.88em 0 0; }
+  .litho [data-text] { display:none; }
+  .litho:has(#base:checked) [data-text=base], .litho:has(#width:checked) [data-text=width], .litho:has(#shift:checked) [data-text=shift] { display:block; }
+  .shift-log { display:grid; grid-template-columns:auto 1fr; gap:0; background:var(--panel); border:1px solid var(--ink); margin:1.35rem 0; }
+  .shift-log dt, .shift-log dd { padding:.9rem clamp(.7rem,2vw,1.2rem); margin:0; font-size:.94rem; border-top:1px solid var(--line); }
+  .shift-log dt:first-of-type, .shift-log dd:first-of-type { border-top:0; }
+  .shift-log dt { font-weight:650; border-right:1px solid var(--line); }
+  .shift-log dd { line-height:1.75; }
+  @media(prefers-reduced-motion:reduce) { .litho .feature, .litho .gauge {transition:none} }
+</style>
+</head>
 <body><header><a href="/">MOFAN</a><nav aria-label="页面导航"><a href="/">首页</a><a href="/#gallery">摄影</a><a href="/notes/">笔记</a><a href="https://github.com/mofan6">GitHub</a></nav></header>
-<main><h1>笔记与教程</h1><p class="intro">聊天归档、文献阅读、专注计时、离线翻译与摄影构图。</p><div class="notes"><details><summary><h2>让一份聊天归档在离线时依然好读</h2><p>从选取时间范围到查找一条旧消息，读懂 HTML 归档的使用路径。</p></summary><section><h3>先确定想留下什么</h3><p>在 Moect 中选中会话，先在预览里确认起止时间。如果只想保存一段讨论，可以先缩小时间范围，再打开导出窗口。预览里选好的范围会带过去，方便核对。</p><h3>按阅读方式选择格式</h3><p>以后还想像看聊天一样阅读，可以导出 HTML。它保留对话排列、引用与可展开的合并转发。需要对记录做统计时，再选择 CSV 或 JSON。媒体能否归档取决于本机已有的资料。</p><h3>像读者一样检查一次</h3><p>断开网络，打开导出的 HTML，按发送者或正文检索一个记得的词，再按时间筛选。最后抽查一张图片和一条引用。这几个动作能检验一份归档是否真的满足自己的阅读需要。</p><p><a href="https://github.com/mofan6/Moect/blob/HEAD/docs/usage.md">Moect 使用指南</a></p></section></details>
+<main><h1>笔记与教程</h1><p class="intro">光刻设备与作业安全的学习笔记，以及软件使用和摄影构图心得。</p><div class="notes">
+
+<details class="device-note" id="lithography">
+<summary><h2>光刻图形变宽了，还是偏了？</h2><p>用两条线的宽度和中心位置，分清关键尺寸（CD）与套刻误差（Overlay）。</p></summary>
+<section>
+<span class="byline">设备笔记 01　/　光刻原理 · 自主学习</span>
+<p>假设显影后只看到一条线的右边缘向右移了，能判断是整条线偏了，还是它变宽了吗？再看一眼左边缘，答案就清楚了。</p>
+<figure class="litho">
+<fieldset><legend>切换右图，比较橙色线条与虚线的位置</legend>
+<div class="switches">
+<label><input type="radio" id="base" name="pattern" checked>基准图形</label>
+<label><input type="radio" id="width" name="pattern">线宽增大</label>
+<label><input type="radio" id="shift" name="pattern">向右偏移</label>
+</div></fieldset>
+<svg viewBox="0 0 608 240" role="img" aria-label="左侧是参考图形，右侧是可切换的本层图形。虚线表示由前层标记确定的设计中心。">
+<defs>
+<pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" fill="none" stroke="#514739" stroke-opacity=".16"/></pattern>
+<g id="field"><rect x="1" y="1" width="286" height="186" fill="url(#grid)" stroke="#988c7b"/>
+<path d="M20 41V20H41M247 20H268V41M20 147V168H41M247 168H268V147" fill="none" stroke="#4e463d" stroke-width="3"/></g>
+<g id="line"><rect x="106" y="46" width="76" height="118" fill="#f78222" stroke="#a44809" stroke-width="1.6"/>
+<path d="M106 20V38M182 20V38M106 29H182" fill="none" stroke="#242018" stroke-width="2"/></g>
+</defs>
+<use href="#field"/><use href="#field" x="320"/>
+<use href="#line"/>
+<g transform="translate(320 0)"><g class="gauge"><g class="feature"><use href="#line"/></g></g></g>
+<path d="M144 6V182M464 6V182" stroke="#211e19" stroke-width="2" stroke-dasharray="6 5"/>
+<g fill="#28221a" font-size="24" text-anchor="middle"><text x="144" y="224">设计参考</text><text x="464" y="224">本层图形</text></g>
+</svg>
+<figcaption class="explain" aria-live="polite">
+<span data-text="base">两个图形等宽，都以虚线为中心。这里假设前后层的设计中心重合。</span>
+<span data-text="width">两条边向相反方向移动，中心保持不变。线宽增大了，图形仍然对准。</span>
+<span data-text="shift">两条边向右移动相同的距离。线宽没变，中心却偏离了前层参考位置。</span>
+</figcaption>
+</figure>
+<h3>图形是怎么留下来的？</h3>
+<p>涂胶显影机先在晶圆表面涂上光刻胶并完成相应的烘烤。光刻机根据对准标记确定位置，通过调焦调平让曝光区域接近最佳焦面，再将掩模图形投影到胶层上。以正性胶为例，经过相应工艺处理，曝光区域在显影液中更容易溶解。</p>
+<h3>看到偏差，先看哪组数据？</h3>
+<p>如果关心线宽，我会看图形两条边之间的距离，再结合曝光剂量、离焦和显影条件理解变化。如果关心套刻，我会对照前后层的标记，看实际相对位置与设计值差了多少。真实晶圆上，两种偏差可以同时存在。</p>
+<p>上图只演示一个方向上的几何关系。实际判断还需要量测数据、设备记录和工艺条件，单凭一张图不能确定故障原因。</p>
+<p class="further"><a href="/#skill-focus">查看对准与调焦</a><a href="#alarm">下一篇 · 设备报警交接</a></p>
+</section></details>
+<details class="device-note" id="alarm">
+<summary><h2>设备报警，下一班需要知道什么？</h2><p>用一份模拟交接记录，区分已经确认的现象、采取的措施和待查原因。</p></summary>
+<section>
+<span class="byline">设备笔记 02　/　作业安全 · 模拟案例</span>
+<p>如果交接单上只写了“设备报警，已处理”，接班人很难判断设备还能不能用。我会把记录分成四项，尤其写清楚哪些判断还没有得到确认。</p>
+<h3>先确认人员安全</h3>
+<p>出现异常，首先按现场安全规程采取相应的防护和报告措施。存在人员伤害或泄漏风险时，优先避险和求援。只有在安全的条件下才补充记录。</p>
+<dl class="shift-log">
+<dt>时间与设备</dt><dd>14:20，教学示例机台 A。以下为虚构情境，不涉及真实产线。</dd>
+<dt>现场现象</dt><dd>界面显示防护门联锁报警，设备已停止自动运行。报警发生的原因尚未确认。</dd>
+<dt>已做事项</dt><dd>已通知当班负责人，保留了报警时间和界面记录。未复位，未进入设备内部。</dd>
+<dt>当前状态</dt><dd>截至 14:35 仍处于停机状态，等待授权人员检查。尚未获准复机。</dd>
+</dl>
+<h3>为什么要写“未确认”？</h3>
+<p>出现联锁报警是可以观察到的现象，“传感器损坏”是需要验证的推断。把两者分开，能让下一班知道哪些信息可以直接使用，也可以避免把停机误当作已经完成能量隔离。</p>
+<p>实际工作以现场标准操作规程（SOP）、应急预案和授权范围为准。检修中的上锁挂牌（LOTO）和复机确认应由符合要求的人员执行。</p>
+<p class="further"><a href="/#skill-interlocks">查看联锁与能量隔离</a><a href="/#skills">全部职业技能</a></p>
+</section></details>
+
+<details><summary><h2>让一份聊天归档在离线时依然好读</h2><p>从选取时间范围到查找一条旧消息，读懂 HTML 归档的使用路径。</p></summary><section><h3>先确定想留下什么</h3><p>在 Moect 中选中会话，先在预览里确认起止时间。如果只想保存一段讨论，可以先缩小时间范围，再打开导出窗口。预览里选好的范围会带过去，方便核对。</p><h3>按阅读方式选择格式</h3><p>以后还想像看聊天一样阅读，可以导出 HTML。它保留对话排列、引用与可展开的合并转发。需要对记录做统计时，再选择 CSV 或 JSON。媒体能否归档取决于本机已有的资料。</p><h3>像读者一样检查一次</h3><p>断开网络，打开导出的 HTML，按发送者或正文检索一个记得的词，再按时间筛选。最后抽查一张图片和一条引用。这几个动作能检验一份归档是否真的满足自己的阅读需要。</p><p><a href="https://github.com/mofan6/Moect/blob/HEAD/docs/usage.md">Moect 使用指南</a></p></section></details>
 <details id="mopdf"><summary><h2>用 MoPDF 对照两篇论文，标出关键数据</h2><p>两篇论文给出的抗拉强度差了一倍。怎么判断差异来自材料本身，还是测试条件？</p></summary>
 <section><h3>让两篇论文各自停在结果页</h3><p>把两份 PDF 拖进 MoPDF。按 F12 打开目录，分别找到实验结果所在的章节。用 Ctrl + Tab 来回切换，两份文档会各自停在刚读到的那一页。</p>
 <h3>从数字回到实验条件</h3><p>先看表头用的是 MPa 还是 GPa。再按 Ctrl + F 搜索「应变速率」或「strain rate」，按 F3 查找下一处，核对试验温度和加载条件。纯图片扫描件需要先做文字识别。</p>
@@ -14,4 +107,11 @@
 <p><a href="/#project-2">查看 MoPDF 作品</a> · <a href="https://github.com/mofan6/MoPDF/blob/HEAD/docs/guide.md">MoPDF 使用手册</a></p></section></details>
 <details><summary><h2>用一枚悬浮计时器安排专注与休息</h2><p>给手上的任务一个明确的结束点，再用一周记录回看投入。</p></summary><section><h3>给任务匹配时长</h3><p>打开 Timoa，可以从快捷时长起步，也能把时间细调到秒。读一小节、校对一段文字、验证一个问题，都适合放进有明确结束点的倒计时。</p><h3>让计时留在视野边缘</h3><p>开始后切换到精简悬浮窗，可以看到当前计时和临近闹钟。把小窗拖到视线边缘，可以随时确认剩余时间，同时把编辑区留给主要任务。</p><h3>回看而不是猜测</h3><p>一周页能查看每日专注时长、轮次和小时分布。暂停时段不进入累计，便于区分真正投入的时间和窗口打开的时间。根据记录调整下一次任务的长度即可。</p><p><a href="https://github.com/mofan6/Timoa">Timoa 项目说明</a></p></section></details>
 <details><summary><h2>同一段外文，何时用 OCR，何时用文档翻译</h2><p>从输入材料的形态出发，选择文本、截图或文档三种本地处理路径。</p></summary><section><h3>能选中文字时</h3><p>从网页或编辑器复制原文，使用文本翻译最直接。译澜可以自动识别源语言，支持本机推理。遇到术语时，可以保留原文对照，判断译词是否符合当前语境。</p><h3>文字已经变成像素时</h3><p>截图里的菜单、图表注释和扫描件需要先识别文字。译澜支持截图 OCR，也能载入图片。裁切到一段连贯文字通常比一次框入多个窗口更容易复核，识别后尤其要检查数字、单位与专有名词。</p><h3>整份资料要持续阅读时</h3><p>PDF、Word、Excel 和 PowerPoint 可以走文档入口，保留原文作为参照。扫描件和复杂表格可能影响识别与回写，阅读工程或材料文献时，值得把公式、上下标和单位放在最后单独核对。</p><p><a href="https://github.com/mofan6/Yilan">译澜项目说明</a></p></section></details>
-<details><summary><h2>从三张照片里读出画面的方向</h2><p>把城市干道、冬日海岸和夜桥放在一起看，观察视线如何进入画面。</p></summary><section><h3>城市的亮线</h3><p>《暮色的中轴线》中，橙色天光占据高处，街道上的灯把视线引向远方。读这张画面，可以先遮住天空，只看道路，再把天空放回来，比较纵深感的变化。</p><h3>海岸的留白</h3><p>《北海道 · 冬日海岸》中，雪白的岸线从前景转向远处。海面颜色接近，远处行人很小，人的尺度反而提供了空间距离的线索。</p><h3>夜桥的弯道</h3><p>《重庆 · 夜行》采用竖幅，弯道先把视线带入，再由桥塔与楼群向上延伸。把这三张图放在一起，能看见直线、曲线和明暗如何用不同的办法组织视线。</p></section></details></div></main></body></html>
+<details><summary><h2>从三张照片里读出画面的方向</h2><p>把城市干道、冬日海岸和夜桥放在一起看，观察视线如何进入画面。</p></summary><section><h3>城市的亮线</h3><p>《暮色的中轴线》中，橙色天光占据高处，街道上的灯把视线引向远方。读这张画面，可以先遮住天空，只看道路，再把天空放回来，比较纵深感的变化。</p><h3>海岸的留白</h3><p>《北海道 · 冬日海岸》中，雪白的岸线从前景转向远处。海面颜色接近，远处行人很小，人的尺度反而提供了空间距离的线索。</p><h3>夜桥的弯道</h3><p>《重庆 · 夜行》采用竖幅，弯道先把视线带入，再由桥塔与楼群向上延伸。把这三张图放在一起，能看见直线、曲线和明暗如何用不同的办法组织视线。</p></section></details></div></main><script>
+  function openLinkedNote() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.matches('.notes > details')) target.open = true;
+  }
+  openLinkedNote();
+  window.addEventListener('hashchange', openLinkedNote);
+</script></body></html>
