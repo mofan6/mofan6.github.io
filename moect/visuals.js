@@ -209,7 +209,7 @@
 
 (() => {
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
-  const cards = [...document.querySelectorAll(".feature-card")];
+  const cards = [...document.querySelectorAll(".feature-card")].filter((card) => !card.querySelector(".format-picker"));
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) =>

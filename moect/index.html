@@ -18,7 +18,7 @@
     <meta property="og:url" content="https://mofan6.github.io/moect/" />
     <meta
       property="og:image"
-      content="https://mofan6.github.io/moect/assets/social-preview.png"
+      content="https://mofan6.github.io/moect/assets/social-preview.png?v=211"
     />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://mofan6.github.io/moect/" />
@@ -30,9 +30,9 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="styles.css?v=20261214-141-2" />
-    <script src="app.js?v=20261227-211" defer></script>
-    <script src="visuals.js?v=20261107-8" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261227-211-2" />
+    <script src="app.js?v=20261227-211-2" defer></script>
+    <script src="visuals.js?v=20261227-211-2" defer></script>
     <script src="convergence.js?v=20261107-8" defer></script>
   </head>
   <body>
@@ -337,39 +337,29 @@
                     aria-label="演示分类"
                     aria-orientation="vertical"
                   >
-                    <button
-                      id="tab-sessions"
-                      role="tab"
-                      aria-selected="true"
-                      aria-controls="demo-panel"
-                      data-tab="sessions"
-                      tabindex="0"
-                    >
-                      <svg class="icon"><use href="#i-chat" /></svg
-                      ><span data-i18n="sessions">会话</span
-                      ><span class="nav-count">3</span>
+                    <button type="button" role="tab" aria-selected="false" aria-controls="demo-panel" id="tab-annual" data-tab="annual" tabindex="-1">
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6q-4-3-10-1v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg>
+                      <span data-i18n="annual">年报</span>
                     </button>
-                    <button
-                      id="tab-moments"
-                      role="tab"
-                      aria-selected="false"
-                      aria-controls="demo-panel"
-                      data-tab="moments"
-                      tabindex="-1"
-                    >
-                      <svg class="icon"><use href="#i-grid" /></svg
-                      ><span data-i18n="moments">朋友圈</span>
+                    <button type="button" role="tab" aria-selected="true" aria-controls="demo-panel" id="tab-sessions" data-tab="sessions">
+                      <svg class="icon"><use href="#i-chat" /></svg>
+                      <span data-i18n="sessions">会话</span><span class="nav-count">3</span>
                     </button>
-                    <button
-                      id="tab-stickers"
-                      role="tab"
-                      aria-selected="false"
-                      aria-controls="demo-panel"
-                      data-tab="stickers"
-                      tabindex="-1"
-                    >
-                      <svg class="icon"><use href="#i-smile" /></svg
-                      ><span data-i18n="stickers">表情包</span>
+                    <button type="button" role="tab" aria-selected="false" aria-controls="demo-panel" id="tab-stickers" data-tab="stickers" tabindex="-1">
+                      <svg class="icon"><use href="#i-smile" /></svg>
+                      <span data-i18n="stickers">表情包</span>
+                    </button>
+                    <button type="button" role="tab" aria-selected="false" aria-controls="demo-panel" id="tab-moments" data-tab="moments" tabindex="-1">
+                      <svg class="icon"><use href="#i-grid" /></svg>
+                      <span data-i18n="moments">朋友圈</span>
+                    </button>
+                    <button type="button" role="tab" aria-selected="false" aria-controls="demo-panel" id="tab-favorites" data-tab="favorites" tabindex="-1">
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V5q0-2 2-2h10q2 0 2 2v16l-7-4Z"/></svg>
+                      <span data-i18n="favorites">收藏</span>
+                    </button>
+                    <button type="button" role="tab" aria-selected="false" aria-controls="demo-panel" id="tab-plugins" data-tab="plugins" tabindex="-1">
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h5a3 3 0 1 1 5 0h5v5a3 3 0 1 1 0 5v5h-5a3 3 0 1 0-5 0H4v-5a3 3 0 1 0 0-5Z"/></svg>
+                      <span data-i18n="plugins">插件</span>
                     </button>
                   </div>
                   <div class="sidebar-footer">
@@ -406,7 +396,7 @@
             <span
               ><span class="caption-dot"></span
               ><span data-i18n="demoHint"
-                >试着切换会话、朋友圈和表情包</span
+                >切换栏目试一试，也可以导出示例会话</span
               ></span
             ><button class="quiet-button" id="show-screenshots" type="button">
               <span data-i18n="realScreenshots">查看软件真实界面</span
@@ -427,7 +417,7 @@
             保存微信里的重要记录
           </h2>
           <p data-i18n="featuresDescription">
-            支持会话、朋友圈和表情包归档，提供多种导出格式。
+            会话、朋友圈、表情包和收藏都能归档，还能生成个人或双人年报。
           </p>
         </div>
         <div class="feature-grid">
@@ -436,8 +426,7 @@
               <span class="feature-index">01 / ARCHIVE</span>
               <h3 data-i18n="archiveTitle">会话归档与离线阅读</h3>
               <p data-i18n="archiveDescription">
-                文字、图片、语音和合并转发，一起保存在本地。打开
-                HTML，就能离线翻阅。
+                导出后用浏览器打开 HTML。宽屏可以收起侧栏，窗口变窄时，搜索和翻页会移到上下两端。
               </p>
             </div>
             <div class="feature-art archive-art" aria-hidden="true">
@@ -529,6 +518,13 @@
                       >memories.html</span
                     ><svg class="icon"><use href="#i-search" /></svg>
                   </div>
+                  <div class="result-rail">
+                    <strong><img src="assets/icon.svg" width="14" height="14" alt=""> Moect</strong>
+                    <span><svg class="icon"><use href="#i-search" /></svg><span data-i18n="railSearch">搜索消息</span></span>
+                    <span data-i18n="railTime">选择时间范围</span>
+                    <b data-i18n="railApply">筛选</b>
+                    <div>‹　1　›</div>
+                  </div>
                   <div class="result-date">2026 / 10 / 30</div>
                   <div class="result-message">
                     <span class="avatar">林</span
@@ -540,7 +536,7 @@
                   <div class="result-message result-photo">
                     <span class="avatar">林</span
                     ><img
-                      src="assets/weekend.svg"
+                      src="assets/dusk.webp"
                       width="186"
                       height="103"
                       alt=""
@@ -568,132 +564,28 @@
               <span class="feature-index">02 / EXPORT</span>
               <h3 data-i18n="exportTitle">八种格式按需导出</h3>
               <p data-i18n="exportDescription">
-                给回忆一份可阅读的
-                HTML，也给整理和分析保留结构化数据。八种格式，各得其所。
+                想留着读，还是做统计？点一下格式，看看它适合拿来做什么。
               </p>
             </div>
-            <div class="feature-art formats-art" aria-hidden="true">
-              <div class="deliverables-preview">
-                <div class="file-stream">
-                  <div class="file-stream-track">
-                    <div class="stream-file">
-                      <span class="stream-icon type-html">HTML</span
-                      ><span
-                        ><strong>memories.html</strong
-                        ><small>Offline archive</small></span
-                      ><svg class="icon"><use href="#i-check" /></svg>
-                    </div>
-                    <div class="stream-file">
-                      <span class="stream-icon type-excel">X</span
-                      ><span
-                        ><strong>messages.xlsx</strong
-                        ><small>Excel spreadsheet</small></span
-                      ><svg class="icon"><use href="#i-check" /></svg>
-                    </div>
-                    <div class="stream-file">
-                      <span class="stream-icon type-json">{ }</span
-                      ><span
-                        ><strong>messages.json</strong
-                        ><small>Structured data</small></span
-                      ><svg class="icon"><use href="#i-check" /></svg>
-                    </div>
-                    <div class="stream-file">
-                      <span class="stream-icon type-markdown">MD</span
-                      ><span
-                        ><strong>memories.md</strong
-                        ><small>Markdown</small></span
-                      ><svg class="icon"><use href="#i-check" /></svg>
-                    </div>
-                    <div class="stream-file">
-                      <span class="stream-icon type-text">TXT</span
-                      ><span
-                        ><strong>messages.txt</strong
-                        ><small>Plain text</small></span
-                      ><svg class="icon"><use href="#i-check" /></svg>
-                    </div>
-                    <div class="stream-file">
-                      <span class="stream-icon type-csv">CSV</span
-                      ><span
-                        ><strong>messages.csv</strong
-                        ><small>Spreadsheet data</small></span
-                      ><svg class="icon"><use href="#i-check" /></svg>
-                    </div>
-                    <div class="stream-file">
-                      <span class="stream-icon type-json">{ }</span
-                      ><span
-                        ><strong>messages.jsonl</strong
-                        ><small>JSON Lines</small></span
-                      ><svg class="icon"><use href="#i-check" /></svg>
-                    </div>
-                    <div class="stream-file">
-                      <span class="stream-icon type-json">DB</span
-                      ><span
-                        ><strong>chatlog.db</strong
-                        ><small>SQLite</small></span
-                      ><svg class="icon"><use href="#i-check" /></svg>
-                    </div>
-                    <div class="stream-file">
-                      <span class="stream-icon type-html">HTML</span
-                      ><span
-                        ><strong>memories.html</strong
-                        ><small>Offline archive</small></span
-                      ><svg class="icon"><use href="#i-check" /></svg>
-                    </div>
-                    <div class="stream-file">
-                      <span class="stream-icon type-excel">X</span
-                      ><span
-                        ><strong>messages.xlsx</strong
-                        ><small>Excel spreadsheet</small></span
-                      ><svg class="icon"><use href="#i-check" /></svg>
-                    </div>
-                    <div class="stream-file">
-                      <span class="stream-icon type-json">{ }</span
-                      ><span
-                        ><strong>messages.json</strong
-                        ><small>Structured data</small></span
-                      ><svg class="icon"><use href="#i-check" /></svg>
-                    </div>
-                    <div class="stream-file">
-                      <span class="stream-icon type-markdown">MD</span
-                      ><span
-                        ><strong>memories.md</strong
-                        ><small>Markdown</small></span
-                      ><svg class="icon"><use href="#i-check" /></svg>
-                    </div>
-                  </div>
+            <div class="feature-art formats-art">
+              <div class="format-picker">
+                <div class="story-chrome">
+                  <img src="assets/icon.svg" width="16" height="16" alt="">
+                  <span id="format-label" data-i18n="storyExportOptions">导出格式</span>
                 </div>
-                <div class="export-inspector">
-                  <div class="inspector-heading">
-                    <span class="stream-icon type-json">{ }</span
-                    ><span>export.json</span><span class="diff-added">+7</span
-                    ><span class="inspector-close">×</span>
-                  </div>
-                  <div class="inspector-meta">
-                    <span data-i18n="storyExportOptions">归档配置</span
-                    ><span>JSON</span>
-                  </div>
-                  <div class="inspector-code">
-                    <div><i>1</i><code>{</code></div>
-                    <div>
-                      <i>2</i><code> <em>"format"</em>: <b>"html"</b>,</code>
-                    </div>
-                    <div class="code-add">
-                      <i>3</i><code> <em>"media"</em>: <b>true</b>,</code>
-                    </div>
-                    <div class="code-add">
-                      <i>4</i><code> <em>"offline"</em>: <b>true</b>,</code>
-                    </div>
-                    <div>
-                      <i>5</i><code> <em>"theme"</em>: <b>"violet"</b></code>
-                    </div>
-                    <div><i>6</i><code>}</code></div>
-                  </div>
-                  <div class="inspector-status">
-                    <span class="status-dot"></span
-                    ><span data-i18n="storyFormats"
-                      >8 种格式 · 按你需要的方式保存</span
-                    >
-                  </div>
+                <div id="format-options" role="group" aria-labelledby="format-label">
+                  <button type="button" aria-pressed="true">HTML</button>
+                  <button type="button">JSON</button>
+                  <button type="button">TXT</button>
+                  <button type="button">CSV</button>
+                  <button type="button">JSONL</button>
+                  <button type="button">MD</button>
+                  <button type="button">XLSX</button>
+                  <button type="button">SQLite</button>
+                </div>
+                <div class="format-result" aria-live="polite">
+                  <svg class="icon" aria-hidden="true"><use href="#i-file" /></svg>
+                  <div><strong></strong><p></p></div>
                 </div>
               </div>
             </div>
@@ -729,64 +621,10 @@
                       </div>
                     </div>
                     <p data-i18n="momentText">
-                      周末的九个瞬间。把喜欢的风景，好好留下来。
+                      从清晨到夜里，山中的九个瞬间。
                     </p>
                     <div class="landscape-grid">
-                      <img
-                        src="assets/weekend.svg"
-                        width="80"
-                        height="80"
-                        alt=""
-                        loading="lazy"
-                      /><img
-                        src="assets/weekend.svg"
-                        width="80"
-                        height="80"
-                        alt=""
-                        loading="lazy"
-                      /><img
-                        src="assets/weekend.svg"
-                        width="80"
-                        height="80"
-                        alt=""
-                        loading="lazy"
-                      /><img
-                        src="assets/weekend.svg"
-                        width="80"
-                        height="80"
-                        alt=""
-                        loading="lazy"
-                      /><img
-                        src="assets/weekend.svg"
-                        width="80"
-                        height="80"
-                        alt=""
-                        loading="lazy"
-                      /><img
-                        src="assets/weekend.svg"
-                        width="80"
-                        height="80"
-                        alt=""
-                        loading="lazy"
-                      /><img
-                        src="assets/weekend.svg"
-                        width="80"
-                        height="80"
-                        alt=""
-                        loading="lazy"
-                      /><img
-                        src="assets/weekend.svg"
-                        width="80"
-                        height="80"
-                        alt=""
-                        loading="lazy"
-                      /><img
-                        src="assets/weekend.svg"
-                        width="80"
-                        height="80"
-                        alt=""
-                        loading="lazy"
-                      />
+                      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
                     </div>
                     <div class="moment-likes">
                       <svg class="icon"><use href="#i-heart" /></svg
@@ -798,15 +636,9 @@
                 </div>
                 <div class="photo-inspector">
                   <div class="photo-inspector-top">
-                    <span>IMG_1030</span><span>1 / 9</span>
+                    <span>IMG_1101</span><span>5 / 9</span>
                   </div>
-                  <img
-                    src="assets/weekend.svg"
-                    width="260"
-                    height="148"
-                    alt=""
-                    loading="lazy"
-                  />
+                  <div class="photo-inspector-view"></div>
                   <div class="photo-inspector-bottom">
                     <svg class="icon"><use href="#i-search" /></svg
                     ><span>100%</span><span class="photo-zoom-value">125%</span
@@ -923,70 +755,22 @@
                 ></span>
               </div>
               <div class="accent-picker" role="group" aria-label="预览主题色">
-                <button
-                  type="button"
-                  data-accent="#a895e7"
-                  data-accent-name="紫藤"
-                  style="--swatch: #a895e7"
-                  aria-label="紫藤"
-                  aria-pressed="true"
-                ></button
-                ><button
-                  type="button"
-                  data-accent="#7b9ee4"
-                  data-accent-name="晴空"
-                  style="--swatch: #7b9ee4"
-                  aria-label="晴空"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  data-accent="#67b8c1"
-                  data-accent-name="海盐"
-                  style="--swatch: #67b8c1"
-                  aria-label="海盐"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  data-accent="#86b899"
-                  data-accent-name="山林"
-                  style="--swatch: #86b899"
-                  aria-label="山林"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  data-accent="#d2a36e"
-                  data-accent-name="秋日"
-                  style="--swatch: #d2a36e"
-                  aria-label="秋日"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  data-accent="#d08aab"
-                  data-accent-name="蔷薇"
-                  style="--swatch: #d08aab"
-                  aria-label="蔷薇"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  data-accent="#cf8387"
-                  data-accent-name="落霞"
-                  style="--swatch: #cf8387"
-                  aria-label="落霞"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  data-accent="#8d9ca9"
-                  data-accent-name="远山"
-                  style="--swatch: #8d9ca9"
-                  aria-label="远山"
-                  aria-pressed="false"
-                ></button>
+                <button type="button" data-accent="#cdbbff" data-light="#7056c4" data-accent-name="鸢尾紫"
+                  style="--swatch:#cdbbff" aria-label="鸢尾紫" aria-pressed="true"></button
+                ><button type="button" data-accent="#aac7ff" data-light="#3565b5" data-accent-name="晴空蓝"
+                  style="--swatch:#aac7ff" aria-label="晴空蓝" aria-pressed="false"></button
+                ><button type="button" data-accent="#80d5e4" data-light="#006a78" data-accent-name="青瓷青"
+                  style="--swatch:#80d5e4" aria-label="青瓷青" aria-pressed="false"></button
+                ><button type="button" data-accent="#9fd6a8" data-light="#386b45" data-accent-name="松叶绿"
+                  style="--swatch:#9fd6a8" aria-label="松叶绿" aria-pressed="false"></button
+                ><button type="button" data-accent="#ffb781" data-light="#985018" data-accent-name="暖栗棕"
+                  style="--swatch:#ffb781" aria-label="暖栗棕" aria-pressed="false"></button
+                ><button type="button" data-accent="#ffb0d1" data-light="#9c426b" data-accent-name="蔷薇粉"
+                  style="--swatch:#ffb0d1" aria-label="蔷薇粉" aria-pressed="false"></button
+                ><button type="button" data-accent="#ffb3b7" data-light="#ac3942" data-accent-name="朱砂红"
+                  style="--swatch:#ffb3b7" aria-label="朱砂红" aria-pressed="false"></button
+                ><button type="button" data-accent="#b6cbd7" data-light="#52636c" data-accent-name="雾山灰"
+                  style="--swatch:#b6cbd7" aria-label="雾山灰" aria-pressed="false"></button>
               </div>
             </div>
             <div class="feature-footnote">
@@ -1078,14 +862,14 @@
             <span class="step-number">02</span>
             <h3 data-i18n="step2Title">选择导出内容</h3>
             <p data-i18n="step2Description">
-              选择会话、朋友圈或表情包，再按需要设置格式、时间范围与压缩选项。
+              选择会话、朋友圈、表情包或收藏，按需要设置时间范围和导出选项。
             </p>
           </article>
           <article>
             <span class="step-number">03</span>
             <h3 data-i18n="step3Title">查看归档文件</h3>
             <p data-i18n="step3Description">
-              在任务中打开导出文件。完整保留 HTML 与资源目录，就能继续离线翻阅。
+              从任务页打开文件，保留完整文件夹就能离线阅读。会话归档有新内容时，点「增量」补上。
             </p>
           </article>
         </div>
@@ -1327,39 +1111,19 @@
         </button>
       </div>
       <div class="gallery-tabs" role="group" aria-label="软件截图">
-        <button
-          type="button"
-          data-gallery="1"
-          aria-pressed="true"
-          data-i18n="galleryMoments"
-        >
-          朋友圈与表情包</button
-        ><button
-          type="button"
-          data-gallery="2"
-          aria-pressed="false"
-          data-i18n="galleryArchive"
-        >
-          离线归档</button
-        ><button
-          type="button"
-          data-gallery="3"
-          aria-pressed="false"
-          data-i18n="galleryExport"
-        >
-          导出与整理
+        <button type="button" data-gallery="1" aria-pressed="true" data-i18n="gallerySessions">会话</button>
+        <button type="button" data-gallery="2" aria-pressed="false" data-i18n="galleryArchive">离线阅读</button>
+        <button type="button" data-gallery="3" aria-pressed="false" data-i18n="galleryExport">批量导出</button>
+        <button type="button" data-gallery="4" aria-pressed="false" data-i18n="galleryMoments">朋友圈</button>
+        <button type="button" data-gallery="5" aria-pressed="false" data-i18n="galleryAnnual">年报</button>
+        <button type="button" data-gallery="6" aria-pressed="false" data-i18n="galleryPlugins">插件</button>
+      </div>
+      <div class="gallery-frame">
+        <button type="button" id="gallery-zoom" aria-pressed="false" aria-label="放大截图">
+          <img id="gallery-image" width="2560" height="1600" alt="Moect 会话列表">
         </button>
       </div>
-      <img
-        id="gallery-image"
-        src="assets/features-1.webp"
-        width="1800"
-        height="855"
-        alt="Moect 软件界面，展示朋友圈与表情包的虚构演示数据"
-      />
-      <p data-i18n="galleryNote">
-        软件宣传截图来自 Moect 项目，全部使用虚构演示数据。
-      </p>
+      <p data-i18n="galleryNote">点击缩放，方向键切换。截图使用虚构数据。</p>
     </dialog>
     <dialog id="support-dialog" class="support-dialog">
       <div class="dialog-heading">
