@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs><linearGradient id="gem" x1="5" y1="6" x2="32" y2="34" gradientUnits="userSpaceOnUse"><stop stop-color="#ffc8dc"/><stop offset="1" stop-color="#ea538c"/></linearGradient></defs>
+  <path d="M3 29L13 10L18 19L12 29Z M14 29L26 6L37 29H29L26 22L22 29Z" fill="url(#gem)"/>
+  <path d="M3 33H37" stroke="url(#gem)" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
