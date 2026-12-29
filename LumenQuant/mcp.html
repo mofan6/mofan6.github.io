@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#190f19"><title>通过 MCP 连接助手 · 澄明量化 1.0.0</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css?v=100"><link rel="stylesheet" href="reading.css?v=100">
+</head><body class="reading"><a class="skip-link" href="#main">跳至主要内容</a>
+<header class="read-head"><a class="brand" href="./"><img src="assets/icon.svg" width="28" height="28" alt=""> LumenQuant</a><a href="./">返回官网 ↗</a></header>
+<main id="main"><p class="eyebrow">LUMENQUANT &nbsp; / &nbsp; 1.0.0 &nbsp; / &nbsp; MCP</p>
+<h1>通过 MCP 连接助手</h1><p class="lead">这是可选步骤。想直接看大盘、回测或练习模拟交易，可以跳过。</p><h2>1. 复制本机配置</h2><p>打开「偏好设置 → 连接 Codex 等助手 · MCP」，点「测试 MCP 连接」。复制当前程序生成的配置，在可信的助手里保存后重连。服务名为 lumen_quant，使用 stdio，启动程序为当前 LumenQuant.exe 的完整路径，参数为 --mcp。</p><h2>2. 确认版本和权限</h2><p>先请助手调用 workspace_index，查看 version 是否为 1.0.0、当前模式、资料日期和运行状态。如果仍显示旧版本，检查配置中的路径并重启该连接。模型标识和历史账本保留原编号。</p><h2>3. 从只读开始</h2><p>只查历史报告时，使用 workspace_read，section 设为 quantReport。id 为 latest/guard 时按披露日重建，latestReceived/guard 只用当时有收件凭据的企业资料，latestLong/guard 为较长时期的历史风控模拟。三本账时间重叠。</p><blockquote>先用 workspace_index 告诉我软件版本和数据日期。只读最近两本风控模拟账，比较期末金额、最大回撤和手续费，解释为什么结果会不同。不要刷新行情、训练模型或改动任何记录。</blockquote><h2>4. 保护个人数据</h2><p>本地 MCP 无须外部模型密钥。助手提供方可能收到你允许它读取的资料。先了解客户端的数据处理方式，避免发送密钥、账户资料或完整工作区。更改自选、提醒和模拟记录前，要求助手单独征得同意。</p>
+</main>
+<footer class="read-foot"><nav aria-label="相关阅读"><a href="guide.html">使用指南</a><a href="validation.html">模拟结果</a><a href="mcp.html">MCP 连接</a><a href="credits.html">官网许可</a></nav><span>仅供研究与模拟</span></footer>
+</body></html>

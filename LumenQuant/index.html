@@ -6,20 +6,20 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#190f19">
   <title>澄明量化 LumenQuant · 看清行情，验证想法</title>
-  <meta name="description" content="澄明量化是一款在 Windows 上运行的 A 股研究工具。看大盘云图、做个股回测、检查选股盲测结果，用模拟账户重放历史行情。">
+  <meta name="description" content="澄明量化是一款在 Windows 上运行的 A 股研究工具。看大盘云图、做个股回测、检查模拟成交，用模拟账户重放历史行情。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="澄明量化 LumenQuant · 看清行情，验证想法">
-  <meta property="og:description" content="在自己的电脑上研究 A 股，用历史行情检验选股思路。查看真实产品截图和 12 期模拟检验结果。">
+  <meta property="og:description" content="在自己的电脑上研究 A 股，用历史行情检验选股思路。查看软件界面，比较两种信息口径下的 295 个模拟收盘。">
   <meta property="og:url" content="https://mofan6.github.io/LumenQuant/">
-  <meta property="og:image" content="https://mofan6.github.io/LumenQuant/assets/social-preview.png">
+  <meta property="og:image" content="https://mofan6.github.io/LumenQuant/assets/social-preview.png?v=100">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://mofan6.github.io/LumenQuant/">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="styles.css?v=100">
+  <script defer src="app.js?v=100"></script>
   <script defer src="visuals.js"></script>
   <script defer src="convergence.js"></script>
 </head>
@@ -97,7 +97,7 @@
       <nav class="desktop-nav" aria-label="主导航" data-label="Navigation">
         <a href="#demo" data-en="Preview">界面预览</a>
         <a href="#start" data-en="Get started">开始使用</a>
-        <a href="#results" data-en="Results">选股实测</a>
+        <a href="#results" data-en="Results">模拟结果</a>
         <a href="#questions" data-en="FAQ">常见问题</a>
       </nav>
       <div class="header-actions">
@@ -112,7 +112,7 @@
     <nav id="mobile-nav" class="mobile-nav" aria-label="手机导航" data-label="Mobile navigation" hidden>
         <a href="#demo" data-en="Preview">界面预览</a>
         <a href="#start" data-en="Get started">开始使用</a>
-        <a href="#results" data-en="Results">选股实测</a>
+        <a href="#results" data-en="Results">模拟结果</a>
         <a href="#questions" data-en="FAQ">常见问题</a>
     </nav>
   </header>
@@ -120,32 +120,32 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-atmosphere" aria-hidden="true"><canvas id="fluid-field"></canvas></div>
       <div class="hero-copy container">
-        <a class="release-badge" href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Ftag%2Fv4.5.0"><span class="status-dot"></span><span data-en="4.5.0 · MEMBERS">4.5.0 · 授权下载</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        <a class="release-badge" href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Ftag%2Fv1.0.0"><span class="status-dot"></span><span data-en="1.0.0 · MEMBERS">1.0.0 · 授权下载</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
         <h1 id="hero-title"><span class="hero-name" data-en="LumenQuant">澄明量化</span><span data-en="Explore the market. Test your ideas.">看清行情，验证想法。</span></h1>
         <p class="hero-description" data-en="Explore China’s A-share market, backtest stock ideas and replay trades on your own PC.">看 A 股板块涨跌，回测个股策略，用模拟账户重走一段行情。</p>
         <div class="hero-actions">
           <div class="download-wrap">
             <div class="download-split">
-              <a class="primary-download" href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv4.5.0%2Fsetup.exe"><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg><span data-en="Download for Windows">下载 Windows 版</span></a>
+              <a class="primary-download" href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv1.0.0%2Fsetup.exe"><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg><span data-en="Sign in to download">登录下载 Windows 版</span></a>
               <button id="download-toggle" aria-expanded="false" aria-controls="download-menu" aria-label="选择下载版本" data-label="More downloads"><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
             </div>
             <div id="download-menu" class="download-menu" hidden>
-              <a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv4.5.0%2Fsetup.exe"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span><strong data-en="Windows installer">Windows 安装版</strong><small data-en="Recommended · 183.1 MB">首次使用推荐 · 183.1 MB</small></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
-              <a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv4.5.0%2FLumenQuant.exe"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span><strong data-en="Single executable">Windows 单文件版</strong><small data-en="Requires WebView2 · 179.9 MB">需要 WebView2 · 179.9 MB</small></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
-              <a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv4.5.0%2FSHA256SUMS.txt"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span><strong data-en="SHA-256 checksums">下载 SHA-256 校验文件</strong><small data-en="Both executables are unsigned">两个程序均未数字签名</small></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+              <a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv1.0.0%2Fsetup.exe"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span><strong data-en="Windows installer">Windows 安装版</strong><small data-en="Recommended · 449.7 MiB">首次使用推荐 · 449.7 MiB</small></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+              <a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv1.0.0%2FLumenQuant.exe"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span><strong data-en="Single executable">Windows 单文件版</strong><small data-en="Requires WebView2 · 446.7 MiB">需要 WebView2 · 446.7 MiB</small></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+              <a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv1.0.0%2FSHA256SUMS.txt"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span><strong data-en="SHA-256 checksums">下载 SHA-256 校验文件</strong><small data-en="Both executables are unsigned">两个程序均未数字签名</small></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
             </div>
           </div>
-          <a class="text-link" href="./使用指南.md"><span data-en="User guide (中文)">使用指南</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+          <a class="text-link" href="guide.html"><span data-en="User guide (中文)">使用指南</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
         </div>
-        <p class="system-note"><span data-en="Windows 10 / 11 · x64 · Authorized GitHub accounts only">Windows 10 / 11 · x64　仅限获授权的 GitHub 账号登录下载</span></p>
+        <p class="system-note"><span data-en="Windows 10 / 11 · x64 · Sign in with an authorized GitHub account">Windows 10 / 11 · x64　仅限获授权的 GitHub 账号登录下载</span></p>
       </div>
       <div class="demo-wrap container" id="demo">
         <div class="preview-tools">
           <div class="tabs" role="tablist" aria-label="软件截图" data-label="App screenshots">
-            <button role="tab" id="t-heat" data-page="heat" aria-controls="screen" aria-selected="true" tabindex="0" data-caption="从沪深 300 的板块颜色和个股涨跌，找到当天市场的焦点。" data-caption-en="See which sectors and stocks moved the CSI 300."><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg><span data-en="Heatmap">大盘云图</span></button>
-            <button role="tab" id="t-picks" data-page="picks" aria-controls="screen" aria-selected="false" tabindex="-1" data-caption="看今天有哪些候选，哪些还要等。证据不够时，软件可以选择空仓。" data-caption-en="Review candidates and see why the model may choose to stay in cash."><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><span data-en="Screening">一键选股</span></button>
-            <button role="tab" id="t-single" data-page="single" aria-controls="screen" aria-selected="false" tabindex="-1" data-caption="把一只股票按规则买卖的结果，和同期一直持有放在一起比较。" data-caption-en="Compare a trading rule with buying and holding the same stock."><svg class="icon" aria-hidden="true"><use href="#i-lens"/></svg><span data-en="Backtest">个股回测</span></button>
-            <button role="tab" id="t-learn" data-page="learn" aria-controls="screen" aria-selected="false" tabindex="-1" data-caption="先用较早的数据训练，再用留出的行情检验，看看结果有多稳。" data-caption-en="Train on earlier data, then check the results on unseen periods."><svg class="icon" aria-hidden="true"><use href="#i-flask"/></svg><span data-en="Blind test">AI 盲测</span></button>
+            <button role="tab" id="t-heat" data-page="heat" aria-controls="screen" aria-selected="true" tabindex="0" data-caption="用内置行情快照看板块强弱，定位当天涨跌明显的股票。" data-caption-en="Explore sectors and stocks in a historical market snapshot."><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg><span data-en="Heatmap">大盘云图</span></button>
+            <button role="tab" id="t-picks" data-page="picks" aria-controls="screen" aria-selected="false" tabindex="-1" data-caption="从一键选股开始，查看历史回测与模拟计划。证据不足时，账户可以保留现金。" data-caption-en="Start with the screening workspace and review simulated plans or past results."><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><span data-en="Screening">一键选股</span></button>
+            <button role="tab" id="t-single" data-page="single" aria-controls="screen" aria-selected="false" tabindex="-1" data-caption="从十万元开始，一起看期末资产、持仓和未成交的模拟委托。" data-caption-en="Start with ¥100,000. Inspect historical balances, holdings and unfilled orders."><svg class="icon" aria-hidden="true"><use href="#i-lens"/></svg><span data-en="Backtest">历史回测</span></button>
+            <button role="tab" id="t-learn" data-page="learn" aria-controls="screen" aria-selected="false" tabindex="-1" data-caption="查看什么时候作决定、什么时候成交，以及每笔买卖扣了多少费用。" data-caption-en="Review decisions, simulated fills and costs on each order."><svg class="icon" aria-hidden="true"><use href="#i-flask"/></svg><span data-en="Orders">逐笔回执</span></button>
           </div>
           <div class="tools">
             <button class="icon-button" id="demo-theme-toggle" aria-label="预览浅色界面"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg></button>
@@ -154,17 +154,17 @@
         </div>
         <div class="preview-surface">
           <div class="app-window" role="tabpanel" id="screen" aria-labelledby="t-heat">
-            <button id="preview" aria-label="点击放大截图" data-label="Enlarge screenshot"><img width="2040" height="1350" fetchpriority="high" id="product" src="assets/heat-dark.png" alt="澄明量化大盘云图，历史界面"></button>
+            <button id="preview" aria-label="点击放大截图" data-label="Enlarge screenshot"><img width="2040" height="1350" fetchpriority="high" id="product" src="assets/heat-dark.png?v=100" alt="澄明量化大盘云图，历史界面"></button>
           </div>
         </div>
-        <p id="caption" aria-live="polite">从沪深 300 的板块颜色和个股涨跌，找到当天市场的焦点。</p>
+        <p id="caption" aria-live="polite">用内置行情快照看板块强弱，定位当天涨跌明显的股票。</p>
       </div>
     </section>
 
     <section class="chapter container" id="start">
       <div class="reveal">
         <p class="eyebrow">01 &nbsp; / &nbsp; QUICK START</p>
-        <h2 data-en="Would this rule have helped?">这条规则，真的比一直拿着好吗？</h2>
+        <h2 data-en="From the market to a single trade.">从一片涨跌，看到一笔买卖。</h2>
       </div>
       <div class="steps">
         <article class="reveal">
@@ -175,49 +175,57 @@
         </article>
         <article class="reveal">
           <svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>
-          <h3 data-en="Compare with holding">跟一直持有比一比</h3>
-          <p data-en="Open the stock backtest. Compare net returns and drawdowns to decide whether a rule is worth keeping.">打开「回测与 AI 纠错」。比较扣费后赚了多少、最多跌了多少，再决定要不要保留这条规则。</p>
-          <a href="#demo" class="text-link" data-jump="single"><span data-en="Explore backtest">查看个股回测</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <h3 data-en="Check the whole account">看整个账户赚没赚钱</h3>
+          <p data-en="In Screening, open historical results. Compare the ending balance, fees and drawdown with the starting capital.">在「一键选股 → 历史回测」选「试买加风控」。把期末资产和本金放在一起，看扣完费用赚了多少、最多跌了多少。</p>
+          <a href="#demo" class="text-link" data-jump="single"><span data-en="Explore results">查看历史回测</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="reveal">
           <svg class="icon" aria-hidden="true"><use href="#i-flask"/></svg>
-          <h3 data-en="Hide the next move">把未来藏起来</h3>
-          <p data-en="Test on unseen periods. Then pick a day in the simulator, decide what to do and play the following sessions.">用 AI 盲测检查没参与训练的行情。再到「模拟推演」选一天，做完决定，才播放后面的行情。</p>
-          <a href="#demo" class="text-link" data-jump="learn"><span data-en="Explore blind tests">查看 AI 盲测</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <h3 data-en="Trace each fill">看清成交经过</h3>
+          <p data-en="Open the order receipts. Check which trades filled, which were skipped, and how much they cost.">点「每笔买卖 → 逐笔回执」。看入围股票有没有买到，卖出时拿到了多少钱，没成交的原因也能查。</p>
+          <a href="#demo" class="text-link" data-jump="learn"><span data-en="Inspect orders">查看逐笔回执</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </article>
       </div>
       <div class="assistant reveal">
         <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>
         <div><h3 data-en="Ask your assistant via MCP">通过 MCP，直接问你的助手</h3>
-          <p data-en="“Which trades failed to fill, and would the results change without the best period?”">“哪些交易没成交？去掉赚得最多的一期，结果还好吗？”</p>
+          <p data-en="“Why did the same account lose money when we required a record of receiving each report?”">“只用当时能证明已收到的企业资料，为什么这个账户就亏了？”</p>
         </div>
-        <a class="text-link" href="./MCP.md"><span data-en="Connect Codex (中文)">连接 Codex</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        <a class="text-link" href="mcp.html"><span data-en="Connect Codex (中文)">连接 Codex</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
       </div>
     </section>
 
     <section class="container chapter results reveal" id="results">
       <div>
-        <p class="eyebrow">02 &nbsp; / &nbsp; WALK-FORWARD TEST</p>
-        <h2 data-en="What if we remove the best period?">去掉最好的一期，
-还赚钱吗？</h2>
-        <p class="copy" data-en="In 12 held-out periods, the shortlist gained in five. Remove the strongest period and the average turns negative. The test does not demonstrate consistent profits.">用没参与训练的行情检验候选名单，12 期里只有 5 期盈利。去掉表现最好的一期，平均收益由正转负。这次测试没有证明策略能稳定赚钱。</p>
-        <a class="text-link" href="validation.html"><span data-en="Inspect all 72 simulated trades (中文)">查看 72 笔模拟交易</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <p class="eyebrow">02 &nbsp; / &nbsp; HISTORICAL SIMULATION</p>
+        <h2 data-en="What could you know at the time?">那一天，能看到哪些资料？</h2>
+        <p class="copy" data-en="Two simulations started with ¥100,000. Reconstructing company data by disclosure date ended in a gain of ¥851.31. Requiring a receipt at the time ended in a loss of ¥2,350.73.">同样从 10 万元出发。按披露日还原企业资料，最后赚了 851.31 元。只用能证明当时已收到的企业资料，最后亏了 2,350.73 元。</p>
+        <a class="text-link" href="validation.html"><span data-en="Read the results and limitations (中文)">查看模拟结果和局限</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="chart-card">
         <div class="stat-line">
-          <div><small data-en="Mean return per period">平均每期收益</small><output id="mean" aria-live="polite">+0.24%</output></div>
-          <button type="button" id="omit" aria-pressed="false"><span data-en="Exclude best period">去掉最好一期</span><i></i></button>
+          <time id="day">2026-12-25</time>
+          <button type="button" id="fees" aria-pressed="false"><span data-en="Double fees">双倍费用</span><i aria-hidden="true"></i></button>
         </div>
-        <div id="bars" role="group" aria-label="各期收益，点击查看详情" data-label="Select a period to see returns"></div>
-        <div class="period-info"><span id="period-label" aria-live="polite"></span><small id="count"></small></div>
-        <p data-en="2026 historical simulation. Delayed exits use the first available opening price. These are shortlist averages, not account returns.">2026 年历史模拟，延迟卖出按首次可卖开盘价补算。图中为候选组合表现，与账户实际成交收益有别。</p>
+        <div class="comparison-values">
+          <div><small data-en="Disclosure date">按披露日</small><output id="equityA">¥100,851.31</output></div>
+          <div><small data-en="Receipt required">仅已收资料</small><output id="equityB">¥97,649.27</output></div>
+        </div>
+        <svg id="comparison" viewBox="0 0 600 216" preserveAspectRatio="none" aria-hidden="true">
+          <path id="origin" stroke="currentColor" stroke-dasharray="5 5" opacity=".33"/>
+          <path id="curveA"/><path id="curveB"/><path id="cursor" stroke="currentColor" opacity=".40"/>
+          <circle id="pointA" r="5"/><circle id="pointB" r="5"/>
+        </svg>
+        <input id="session" type="range" min="0" max="294" value="294" aria-label="查看每天收盘的模拟资产" data-label="Inspect simulated closing balances by day">
+        <div class="period-info"><small>2025-10-14</small><small data-en="295 closes">295 个收盘</small><small>2026-12-25</small></div>
+        <p data-en="Drag to explore. The dashed line is the ¥100,000 starting balance. Both simulations use reconstructed prices. No independent final test has been completed.">拖动查看每天的模拟资产。虚线是 10 万元本金。行情来自历史重建，两组都已用于研发，未通过独立盈利验证。</p>
       </div>
     </section>
     <section class="faq-section container chapter reveal" id="questions">
       <div class="faq-intro">
         <p class="eyebrow">03 &nbsp; / &nbsp; FAQ</p>
         <h2 data-en="Common questions">常见问题</h2>
-        <a class="text-link" href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Fissues"><span data-en="Report an issue">在 GitHub 反馈问题</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        <a class="text-link" href="guide.html"><span data-en="Read the guide (中文)">查看使用指南</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
       </div>
       <div class="faq-list">
         <details>
@@ -230,7 +238,7 @@
         </details>
         <details>
           <summary><span data-en="Why does Windows show an unknown publisher?">Windows 提示发布者未知，怎么办？</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-          <p data-en="Neither file is digitally signed. Download from the official GitHub release and verify SHA-256 using the guide. Do not run a file if its origin or checksum is in doubt.">4.5.0 的两个文件均未数字签名。请从本项目的 GitHub 发布页下载，按使用指南核对 SHA-256。校验不一致或来源存疑时，请不要运行。</p>
+          <p data-en="Neither file is digitally signed. Download from the official GitHub release and verify SHA-256 using the guide. Do not run a file if its origin or checksum is in doubt.">1.0.0 的两个文件均未数字签名。请从本项目的 GitHub 发布页下载，按使用指南核对 SHA-256。校验不一致或来源存疑时，请不要运行。</p>
         </details>
         <details>
           <summary><span data-en="Why did the simulator skip a candidate?">选出了股票，为什么模拟账户没买？</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
@@ -238,11 +246,11 @@
         </details>
         <details>
           <summary><span data-en="Can it place live orders or predict a limit-up?">能自动下单，或者预测明天涨停吗？</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-          <p data-en="This is a research and simulation tool with no broker execution. Historical tests cannot guarantee future prices or reproduce intraday order queues. Check sample sizes, losses and unfilled orders.">软件仅供研究和模拟，不能向券商下单。历史测试无法保证明天的走势，日线也无法还原盘中的排队成交。请结合样本量、亏损和未成交记录来判断结果。</p>
+          <p data-en="This is a research and simulation tool with no broker execution. Historical tests cannot guarantee future prices or reproduce intraday order queues. Check sample sizes, losses and unfilled orders.">软件仅供研究和模拟，不能提交真实资金订单。历史测试无法保证明天的走势，日线也无法还原盘中的排队成交。请结合样本量、亏损和未成交记录来判断结果。</p>
         </details>
         <details>
-          <summary><span data-en="Who can download the app?">谁可以下载软件？</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-          <p data-en="The website is public. Downloads require an authorized GitHub account. GitHub may return 404 if access is missing.">官网公开展示。请先使用获授权的 GitHub 账号登录，才能下载 Windows 桌面程序，未获授权时 GitHub 可能显示 404。</p>
+          <summary><span data-en="Why does GitHub show a 404?">下载时出现 404，怎么办？</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <p data-en="The site is public. Downloads are private. Use a GitHub account that has access and has accepted its invitation. The desktop source code is not distributed.">官网公开展示，程序只向获授权的 GitHub 账号提供。请确认你已接受访问邀请，并使用同一个账号登录。未获授权时 GitHub 可能显示 404。不提供桌面工程源码下载。</p>
         </details>
       </div>
     </section>
@@ -250,12 +258,12 @@
       <div class="closing-glow"></div><canvas class="closing-field" aria-hidden="true"></canvas>
       <div class="closing-symbol"><img src="assets/icon.svg" width="100" height="100" alt=""></div>
       <h2 data-en="Start with a stock you know.">从一只熟悉的股票开始。</h2>
-      <p data-en="LumenQuant 4.5.0 · Windows x64">澄明量化 4.5.0 · Windows x64</p>
-      <a class="closing-download" href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv4.5.0%2Fsetup.exe"><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg><span data-en="Download installer">下载安装版</span><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
+      <p data-en="LumenQuant 1.0.0 · Windows x64 · Authorized accounts only">澄明量化 1.0.0 · Windows x64 · 仅限获授权账号下载</p>
+      <a class="closing-download" href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv1.0.0%2Fsetup.exe"><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg><span data-en="Sign in for installer">登录下载安装版</span><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
       <div class="closing-meta">
-        <a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv4.5.0%2FLumenQuant.exe" data-en="Single EXE">单文件版</a> ·
-        <a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv4.5.0%2FSHA256SUMS.txt">SHA-256</a> ·
-        <a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases" data-en="Releases">版本记录</a>
+        <a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv1.0.0%2FLumenQuant.exe" data-en="Single EXE">单文件版</a> ·
+        <a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv1.0.0%2FSHA256SUMS.txt">SHA-256</a> ·
+        <a href="guide.html" data-en="Access help">下载说明</a>
       </div>
     </section>
   </main>
@@ -263,7 +271,7 @@
     <div class="container">
       <a class="brand" href="#top"><img width="25" height="25" src="assets/icon.svg" alt="">LumenQuant</a>
       <p data-en="Historical examples only. No investment advice.">界面为历史示例，研究结果不构成投资建议。</p>
-      <nav><a href="./使用指南.md" data-en="Guide">指南</a><a href="./MCP.md">MCP</a><a href="./CREDITS.md" data-en="Credits">官网许可</a></nav>
+      <nav><a href="guide.html" data-en="Guide">指南</a><a href="mcp.html">MCP</a><a href="credits.html" data-en="Credits">官网许可</a></nav>
     </div>
   </footer>
   <dialog id="viewer" aria-labelledby="viewer-title">

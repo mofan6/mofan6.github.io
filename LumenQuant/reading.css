@@ -1,0 +1,20 @@
+/* LumenQuant · GPL-3.0. See CREDITS.md */
+.reading{background:radial-gradient(ellipse 78% 550px at 35% 0,#431c32aa,transparent),var(--background);--light:#cdbfca;font-size:16px;line-height:1.85}
+.read-head,.reading main,.read-foot{width:min(840px,100% - 44px);margin-inline:auto}
+.read-head,.read-foot,.read-foot nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.read-head,.read-foot{padding-block:24px;font-size:14px}.read-head{border-bottom:1px solid var(--border)}
+.reading main{padding-block:clamp(36px,6vw,80px)}.reading h1{font-size:clamp(34px,6vw,62px);line-height:1.2;letter-spacing:-.045em;margin:10px 0 24px}
+.reading h2{margin:2em 0 .6em;font-size:clamp(22px,3vw,28px);letter-spacing:-.02em;line-height:1.45}
+.reading main p,.reading li{color:var(--light);margin-block:12px;overflow-wrap:anywhere}
+.reading strong,.reading th{color:#fff;font-weight:600}.reading .eyebrow,.reading a:not(.brand){color:var(--accent)}
+.reading a:hover{text-decoration:underline;text-underline-offset:4px}.read-foot{border-top:1px solid var(--border);color:var(--muted)}
+.reading .lead{font-size:clamp(17px,2vw,20px);max-width:40em;color:#efe5ed}
+.reading code{font: .91em/1.7 Consolas,monospace;color:#ffe9f3;white-space:normal;overflow-wrap:anywhere}
+.reading ol{padding-left:1.4em}.reading li::marker{color:var(--accent)}
+.reading .callout,.reading blockquote{border-radius:18px;margin:22px 0;padding:18px 22px;background:linear-gradient(125deg,#5c27404d,#3f2f4833);border:1px solid #ffdbea24;color:#ffebf4}
+.reading .scroll{overflow:auto;border:1px solid #ffffff1b;border-radius:16px;margin:20px 0}
+.reading table{width:100%;border-collapse:collapse;font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
+.reading th,.reading td{padding:12px 15px;white-space:nowrap;border-bottom:1px solid var(--border)}
+.reading tr:last-child td{border:none}.reading th{background:#ffffff0c}.reading :is(th,td):first-child{text-align:left}.reading td{color:#e7d9e4}
+.reading .steps-links{display:flex;gap:14px;flex-wrap:wrap}.reading .steps-links a{border:1px solid #ef90b943;padding:6px 15px;border-radius:12px}
+@media(max-width:500px){.reading{font-size:15px}.read-head,.reading main,.read-foot{width:calc(100% - 36px)}.reading td,.reading th{padding:10px}.read-foot{font-size:13px}}

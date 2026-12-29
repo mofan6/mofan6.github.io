@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#190f19"><title>第一次使用澄明量化 · 澄明量化 1.0.0</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css?v=100"><link rel="stylesheet" href="reading.css?v=100">
+</head><body class="reading"><a class="skip-link" href="#main">跳至主要内容</a>
+<header class="read-head"><a class="brand" href="./"><img src="assets/icon.svg" width="28" height="28" alt=""> LumenQuant</a><a href="./">返回官网 ↗</a></header>
+<main id="main"><p class="eyebrow">LUMENQUANT &nbsp; / &nbsp; 1.0.0 &nbsp; / &nbsp; QUICK START</p>
+<h1>第一次使用澄明量化</h1><p class="lead">适用 Windows 10 / 11 x64。官网公开，下载需要获授权的 GitHub 账号。登录后仍看到 404，请确认账号有访问权限。</p><div class="steps-links"><a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv1.0.0%2Fsetup.exe">登录下载安装版</a><a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv1.0.0%2FLumenQuant.exe">登录下载单文件版</a><a href="https://github.com/login?return_to=%2Fmofan6%2FLumenQuant%2Freleases%2Fdownload%2Fv1.0.0%2FSHA256SUMS.txt">SHA-256 校验文件</a></div><p>已登录且有权限时，也可直接打开 <a href="https://github.com/mofan6/LumenQuant/releases/tag/v1.0.0">1.0.0 发行页</a>。GitHub 登录只在 github.com 完成。本站不会索取账号、密码或令牌。</p><h2>1. 只选一个程序</h2><p>第一次使用，选 setup.exe。缺少 Microsoft Edge WebView2 时，安装向导会提示联网安装。已有 WebView2，可以把 LumenQuant.exe 放在固定目录，双击使用。两种方式共用当前 Windows 用户的工作区。</p><h2>2. 先核对文件</h2><p>两个程序都没有数字签名。下载 SHA256SUMS.txt，在文件所在目录打开 PowerShell，运行 Get-FileHash -LiteralPath .\setup.exe -Algorithm SHA256。单文件版把文件名换成 LumenQuant.exe。逐字比对相应的 SHA-256，来源或校验值存疑时请勿运行。</p><h2>3. 从旧版迁移</h2><p>本版从 4.11.0 重新编号为 1.0.0，沿用原有模型与历史标识。先正常退出旧版，备份 %LOCALAPPDATA%\LumenQuant\Workspace。运行缓存放在 %LOCALAPPDATA%\LumenQuant\Runtime。保留已有自选和模拟账本，避免同时启动两个版本。</p><h2>4. 看一笔完整的模拟买卖</h2><p>打开「一键选股 → 历史回测」，选择「1.0.0 · 按披露日」和「试买加风控」。点「每笔买卖 → 逐笔回执」，查看何时决定、何时成交、扣了多少费用。未成交也会保留。无须外部 AI 账号。</p><h2>5. 试着换个条件</h2><p>将来源切换到「1.0.0 · 仅已收资料」。同样的十万元，期末从 100,851.31 元变成 97,649.27 元。第二种口径要求企业资料有当时收到的凭据。看「查看完整成绩 → 验收依据」了解未通过的项目。</p><h2>6. 自己做一次练习</h2><p>打开「模拟推演 → 十日选股 · 逐日推演」，选择后面还有至少十个交易日的起点。点击「进入模拟仓」，再选「推到第十天」。比较现金、持仓估值和实际可卖数量。软件不支持真实资金下单。</p><aside class="callout">软件只供研究和模拟，历史结果未证明长期盈利能力。<a href="validation.html">查看本版模拟结果</a></aside>
+</main>
+<footer class="read-foot"><nav aria-label="相关阅读"><a href="guide.html">使用指南</a><a href="validation.html">模拟结果</a><a href="mcp.html">MCP 连接</a><a href="credits.html">官网许可</a></nav><span>仅供研究与模拟</span></footer>
+</body></html>
