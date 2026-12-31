@@ -26,22 +26,20 @@ const english = {
   navFeatures: "Features",
   navStart: "Get started",
   navOpen: "Open source",
-  releaseBadge: "Version 2.1.1 · Open source",
+  buyPlugins: "Buy plugins",
+  releaseBadge: "Version 2.2.0 · Open source",
   heroTitle: "Keep the little things",
   heroDescription1: "Export chats, Moments and stickers to browse offline.",
   downloadWindows: "Download for Windows",
   installer: "Windows installer",
-  installerDetail: "2.1.1 · x64 · 74.1 MB",
   portable: "Windows portable",
-  portableDetail: "Extract the complete folder · 91.4 MB",
+  portableDetail: "Extract the complete folder",
   macPreview: "Mac preview · Apple Silicon",
-  macDetail: "macOS 14+ · Local backups only · 63.8 MB",
+  macDetail: "macOS 14+ · Local backups only",
   macIntelPreview: "Mac preview · Intel",
-  macIntelDetail: "macOS 14+ · Local backups only · 69.7 MB",
   linuxInstaller: "Linux installer · .deb",
-  linuxInstallerDetail: "Ubuntu / Debian · x86_64 · 231.5 MB",
   linuxPortable: "Linux portable · .tar.gz",
-  linuxPortableDetail: "Extract before running · x86_64 · 231.5 MB",
+  linuxPortableDetail: "Extract before running · x86_64",
   voicePlugin: "Speech to text · Optional plugin",
   voicePluginDetail: "SenseVoice Small · ZIP · 202.8 MB",
   tryDemo: "Explore the demo",
@@ -63,7 +61,7 @@ const english = {
   featuresEyebrow: "FEATURES",
   featuresTitle: "Archive your WeChat records",
   featuresDescription:
-    "Save chats, Moments, stickers and favorites, or revisit your year alone or with a friend.",
+    "Save chats, Moments, stickers and favorites. Revisit your year on your own, with a friend or with a group.",
   archiveTitle: "Chat archives and offline reading",
   archiveDescription:
     "Open an HTML archive in your browser. On smaller screens, the sidebar gives way to controls above and below the chat.",
@@ -91,7 +89,7 @@ const english = {
   localEyebrow: "DATA PROCESSING",
   localTitle: "Local data processing",
   localDescription:
-    "Chat databases and messages are processed on your computer. The project has no server that receives chat history. Choose where to save your archives, then revisit them offline.",
+    "Moect reads, processes and exports chats on your computer. If you use online AI, your selected content goes to the model provider you configure. You can also use a local model.",
   localPoint1: "Read and process on your device",
   localPoint2: "Choose your archive and cache locations",
   localPoint3: "Read exported archives offline",
@@ -111,21 +109,25 @@ const english = {
   guideLink: "Read the full guide",
   openTitle: "Source code and releases",
   openDescription:
-    "Moect is open source under GPL-3.0. Explore the code, share feedback, or help make it a little better.",
+    "The core Moect app is open source under GPL-3.0. Group reports and other paid plugins are maintained separately and their implementations are excluded from the public source tree.",
   sourceTitle: "Build from source",
   sourceDescription:
     "Clone the project and follow the build guide to set up your development environment.",
   buildGuide: "Build guide",
-  releaseTitle: "What’s new in version 2.1.1",
+  releaseTitle: "What’s new in version 2.2.0",
   releaseDescription:
-    "In exported HTML, search, filters and page controls now share a collapsible sidebar on wide screens. Narrow windows keep the top and bottom bars. This update also improves attachment matching in forwarded chats and smooths out startup and announcements.",
+    "Schedule incremental exports, pause and resume batches, and check archives for missing attachments. Discover the busiest day in your group’s year in review.",
   releaseLink: "What’s new in this release",
-  releaseDate: "Released December 27, 2026",
+  releaseDate: "Released December 31, 2026",
   viewGithub: "View on GitHub",
   feedback: "Feedback & ideas",
   support: "Support the project",
   faqTitle: "Frequently asked questions",
   moreQuestions: "Ask another question",
+  faqPluginsQ: "What’s free, and how do I activate paid plugins?",
+  faqPluginsFree: "Regular and scheduled exports, personal and two-person reports, and SenseVoice transcription are free. Group reports, AI chat assistants, the AI knowledge base and seasonal themes are optional paid plugins.",
+  faqPluginsA: "Select “Buy plugins” in the header. A one-time payment of CNY 6.66 on Zhiyunka covers all current and future paid plugins and updates for life. Online AI requires your own API key. Provider fees are separate.",
+  faqPluginsActivation: "In Moect 2.2.0 or later, enter the code under Plugins → Activate. Activation and downloads require an internet connection. Plugins work offline for 24 hours after verification. One code covers one device at a time. To switch devices, enter the same code on the new device and confirm the transfer.",
   faq1q: "Which systems and backups are supported?",
   faq1a:
     "The Windows app runs on Windows 10 1809+ and Windows 11 x64 with WebView2 and can connect to the 4.x desktop client. The Mac preview runs on Apple Silicon and Intel Macs with macOS 14 or later. Apple has not notarized the app. The Linux app runs on x86_64 desktops. Mac and Linux work with local backups only. Both open decrypted 4.x desktop backups, and Mac also opens unencrypted iPhone backups made in Finder.",
@@ -156,8 +158,8 @@ const english = {
   galleryPlugins: "Plugins",
   galleryNote: "Click to zoom in or out. Use the arrow keys to browse. All screenshots use fictional data.",
   supportDescription:
-    "A star, a little feedback, or a cup of coffee. Thank you for helping Moect grow.",
-  supportReadme: "See support details on GitHub",
+    "Thank you for supporting Moect. The QR codes below are for donations only. Donations do not issue an activation code. To buy plugins, use “Buy plugins” in the header.",
+  supportReadme: "Star Moect on GitHub",
 };
 
 const chinese = Object.fromEntries(
@@ -1065,7 +1067,7 @@ function setZoom(open) {
 function showScreen(button) {
   setZoom(false);
   const number = button.dataset.gallery;
-  galleryImage.src = `assets/features-${number}.webp?v=211`;
+  galleryImage.src = `assets/features-${number}.webp?v=220`;
   galleryImage.alt = `${translation("screenshotsTitle")} · ${button.textContent}`;
   galleryTabs.forEach((tab) => tab.setAttribute("aria-pressed", String(tab === button)));
 }
