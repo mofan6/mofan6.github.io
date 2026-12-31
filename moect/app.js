@@ -26,7 +26,7 @@ const english = {
   navFeatures: "Features",
   navStart: "Get started",
   navOpen: "Open source",
-  buyPlugins: "Buy plugins",
+  buyPlugins: "Plugin activation",
   releaseBadge: "Version 2.2.0 · Open source",
   heroTitle: "Keep the little things",
   heroDescription1: "Export chats, Moments and stickers to browse offline.",
@@ -126,7 +126,7 @@ const english = {
   moreQuestions: "Ask another question",
   faqPluginsQ: "What’s free, and how do I activate paid plugins?",
   faqPluginsFree: "Regular and scheduled exports, personal and two-person reports, and SenseVoice transcription are free. Group reports, AI chat assistants, the AI knowledge base and seasonal themes are optional paid plugins.",
-  faqPluginsA: "Select “Buy plugins” in the header. A one-time payment of CNY 6.66 on Zhiyunka covers all current and future paid plugins and updates for life. Online AI requires your own API key. Provider fees are separate.",
+  faqPluginsA: "Select “Plugin activation” in the header. A one-time payment of CNY 6.66 on Zhiyunka covers all current and future paid plugins and updates for life. Online AI requires your own API key. Provider fees are separate.",
   faqPluginsActivation: "In Moect 2.2.0 or later, enter the code under Plugins → Activate. Activation and downloads require an internet connection. Plugins work offline for 24 hours after verification. One code covers one device at a time. To switch devices, enter the same code on the new device and confirm the transfer.",
   faq1q: "Which systems and backups are supported?",
   faq1a:
@@ -158,7 +158,7 @@ const english = {
   galleryPlugins: "Plugins",
   galleryNote: "Click to zoom in or out. Use the arrow keys to browse. All screenshots use fictional data.",
   supportDescription:
-    "Thank you for supporting Moect. The QR codes below are for donations only. Donations do not issue an activation code. To buy plugins, use “Buy plugins” in the header.",
+    "Thank you for supporting Moect. The QR codes below are for donations only. Donations do not issue an activation code. To buy plugins, use “Plugin activation” in the header.",
   supportReadme: "Star Moect on GitHub",
 };
 
