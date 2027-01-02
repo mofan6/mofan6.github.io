@@ -26,7 +26,7 @@ const english = {
   navFeatures: "Features",
   navStart: "Get started",
   navOpen: "Open source",
-  releaseBadge: "2.2.2 · Recommended update",
+  releaseBadge: "Version 2.2.2 · Open source",
   heroTitle: "Keep the little things",
   heroDescription1: "Export chats, Moments and stickers to browse offline.",
   downloadWindows: "Download for Windows",
