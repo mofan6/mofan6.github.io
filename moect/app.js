@@ -26,7 +26,7 @@ const english = {
   navFeatures: "Features",
   navStart: "Get started",
   navOpen: "Open source",
-  releaseBadge: "Version 2.2.0 · Open source",
+  releaseBadge: "2.2.2 · Recommended update",
   heroTitle: "Keep the little things",
   heroDescription1: "Export chats, Moments and stickers to browse offline.",
   downloadWindows: "Download for Windows",
@@ -74,7 +74,7 @@ const english = {
   exportFootnote: "Optional ZIP archives and AES-256 encryption",
   momentsTitle: "Moments and sticker collections",
   momentsDescription:
-    "Organize locally cached Moments and sticker collections. Photo grids, interactions, and tiny expressions, all in place.",
+    "Photos and videos are numbered from the newest Moment, following the order in each grid. Save your stickers as a separate collection.",
   momentText:
     "Nine moments in the mountains.",
   momentsFootnote: "Organize by account, date, and collection",
@@ -108,24 +108,27 @@ const english = {
   guideLink: "Read the full guide",
   openTitle: "Source code and releases",
   openDescription:
-    "The core Moect app is open source under GPL-3.0. Group reports and other paid plugins are maintained separately and their implementations are excluded from the public source tree.",
+    "Moect’s core app, including personal and two-person reports, is open source under GPL-3.0. Group reports, plugin packages and models are maintained separately.",
   sourceTitle: "Build from source",
   sourceDescription:
     "Clone the project and follow the build guide to set up your development environment.",
   buildGuide: "Build guide",
-  releaseTitle: "What’s new in version 2.2.0",
+  releaseTitle: "What’s new in version 2.2.2",
   releaseDescription:
-    "Schedule incremental exports, pause and resume batches, and check archives for missing attachments. Discover the busiest day in your group’s year in review.",
+    "Look back a year from today and export Moments media in posting order. Plugins can update independently, and model updates reuse unchanged files when possible.",
   releaseLink: "What’s new in this release",
-  releaseDate: "Released December 31, 2026",
+  releaseDate: "Released January 2, 2027",
   viewGithub: "View on GitHub",
   feedback: "Feedback & ideas",
   support: "Support the project",
   faqTitle: "Frequently asked questions",
   moreQuestions: "Ask another question",
-  faqPluginsQ: "What’s free, and how do I activate paid plugins?",
-  faqPluginsFree: "Regular and scheduled exports, personal and two-person reports, and SenseVoice transcription are free. Group reports, AI chat assistants, the AI knowledge base and seasonal themes are optional paid plugins.",
-  faqPluginsA: "A one-time payment of CNY 6.66 on Zhiyunka covers all current and future paid plugins and updates for life. Online AI requires your own API key. Provider fees are separate.",
+  faqUpgradeQ: "What happens to my plugins when I update to 2.2.2?",
+  faqUpgradeA: "Keep your settings and use the same account on the same computer to retain activation. After upgrading from 2.2.0, download any missing plugins again from Plugins. Check for model updates there to reuse intact files.",
+  faqUpgradeB: "Once you install newer plugins, avoid switching back to an older Moect version on the same account. It may not recognize the new plugins.",
+  faqPluginsQ: "What’s free, and how do I activate extra plugins?",
+  faqPluginsFree: "Regular and scheduled exports, personal and two-person reports, and SenseVoice transcription are free. Group reports, AI chat assistants, the AI knowledge base and seasonal themes are available with a code.",
+  faqPluginsA: "A one-time payment of CNY 6.66 on Zhiyunka covers all current and future plugins and updates for life. Online AI requires your own API key. Provider fees are separate.",
   faqPluginsActivation: "In Moect 2.2.0 or later, enter the code under Plugins → Activate. Activation and downloads require an internet connection. Plugins work offline for 24 hours after verification. One code covers one device at a time. To switch devices, enter the same code on the new device and confirm the transfer.",
   faq1q: "Which systems and backups are supported?",
   faq1a:
@@ -341,6 +344,7 @@ const state = {
   conversation: "weekend",
   annualEnabled: true,
   reportMode: 0,
+  reportRange: 0,
   favoriteType: 0,
   query: "",
   demoTheme: readPreference("moect-demo-theme") === "light" ? "light" : "dark",
@@ -596,8 +600,8 @@ function choiceRow(labels, value, label) {
   </div>`;
 }
 
-function onChoice(callback) {
-  const choices = panel.querySelectorAll(".demo-choices button");
+function onChoice(callback, group = panel.querySelector(".demo-choices")) {
+  const choices = group.querySelectorAll("button");
   choices.forEach((button, index) => {
     button.onclick = () => {
       if (button.getAttribute("aria-pressed") === "true") return;
@@ -652,23 +656,45 @@ function demoHills() {
 
 function renderAnnual() {
   const en = state.language === "en";
+  const now = new Date(Date.now() + 8 * 3600000);
+  const year = now.getUTCFullYear() - 1;
   panel.innerHTML = `<div class="collection-view demo-report">
-    <div class="collection-heading"><h3>${en ? "2026 in review" : "2026 聊天年报"}</h3>
-    ${choiceRow(en ? ["Personal", "With Lin"] : ["个人年报", "双人年报"], state.reportMode, translation("annual"))}</div>
+    <div class="collection-heading">
+      ${choiceRow(en ? [year, "Past year"] : [year + " 年", "最近一年"], state.reportRange, en ? "Period" : "时间范围")}
+      ${choiceRow(en ? ["Personal", "With Lin", "Group"] : ["个人年报", "双人年报", "群聊年报"], state.reportMode, translation("annual"))}
+    </div>
     <div class="demo-report-body"></div>
   </div>`;
-  function renderReport(mode) {
-    state.reportMode = mode;
-    const months = mode
-      ? [245, 358, 485, 293, 257, 418, 602, 537, 354, 456, 316, 512]
-      : [1346, 978, 1210, 1545, 2280, 1348, 1554, 2055, 1872, 2643, 1316, 1531];
+  function renderReport() {
+    const mode = state.reportMode;
+    const data = [
+      [1346, 978, 1210, 1545, 2280, 1348, 1554, 2055, 1872, 2643, 1316, 1531],
+      [245, 358, 485, 293, 257, 418, 602, 537, 354, 456, 316, 512],
+      [910, 271, 386, 416, 576, 912, 327, 515, 986, 1302, 762, 330],
+    ][mode];
+    const first = state.reportRange ? now.getUTCMonth() : 0;
+    const monthNumber = (i) => (first + i) % 12;
+    const months = data.slice();
+    if (state.reportRange) {
+      // Split the current month into two partial months in this fictional sample.
+      const days = new Date(Date.UTC(year + 1, first + 1, 0)).getUTCDate();
+      const elapsed = (now.getUTCDate() - 1 + now.getUTCHours() / 24) / days;
+      const thisYear = data.map((n,i) => Math.round(n * [1.18, .84, 1.29][i % 3]));
+      months.splice(0, first);
+      months[0] = Math.round(data[first] * (1 - elapsed));
+      months.push(...thisYear.slice(0, first), Math.round(thisYear[first] * elapsed));
+    }
     const count = (n) => n.toLocaleString("en-US");
     const peak = Math.max(...months);
-    const name = (i) => en ? "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ")[i] : `${i + 1} 月`;
-    const label = (i) => `${name(i)} · ${count(months[i])} ${en ? "messages" : "条消息"}`;
+    const label = (i) => {
+      const m = monthNumber(i);
+      const y = year + Math.floor((first + i) / 12);
+      const name = en ? "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ")[m] + " " + y : `${y} 年 ${m + 1} 月`;
+      return `${name} · ${count(months[i])} ${en ? "messages" : "条消息"}`;
+    };
     const period = en
-      ? (mode ? "You and Lin chatted on 182 days" : "You chatted on 328 days")
-      : (mode ? "你和林间聊了 182 天" : "这一年，聊了 328 天");
+      ? ["You chatted on 328 days", "You and Lin chatted on 182 days", "26 friends joined the conversation"][mode]
+      : ["这一年，聊了 328 天", "你和林间聊了 182 天", "群里有 26 位朋友发过言"][mode];
     panel.querySelector(".demo-report-body").innerHTML = `
       <div class="demo-report-cover">
         ${demoHills()}<span>${period}</span>
@@ -679,7 +705,7 @@ function renderAnnual() {
         <div><strong>${en ? "Monthly messages" : "每月消息量"}</strong><output></output></div>
         <div class="demo-bars">${months.map((total, i) => `
           <button type="button" aria-label="${label(i)}" style="--amount:${total / peak}">
-            <i></i><span>${i+1}</span>
+            <i></i><span>${monthNumber(i) + 1}</span>
           </button>`).join("")}
         </div>
       </div>`;
@@ -691,8 +717,10 @@ function renderAnnual() {
     bars.forEach((item, i) => { item.onclick = () => selectMonth(i); });
     selectMonth(months.indexOf(peak));
   }
-  renderReport(state.reportMode);
-  onChoice(renderReport);
+  const [ranges, modes] = panel.querySelectorAll(".demo-choices");
+  onChoice((i) => { state.reportRange = i; renderReport(); }, ranges);
+  onChoice((i) => { state.reportMode = i; renderReport(); }, modes);
+  renderReport();
 }
 
 function renderPlugins() {
@@ -717,7 +745,7 @@ function renderPlugins() {
             <circle cx="158" cy="14" r="12" opacity=".2"/><circle cx="158" cy="14" r="6"/>
           </svg>
         </header>
-        <p>${en ? "Review your chats alone or with a friend. The Year tab is off by default in Moect." : "看看这一年和谁聊得最多，也能回顾你和一位好友的对话。软件默认关闭年报，启用后会在侧栏显示。"}</p>
+        <p>${en ? "Enable the Year tab to see last year or the past year, on your own or with a friend." : "开启后，侧栏会出现「年报」。你可以回顾上一年，也可以从今天往前看最近一年。"}</p>
         <button type="button" class="demo-toggle" role="switch" aria-checked="${state.annualEnabled}" aria-label="${annualTitle}"><i></i><span>${toggleLabel()}</span></button>
       </article>
       <article>
